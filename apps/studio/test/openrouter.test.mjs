@@ -57,7 +57,7 @@ const compare = await import('../server/lib/compare.js');
 const { normalizePipeline, validatePipeline } = await import('../server/lib/pipelines.js');
 
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); };
-const calls = () => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
+const calls = () => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)) : []);
 const done = async (run) => { const t = Date.now(); while (run.status === 'running') { if (Date.now() - t > 15000) assert.fail(`stuck: ${run.stages.map((s) => `${s.id}=${s.status}`)}`); await new Promise((r) => setTimeout(r, 15)); } };
 const outs = [{ name: 'script', file: 'script.md' }, { name: 'beats', file: 'beats.json' }];
 const reel = (over = {}) => ({ id: 'reel', name: 'Reel', input: { label: 'Goal' }, stages: [

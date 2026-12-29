@@ -25,7 +25,7 @@ const { costText } = await import('../lib/cost.js');
 
 const flag = (f, on = true) => (on ? fs.writeFileSync(path.join(fake, f), '') : fs.rmSync(path.join(fake, f), { force: true }));
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); };
-const calls = (stage) => fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)).filter((c) => c.stage === stage);
+const calls = (stage) => fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)).filter((c) => c.stage === stage);
 const until = async (what, fn, ms = 15000) => { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) assert.fail(`Timed out waiting for: ${what}`); await new Promise((r) => setTimeout(r, 15)); } };
 const st = (run, id) => run.stages.find((s) => s.id === id);
 const gpt = { provider: 'openai', id: 'gpt-6.3-astra' };

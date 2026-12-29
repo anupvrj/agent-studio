@@ -47,7 +47,7 @@ const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8'))
 let prompt = ''; for await (const c of process.stdin) prompt += c;
 
 const callsFile = path.join(FAKE, 'calls.jsonl');
-const before = fs.existsSync(callsFile) ? fs.readFileSync(callsFile, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
+const before = fs.existsSync(callsFile) ? fs.readFileSync(callsFile, 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)) : [];
 const attempt = before.filter((c) => c.stage === stageId).length;
 fs.appendFileSync(callsFile, `${JSON.stringify({ stage: stageId, run: process.env.AGENT_STUDIO_RUN, args: argv, prompt, env: Object.fromEntries(Object.entries(process.env).filter(([k]) => /ANTHROPIC|OPENAI|CODEX_HOME|CODEX_API|OPENROUTER|GEMINI|GOOGLE|CLAUDE_CONFIG_DIR/.test(k) && !k.endsWith('_BIN'))) })}\n`);
 

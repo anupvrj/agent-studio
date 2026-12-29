@@ -135,7 +135,7 @@ test('a session can not ask for more: other apps, a changed note, a test run, a 
 
 // ---------- steps ----------
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); };
-const calls = (stage) => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []).filter((c) => !stage || c.stage === stage);
+const calls = (stage) => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)) : []).filter((c) => !stage || c.stage === stage);
 const runner = new Runner(); approvals.attach(runner);
 const go = (stages, extra) => runner.start({ goal: 'x', extra, pipelineOverride: { id: 'p', name: 'P', concurrency: 4, stages: stages.map((s) => ({ outputs: [{ name: 'out', file: 'out.md' }], ...s })) } });
 const st = (run, id) => run.stages.find((s) => s.id === id);

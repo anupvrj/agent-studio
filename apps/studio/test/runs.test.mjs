@@ -24,6 +24,7 @@ write('tools/render-ok.mjs', `import fs from 'node:fs'; fs.writeFileSync(process
 write('tools/cannot.mjs', `console.error('no project'); process.exit(2);`);
 write('tools/nothing.mjs', `import fs from 'node:fs'; fs.writeFileSync(process.env.STAGE_DIR + '/handoff.json', '{"status":"ok"}');`);
 
+const { RETRY_DELAYS } = await import('../server/lib/stages.js');
 const { Runner } = await import('../server/lib/runner.js');
 const { Chats, withOptions } = await import('../server/lib/chats.js');
 const { getAgent, saveAgent, permissionsFor } = await import('../server/lib/agents.js');
@@ -47,7 +48,7 @@ const reel = (over = {}) => ({
   ].map((s) => ({ ...s, ...(over[s.id] || {}) })),
 });
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); };
-const calls = (stage) => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []).filter((c) => !stage || c.stage === stage);
+const calls = (stage) => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)) : []).filter((c) => !stage || c.stage === stage);
 const until = async (what, fn, ms = 15000) => { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) assert.fail(`Timed out waiting for: ${what}`); await new Promise((r) => setTimeout(r, 15)); } };
 const st = (run, id) => run.stages.find((s) => s.id === id);
 const waits = (run, id) => until(`${id} waits for approval`, () => st(run, id).status === 'waiting_approval');
@@ -147,11 +148,11 @@ test('a dropped connection retries by itself in the same session, then gives up 
 });
 
 test('stopping a run while it waits to retry really stops it', async () => {
-  plan({ script: ['network', 'ok'] });
+  plan({ script: ['network', 'ok'] }); const short = RETRY_DELAYS[0]; RETRY_DELAYS[0] = 1000; // long enough to see it wait, also on a slow computer
   const runner = new Runner(); const run = start(runner);
-  await until('waiting to retry', () => st(run, 'script').retryAt);
+  await until('waiting to retry', () => st(run, 'script').retryAt); RETRY_DELAYS[0] = short;
   runner.stop(run.id);
-  await new Promise((r) => setTimeout(r, 150));
+  await new Promise((r) => setTimeout(r, 1200));
   assert.equal(run.status, 'cancelled'); assert.equal(calls('script').length, 1);
 });
 

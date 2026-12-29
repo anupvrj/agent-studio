@@ -29,7 +29,7 @@ const base = `http://127.0.0.1:${srv.address().port}`;
 const api = async (method, p, body) => { const r = await fetch(base + p, { method, headers: { ...(await import('./browser.mjs')).headers(base), 'content-type': 'application/json' }, body: body && JSON.stringify(body) }); return { status: r.status, body: await r.json() }; };
 const until = async (what, fn, ms = 10000) => { const t = Date.now(); for (;;) { const v = await fn(); if (v) return v; if (Date.now() - t > ms) assert.fail(`Timed out: ${what}`); await new Promise((r) => setTimeout(r, 15)); } };
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); };
-const calls = () => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
+const calls = () => (fs.existsSync(path.join(fake, 'calls.jsonl')) ? fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)) : []);
 const connect = async (services) => { await api('POST', '/api/google/key', { content: JSON.stringify({ installed: { client_id: CLIENT.id, client_secret: CLIENT.secret } }) }); await api('PUT', '/api/google/services', { services }); const { body } = await api('POST', '/api/google/signin'); await g.approve(body.url); };
 // The same classes the server uses, on their own runner, so a test can look at a watcher at once instead of waiting for it.
 const own = () => { const runner = new Runner(); const s = new Scheduler(runner); return { runner, s, a: s.automations }; };

@@ -73,7 +73,7 @@ const raw = async (m, p, b) => fetch(base + p, { method: m, headers: (await impo
 const api = async (m, p, b, status = 200) => { const r = await raw(m, p, b); const j = await r.json(); assert.equal(r.status, status, `${m} ${p}: ${JSON.stringify(j).slice(0, 400)}`); return j; };
 const get = (p) => api('GET', p); const step = (id, s) => get(`/api/projects/${id}/steps/${s}`);
 const plan = (p) => { fs.writeFileSync(path.join(fake, 'plan.json'), JSON.stringify(p)); fs.rmSync(path.join(fake, 'calls.jsonl'), { force: true }); }; plan({});
-const calls = () => { try { return fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)); } catch { return []; } };
+const calls = () => { try { return fs.readFileSync(path.join(fake, 'calls.jsonl'), 'utf8').split('\n').slice(0, -1).map((l) => JSON.parse(l)); } catch { return []; } };
 const until = async (what, fn, ms = 15000) => { const t = Date.now(); for (;;) { const v = await fn(); if (v) return v; if (Date.now() - t > ms) assert.fail(`Timed out waiting for: ${what}`); await new Promise((r) => setTimeout(r, 25)); } };
 const files = (dir) => fs.readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => { const f = path.join(e.parentPath, e.name); const s = fs.statSync(f); return `${path.relative(dir, f)} ${s.size} ${s.mtimeMs}`; }).sort();
 const file = (id, stage, rel) => path.join(tmp, 'projects', id, `${String(STAGES.findIndex((x) => x.id === stage) + 1).padStart(2, '0')}-${stage}`, rel);

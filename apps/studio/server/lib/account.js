@@ -71,10 +71,10 @@ function startJob(kind, args, bin = CLAUDE, env = claudeEnv()) {
     // The CLI stays at its paste prompt after it prints the result, so the Studio ends it here.
     const t = String(c);
     if (/Authenticated with/i.test(t)) { job.authOk = true; setTimeout(() => child.kill('SIGTERM'), 300); }
-    else if (/Couldn't complete authentication/i.test(t)) setTimeout(() => child.kill('SIGTERM'), 300);
+    else if (/Couldn't complete authentication/i.test(t)) { job.refused = true; setTimeout(() => child.kill('SIGTERM'), 300); }
   });
   child.on('error', (e) => { job.lines.push(`Could not start ${path.basename(bin)}: ${e.message}`); job.done = true; job.code = 1; });
-  child.on('close', (code) => { job.done = true; job.code = code; delete job.child; if (kind === 'login') authChanged(kind, code); if (!job.superseded) job.onClose?.(job.authOk ? 0 : code); });
+  child.on('close', (code) => { job.done = true; job.code = code; delete job.child; if (kind === 'login') authChanged(kind, code); if (!job.superseded) job.onClose?.(job.authOk ? 0 : job.refused ? 1 : code); });
   const ms = ['login', 'mcp-login', 'connector-add', 'openai-login', 'gemini-login'].includes(kind) ? 15 * 60000 : 2 * 60000; // sign-ins wait for the user; 2 min was killing Figma's
   setTimeout(() => { if (!job.done) { job.child?.kill('SIGTERM'); job.lines.push('Stopped after waiting too long. Start again when ready.'); } }, ms).unref();
   jobs.set(id, job);
@@ -85,11 +85,12 @@ function startJob(kind, args, bin = CLAUDE, env = claudeEnv()) {
  *  Resolves with the sign-in URL the CLI opened (it returns to the CLI on localhost) once it appears. */
 export async function mcpLogin(name, onClose) {
   // `claude mcp login` only runs in a terminal, so Python's pty module gives it one.
+  // Its exit code must come along: on Linux Python ends by itself, and without it a refused sign-in would look like a good one.
   // One sign-in at a time: an older `mcp login` would overwrite the client this one registers, and Figma's answer
   // would then fail with "Existing OAuth client information is required".
   for (const j of jobs.values()) if (!j.done && j.kind === 'mcp-login') { j.superseded = true; j.child?.kill('SIGTERM'); j.done = true; j.code = 1; }
   await new Promise((r) => setTimeout(r, 800));
-  const id = startJob('mcp-login', ['-c', 'import pty,sys; pty.spawn(sys.argv[1:])', CLAUDE, 'mcp', 'login', name], '/usr/bin/python3');
+  const id = startJob('mcp-login', ['-c', 'import os,pty,sys; s = pty.spawn(sys.argv[1:]); sys.exit(os.WEXITSTATUS(s) if os.WIFEXITED(s) else 1)', CLAUDE, 'mcp', 'login', name], '/usr/bin/python3');
   const j = jobs.get(id); j.onClose = onClose;
   for (let i = 0; i < 100 && !j.done; i++) {
     try { const u = fs.readFileSync(j.urlFile, 'utf8').trim(); if (/^https?:\/\//.test(u)) return { id, url: u }; } catch {}
