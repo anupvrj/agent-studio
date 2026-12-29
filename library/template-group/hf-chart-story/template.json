@@ -1,0 +1,95 @@
+{
+ "id": "hf-chart-story",
+ "name": "Chart Story",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "One chart builds from data in reading order and lands the exact supplied values: staggered bars, a left-to-right line with area fill, a sweeping donut, or filling progress bars, with an accented value callout on the emphasized datum.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "proof",
+  "stats",
+  "chart",
+  "bars",
+  "line",
+  "donut",
+  "progress",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "type",
+   "type": "enum",
+   "default": "bars",
+   "options": [
+    "bars",
+    "line",
+    "donut",
+    "progress"
+   ],
+   "description": "Chart form the data builds into."
+  },
+  {
+   "name": "data",
+   "type": "string",
+   "default": "12, 28, 45, 64",
+   "description": "Comma-separated numbers; the chart lands exactly on these values."
+  },
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "Q1, Q2, Q3, Q4",
+   "description": "Comma-separated labels, one per datum."
+  },
+  {
+   "name": "emphasize",
+   "type": "number",
+   "default": 3,
+   "description": "Index of the datum that takes the accent and the value callout. Clamped to the data range."
+  },
+  {
+   "name": "unit",
+   "type": "string",
+   "default": "%",
+   "description": "Suffix appended to every displayed value."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Contract color used by the emphasized datum and its callout."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Proof stats end on the still hold, so the default is none."
+  }
+ ],
+ "entry": "design.html",
+ "component": "chart-story.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: chart-story",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

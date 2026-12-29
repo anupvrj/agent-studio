@@ -1,0 +1,29 @@
+{
+ "id": "hf-lt-soft-pill",
+ "name": "Lower Third — Soft Pill",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "Rounded white pill lower third for podcasts/interviews: status dot, name + role, scale-pop entrance",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lt-soft-pill",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

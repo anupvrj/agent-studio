@@ -1,0 +1,32 @@
+{
+ "id": "hf-morph-text",
+ "name": "Morph Text",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Gooey text morph — cycles through an editable word list using SVG threshold + GSAP-driven blur for a fluid, satisfying transition effect",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 15,
+ "tags": [
+  "text",
+  "text-effect",
+  "typography",
+  "morph",
+  "gooey",
+  "kinetic",
+  "animation"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "morph-text.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: morph-text",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

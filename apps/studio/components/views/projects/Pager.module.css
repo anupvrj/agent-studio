@@ -1,0 +1,2 @@
+.pager { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.pager span[role] { margin-right: auto; color: var(--text-2); font-size: 13px; }

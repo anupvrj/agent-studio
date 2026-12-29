@@ -1,0 +1,75 @@
+{
+ "id": "hf-whip-pan-cut",
+ "name": "Whip Pan Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A full-frame whip pan: scene A whips off laterally with capped directional motion blur while scene B enters in the same direction at matched velocity, on a speed-ramp profile with a decelerating catch. Both scenes ride one strip, so seam velocity is exact by construction. Callers fill the named before/after slot panels; token-styled defaults render when a slot is left empty.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 1.2,
+ "tags": [
+  "transition",
+  "whip-pan",
+  "motion-blur",
+  "velocity-match",
+  "speed-ramp",
+  "bridge",
+  "slots"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "left",
+   "options": [
+    "left",
+    "right"
+   ],
+   "description": "Shared travel direction for the outgoing and incoming scenes."
+  },
+  {
+   "name": "whip_at",
+   "type": "number",
+   "default": 0.25,
+   "min": 0,
+   "max": 8,
+   "description": "Seconds after mount start when the whip begins."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Seam hairline and default after art tint."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure of the landed scene. Default none: it rests until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "whip-pan-cut.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: whip-pan-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

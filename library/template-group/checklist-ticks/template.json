@@ -1,0 +1,82 @@
+{
+ "id": "checklist-ticks",
+ "name": "Checklist / comparison table with ticks",
+ "source": "our-library",
+ "category": "table",
+ "description": "Light green-tinted room. A dark GitHub-style table card slides in from the left on a slight 3D turn; a green tick (or red cross for rows marked bad) pops beside each row, 0.1 s apart.",
+ "best_for": [
+  "commands or features that all work",
+  "comparison: what X has vs lacks (bad rows get a cross)",
+  "a process with 2-5 steps checked off"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2,
+ "duration_range": {
+  "min": 1.5,
+  "max": 5,
+  "default": 2
+ },
+ "theme": "default",
+ "tags": [
+  "table"
+ ],
+ "params": [
+  {
+   "name": "header",
+   "type": "text",
+   "max_chars": 34,
+   "default": ""
+  },
+  {
+   "name": "rows",
+   "type": "list",
+   "max_items": 5,
+   "default": [
+    {
+     "label": "Define what to build",
+     "value": "/spec"
+    },
+    {
+     "label": "Plan how to build it",
+     "value": "/plan"
+    },
+    {
+     "label": "Build incrementally",
+     "value": "/build"
+    },
+    {
+     "label": "Prove it works",
+     "value": "/test"
+    }
+   ]
+  },
+  {
+   "name": "row_h",
+   "type": "number",
+   "default": 196,
+   "description": "row height in px (keep rows x row_h under ~800)"
+  },
+  {
+   "name": "ticks_at",
+   "type": "number",
+   "default": 0.64
+  }
+ ],
+ "layers": [
+  "background",
+  "table",
+  "mark-1..mark-5"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "checklist-ticks",
+ "origin": "library/templates/checklist-ticks",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s08",
+  "note": "readme-ticks"
+ },
+ "poster": 6
+}

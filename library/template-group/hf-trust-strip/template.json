@@ -1,0 +1,77 @@
+{
+ "id": "hf-trust-strip",
+ "name": "Trust Strip",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A monochrome trust row of wide-tracked mono wordmarks that fade in with an opacity-only left-to-right stagger, then hold dead still.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "proof",
+  "trust",
+  "logo-strip",
+  "wordmarks"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "marks",
+   "type": "string",
+   "default": "Northwind, Acme Corp, Globex, Initech, Umbra",
+   "description": "Comma-separated wordmark texts (3 to 7 recommended)."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "muted",
+   "options": [
+    "muted",
+    "ink"
+   ],
+   "description": "Mark color: quiet muted or full-contrast ink."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated reveal starts in seconds from mount start. Empty uses the authored 0.15s stagger."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Faint palette tint mixed into the mark color."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "End-of-clip behavior. None holds to the last frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "trust-strip.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: trust-strip",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

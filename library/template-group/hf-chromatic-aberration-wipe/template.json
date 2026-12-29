@@ -1,0 +1,59 @@
+{
+ "id": "hf-chromatic-aberration-wipe",
+ "name": "Chromatic Aberration Wipe",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A fast slide wipe with RGB channel split on peak frames.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "left",
+   "options": [
+    "left",
+    "right",
+    "up",
+    "down"
+   ],
+   "description": "The direction the reveal travels; both scenes slide the same way and the wipe edge follows."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "blue",
+    "green",
+    "violet"
+   ],
+   "description": "Colour family of the incoming scene's gradient."
+  },
+  {
+   "name": "aberration",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 2,
+   "description": "Multiplies the red/cyan channel split: 0 removes it, 1 is the stock strength, 2 doubles the offset and saturates the flash."
+  }
+ ],
+ "entry": "design.html",
+ "component": "chromatic-aberration-wipe.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: chromatic-aberration-wipe",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

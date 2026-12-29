@@ -1,0 +1,65 @@
+{
+ "id": "hf-text-state-swap",
+ "name": "Text State Swap",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A text state swap primitive with outgoing blur and incoming lift",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "text",
+  "swap"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "from-text",
+   "type": "string",
+   "default": "Saving draft",
+   "description": "The outgoing label, on screen before the swap."
+  },
+  {
+   "name": "to-text",
+   "type": "string",
+   "default": "Saved",
+   "description": "The incoming label, on screen after the swap. It rests hidden until the timeline reveals it."
+  },
+  {
+   "name": "distance",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the vertical offset the timeline drives, so each label covers a shorter or longer run in the same time."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Label colour: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "text-state-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: text-state-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

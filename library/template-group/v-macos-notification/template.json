@@ -1,0 +1,29 @@
+{
+ "id": "v-macos-notification",
+ "name": "macOS Notification (vertical)",
+ "source": "vertical",
+ "category": "mock-ui",
+ "description": "Animated macOS-style notification banner with app icon and message",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "social",
+  "overlay",
+  "notification"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-macos-notification",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-macos-notification",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 2
+}

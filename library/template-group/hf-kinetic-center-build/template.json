@@ -1,0 +1,73 @@
+{
+ "id": "hf-kinetic-center-build",
+ "name": "Kinetic Center Build",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Words enter from the right and push the growing phrase left until the final line locks centered.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1280,
+ "height": 720,
+ "duration": 2,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "kinetic-type",
+  "reveal",
+  "remocn-port"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Words push left.",
+   "description": "Short phrase that builds one word at a time."
+  },
+  {
+   "name": "font_size",
+   "type": "number",
+   "default": 72,
+   "min": 36,
+   "max": 160,
+   "description": "Maximum text size in pixels. Longer phrases shrink to stay inside the frame."
+  },
+  {
+   "name": "entry_offset",
+   "type": "number",
+   "default": 88,
+   "min": 20,
+   "max": 160,
+   "description": "Horizontal distance each new word travels before it lands."
+  },
+  {
+   "name": "color",
+   "type": "color",
+   "default": "#171717",
+   "description": "Text color for the full phrase."
+  },
+  {
+   "name": "font_weight",
+   "type": "enum",
+   "default": "600",
+   "options": [
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "description": "Weight used by every word in the phrase."
+  }
+ ],
+ "entry": "design.html",
+ "component": "kinetic-center-build.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: kinetic-center-build",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "MIT"
+ },
+ "poster": 6
+}

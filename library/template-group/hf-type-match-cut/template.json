@@ -1,0 +1,50 @@
+{
+ "id": "hf-type-match-cut",
+ "name": "Type Match Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A headline splits vertically around an incoming panel, which grows from the negative space and takes the frame as the words exit through opposite edges.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "typography",
+  "match-cut",
+  "continuity"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Meet the new editor",
+   "description": "Text split around the incoming panel."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent color used by the incoming editor scene."
+  }
+ ],
+ "entry": "design.html",
+ "component": "type-match-cut.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: type-match-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

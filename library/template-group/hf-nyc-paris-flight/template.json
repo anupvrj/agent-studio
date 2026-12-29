@@ -1,0 +1,29 @@
+{
+ "id": "hf-nyc-paris-flight",
+ "name": "NYC Paris Flight",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Apple-style realistic map animation with a plane flying from New York to Paris, marker circle, landing pop, and sound effects.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "showcase",
+  "travel",
+  "map",
+  "youtube",
+  "sfx"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: nyc-paris-flight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

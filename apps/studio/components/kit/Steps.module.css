@@ -1,0 +1,19 @@
+.steps { position: relative; display: flex; align-items: stretch; justify-content: space-between; gap: 16px; height: 50px; padding: 0; overflow-x: auto; scrollbar-width: none; } .steps::-webkit-scrollbar { display: none; }
+.step { position: relative; flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; font-family: var(--font); font-size: 13.5px; line-height: 20px; color: var(--text-2); text-decoration: none; white-space: nowrap; cursor: pointer; }
+.step:hover { text-decoration: none; color: var(--ink); } .step:focus-visible { outline-offset: -3px; }
+.step::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px 2px 0 0; background: transparent; }
+.step b { font-weight: 500; }
+.step svg { color: var(--green); flex: none; }
+.dot { width: 7px; height: 7px; margin: 0 2px; border-radius: 50%; background: #c1c8d5; flex: none; }
+.done, .turn, .work, .bad, .here { color: var(--ink); }
+.here b { font-weight: 600; } .here::after { background: var(--ink); }
+.work .dot { background: var(--blue); } .work.here::after { background: var(--blue); }
+.turn .dot { background: var(--amber); } .turn.here::after { background: var(--amber); }
+.bad .dot { background: var(--red); } .bad.here::after { background: var(--red); }
+
+.progress { display: grid; gap: 7px; width: 100%; }
+.segs { display: flex; gap: 4px; max-width: 210px; }
+.segs i { flex: 1 1 32px; height: 5px; border-radius: 3px; background: var(--track); }
+.segs .done { background: var(--green); } .segs .turn { background: var(--amber); } .segs .work { background: var(--blue); } .segs .bad { background: var(--red); }
+.segLabel { font-size: 13px; line-height: 18px; color: var(--text-3); }
+@media (max-width: 480px) { .steps { gap: 20px; padding: 0 12px; } }

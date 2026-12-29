@@ -1,0 +1,56 @@
+{
+ "id": "hf-rgb-glitch-text",
+ "name": "RGB Glitch Text",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "RGB-offset text copies jitter briefly for a controlled glitch window.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "GLITCH",
+   "description": "The word shown on all three stacked copies."
+  },
+  {
+   "name": "intensity",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "subtle",
+    "standard",
+    "extreme"
+   ],
+   "description": "Scales the red and cyan offsets the timeline drives, so the split reads as a hairline or a hard tear."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Colour of the solid copy the two ghosts split away from: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "rgb-glitch-text.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: rgb-glitch-text",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

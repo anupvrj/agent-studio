@@ -1,0 +1,270 @@
+{
+ "note": "Registry items left out of the group.",
+ "count": 44,
+ "items": [
+  {
+   "name": "aurora",
+   "type": "block",
+   "title": "Aurora",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "blob",
+   "type": "block",
+   "title": "Blob",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "chrome-orb",
+   "type": "block",
+   "title": "Chrome Orb",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "color-wheel",
+   "type": "block",
+   "title": "Color Wheel",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "falling-lines",
+   "type": "block",
+   "title": "Falling Lines",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "filmed-screen",
+   "type": "component",
+   "title": "Filmed Screen",
+   "reason": "its content never draws in this version of Chrome (html-in-canvas), so it renders empty"
+  },
+  {
+   "name": "flowing-gradient",
+   "type": "block",
+   "title": "Flowing Gradient",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "fractal-noise",
+   "type": "block",
+   "title": "Fractal Noise",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "frost",
+   "type": "block",
+   "title": "Frost",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "frost-sequence-camera-orbit",
+   "type": "block",
+   "title": "Frost Sequence Camera Orbit",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "gabor-noise",
+   "type": "block",
+   "title": "Gabor Noise",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "godrays",
+   "type": "block",
+   "title": "Godrays",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "goo",
+   "type": "block",
+   "title": "Goo",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "heatmap",
+   "type": "block",
+   "title": "Heatmap",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "hologram",
+   "type": "block",
+   "title": "Hologram",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "holographic",
+   "type": "block",
+   "title": "Holographic",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "ios26-liquid-glass",
+   "type": "block",
+   "title": "iOS 26 Liquid Glass Home Screen",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "lens-flare",
+   "type": "block",
+   "title": "Lens Flare",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "light-edge",
+   "type": "block",
+   "title": "Light Edge",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "liquid-glass-notification",
+   "type": "block",
+   "title": "Liquid Glass Notification",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "liquid-glass-widgets",
+   "type": "block",
+   "title": "Liquid Glass Widgets",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "liquid-metal",
+   "type": "block",
+   "title": "Liquid Metal",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "marble",
+   "type": "block",
+   "title": "Marble",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "mesh-gradient",
+   "type": "block",
+   "title": "Mesh Gradient",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "nebula",
+   "type": "block",
+   "title": "Nebula",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "obsidian",
+   "type": "block",
+   "title": "Obsidian",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "plasma",
+   "type": "block",
+   "title": "Plasma",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "plastic",
+   "type": "block",
+   "title": "Plastic",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "prism",
+   "type": "block",
+   "title": "Prism",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "ripples",
+   "type": "block",
+   "title": "Ripples",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "sine-wave",
+   "type": "block",
+   "title": "Sine Wave",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "spiral",
+   "type": "block",
+   "title": "Spiral",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "strands",
+   "type": "block",
+   "title": "Strands",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "stripes",
+   "type": "block",
+   "title": "Stripes",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "sun-burst",
+   "type": "block",
+   "title": "Sun Burst",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "swirl",
+   "type": "block",
+   "title": "Swirl",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "thin-film",
+   "type": "block",
+   "title": "Thin Film",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "vfx-magnetic",
+   "type": "block",
+   "title": "Magnetic",
+   "reason": "its content never draws in this version of Chrome (html-in-canvas), so it renders empty"
+  },
+  {
+   "name": "vfx-portal",
+   "type": "block",
+   "title": "Portal",
+   "reason": "its content never draws in this version of Chrome (html-in-canvas), so it renders empty"
+  },
+  {
+   "name": "vfx-shatter",
+   "type": "block",
+   "title": "Shatter",
+   "reason": "its script fails in this version of HyperFrames"
+  },
+  {
+   "name": "voronoi",
+   "type": "block",
+   "title": "Voronoi",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "water",
+   "type": "block",
+   "title": "Water",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "waveform",
+   "type": "block",
+   "title": "Waveform",
+   "reason": "needs WebGPU: does not render on the CPU"
+  },
+  {
+   "name": "worley-noise",
+   "type": "block",
+   "title": "Worley Noise",
+   "reason": "needs WebGPU: does not render on the CPU"
+  }
+ ]
+}

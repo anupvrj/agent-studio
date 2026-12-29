@@ -1,0 +1,28 @@
+{
+ "id": "hf-yt-circle-pointer",
+ "name": "Pointer Circle + Countdown",
+ "source": "hyperframes",
+ "category": "annotation",
+ "description": "Draw-on annotation ellipse around a target plus a countdown chip that pulses each tick",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "annotation",
+  "countdown",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "yt-circle-pointer.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: yt-circle-pointer",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

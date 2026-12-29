@@ -1,0 +1,58 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+id: reference-lab
+name: Reference lab
+description: "Study a reel or video you like: frame-by-frame hook, separated audio, attention hacks, where people reacted, and the graphics, fonts, animation and transition style. No video is made."
+input:
+  label: Reference link or attached video
+  placeholder: https://www.instagram.com/reel/...
+rules:
+  - global/*
+concurrency: 2
+stages:
+  - id: breakdown
+    agent: reference-breakdown-agent
+    outputs:
+      - name: breakdown
+        file: breakdown.md
+        description: Copy of reference/breakdown.md
+      - name: shots
+        file: shots.json
+        description: Copy of reference/shots.json
+    instructions: Break down every reference link or video into reference/ (frames, separated audio, transcript, shots).
+  - id: hooks
+    agent: hook-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: hooks
+        file: hooks.md
+        description: Copy of reference/hooks.md
+    instructions: Find the hook, the attention hacks and where people reacted most.
+  - id: style
+    agent: style-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: guide
+        file: style-guide.md
+        description: Copy of reference/style-guide.md
+      - name: style
+        file: style.json
+        description: ""
+    instructions: Learn graphics, animation, fonts and transitions from the reference frames.
+layout:
+  breakdown:
+    x: 80
+    y: 160
+  hooks:
+    x: 400
+    y: 60
+  style:
+    x: 400
+    y: 260

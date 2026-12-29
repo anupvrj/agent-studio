@@ -1,0 +1,26 @@
+{
+ "id": "hf-terminal-simulator",
+ "name": "Terminal Simulator",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "A terminal window types commands and streams log output.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "code-animation"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "terminal-simulator.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: terminal-simulator",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

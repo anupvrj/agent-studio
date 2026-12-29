@@ -1,0 +1,27 @@
+{
+ "id": "hf-flowchart",
+ "name": "Flowchart",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Animated decision tree with SVG connectors, sticky-note nodes, cursor interaction, and typing correction",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "diagram",
+  "flowchart",
+  "interactive"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: flowchart",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

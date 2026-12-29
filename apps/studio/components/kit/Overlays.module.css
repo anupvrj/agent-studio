@@ -1,0 +1,39 @@
+.back { position: fixed; inset: 0; z-index: var(--z-overlay); background: var(--shade); display: flex; font-family: var(--font); font-size: 14px; line-height: 20px; color: var(--ink); animation: fade .14s ease-out; }
+/* The panel itself takes the focus when it opens; a ring around all of it says nothing. */
+.drawer:focus, .drawer:focus-visible, .dialog:focus, .dialog:focus-visible { outline: none; }
+.right { justify-content: flex-end; }
+.center { align-items: center; justify-content: center; padding: 24px 16px; }
+.drawer, .dialog { background: #fff; display: flex; flex-direction: column; max-width: 100%; outline: none; min-height: 0; }
+.drawer { height: 100%; animation: slide .2s cubic-bezier(.2, .8, .2, 1); }
+.dialog { border-radius: var(--r-lg); box-shadow: var(--shadow-pop); max-height: 100%; animation: rise .16s ease-out; }
+.head { display: flex; align-items: center; gap: 12px; padding: 25px 28px 0; }
+.titles { flex: 1; min-width: 0; }
+.titles h2 { overflow-wrap: anywhere; }
+.sub { color: var(--text); margin-top: 2px; }
+.dialog .head { align-items: flex-start; }
+.dialog .sub { margin-top: 4px; }
+.body { flex: 1; min-height: 0; overflow: auto; padding: 22px 28px; overscroll-behavior: contain; }
+.dialog .body { padding: 18px 28px 0; }
+.foot { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 18px 28px; }
+.drawer .foot { border-top: 1px solid var(--line); }
+.dialog .foot { padding: 20px 28px 24px; }
+.start { margin-right: auto; display: flex; gap: 8px; }
+
+.anchor { display: inline-flex; }
+.menu { z-index: var(--z-pop); background: #fff; border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: var(--shadow-pop); padding: 6px; overflow: auto; font-family: var(--font); font-size: 14px; line-height: 20px; }
+.item { width: 100%; display: flex; align-items: center; gap: 10px; border: 0; background: none; text-align: left; padding: 8px 10px; border-radius: var(--r-sm); color: var(--ink); font-weight: 500; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.item svg { color: var(--text-2); flex: none; }
+.item:hover, .item:focus { background: var(--blue-soft); outline: none; text-decoration: none; }
+.item[aria-disabled='true'] { color: var(--text-3); cursor: default; background: none; }
+.red, .red svg { color: var(--red); }
+.red:hover, .red:focus { background: var(--red-soft); }
+.sep { height: 1px; background: var(--line-soft); margin: 6px 0; }
+
+@keyframes fade { from { opacity: 0; } }
+@keyframes slide { from { transform: translateX(32px); opacity: 0; } }
+@keyframes rise { from { transform: translateY(8px); opacity: 0; } }
+@media (max-width: 560px) {
+  .drawer { width: 100% !important; }
+  .head { padding: 18px 16px 0; } .body { padding: 18px 16px; } .foot { padding: 14px 16px; }
+  .dialog .body { padding: 16px 16px 0; } .dialog .foot { padding: 18px 16px; }
+}

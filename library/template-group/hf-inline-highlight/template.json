@@ -1,0 +1,64 @@
+{
+ "id": "hf-inline-highlight",
+ "name": "Inline Highlight",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A clean marker-style inline highlight that animates behind text using a CSS scale variable",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "text",
+  "highlight",
+  "caption"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tint",
+   "type": "enum",
+   "default": "yellow",
+   "options": [
+    "yellow",
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Marker colour. Green, blue and violet ride --brand, --accent and --accent-2."
+  },
+  {
+   "name": "thickness",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "thin",
+    "standard",
+    "thick"
+   ],
+   "description": "Height of the marker band behind the text, as a share of the font size."
+  },
+  {
+   "name": "origin",
+   "type": "enum",
+   "default": "left",
+   "options": [
+    "left",
+    "right",
+    "center"
+   ],
+   "description": "Edge the marker grows out of as the scale variable runs from 0 to 1."
+  }
+ ],
+ "entry": "design.html",
+ "component": "inline-highlight.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: inline-highlight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

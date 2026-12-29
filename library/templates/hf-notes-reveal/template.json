@@ -1,0 +1,154 @@
+{
+ "id": "hf-notes-reveal",
+ "name": "Notes Reveal (HyperFrames)",
+ "category": "mock-ui",
+ "description": "A personal note is typed character by character in a notes app - caret riding every letter, the page scrolling up on measured settle curves as each line lands - then cuts to a hand-lettered paper card with a marker headline and a ticked checklist Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a notes-app list typed out",
+  "a checklist or plan"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 24.85,
+  "default": 15
+ },
+ "key_moment": 11.93,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "notes-reveal",
+  "width": 1080,
+  "height": 1920,
+  "duration": 24.85,
+  "fit": "full"
+ },
+ "props": {
+  "title": {
+   "type": "text",
+   "max_chars": 16,
+   "default": "Notes Reveal"
+  },
+  "hl1": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "THE POWER"
+  },
+  "hl2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "OF"
+  },
+  "cl_label": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "RENDER"
+  },
+  "cl_value": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "IN 4K"
+  },
+  "cl_label_2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "SHIP"
+  },
+  "cl_value_2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "TODAY"
+  },
+  "brand_domain": {
+   "type": "text",
+   "max_chars": 29,
+   "default": "hyperframes.heygen.com"
+  },
+  "sb_time": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:41"
+  },
+  "title_l1": {
+   "type": "text",
+   "max_chars": 28,
+   "default": "Things nobody told me"
+  },
+  "title_l2": {
+   "type": "text",
+   "max_chars": 16,
+   "default": "about video."
+  },
+  "sug": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "The"
+  },
+  "sug_2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "My"
+  },
+  "key": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "123"
+  },
+  "image": {
+   "type": "image",
+   "default": "assets/hyperframes-logo-black.svg"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "title": "Notes Reveal",
+  "hl1": "\n              THE POWER\n            ",
+  "hl2": "\n              OF\n            ",
+  "cl_label": "RENDER",
+  "cl_value": "IN 4K",
+  "cl_label_2": "SHIP",
+  "cl_value_2": "TODAY",
+  "brand_domain": "hyperframes.heygen.com",
+  "sb_time": "9:41",
+  "title_l1": "\n                Things nobody told me\n              ",
+  "title_l2": "\n                about video.\n              ",
+  "sug": "The",
+  "sug_2": "My",
+  "key": "\n              123\n            "
+ },
+ "images": {
+  "image": "assets/hyperframes-logo-black.svg"
+ },
+ "layers": [
+  "background",
+  "notes-reveal (sub-composition: open compositions/<scene>-notes-reveal.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "notes-reveal",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hf-hw-arrow",
+ "name": "Hand-Drawn Arrow",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Wobbled draw-on arrow with straight, gentle, and swoop curve poses, a four-way stroke texture matrix (plain/soft/sharp/spray), and a travel-aligned head-arrival stretch pulse with spring recovery; boils while on screen",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "handwritten",
+  "annotation",
+  "arrow",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "hw-arrow.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-arrow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

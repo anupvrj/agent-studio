@@ -1,0 +1,80 @@
+{
+ "id": "hf-mascot-rig",
+ "name": "Mascot Rig",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A speech-bubble mascot built as a layered SVG rig that changes expression and pose on cue - happy, sad or surprised, looking around, blinking, pointing, waving, cheering, drooping and perking up. Mount it to play one action, or cue it from your own timeline through a small window.mascotRig API that scopes every cue to one rig, so several mascots can share a page",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8.6,
+ "tags": [
+  "character",
+  "mascot",
+  "character-animation",
+  "expression",
+  "gesture",
+  "explainer",
+  "svg",
+  "video-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "action",
+   "type": "enum",
+   "default": "wave",
+   "options": [
+    "wave",
+    "cheer",
+    "point-left",
+    "point-right",
+    "sad",
+    "surprised"
+   ],
+   "description": "What the mascot does after it pops in and glances around."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 72,
+   "min": 20,
+   "max": 100,
+   "description": "Rig height as a percentage of the frame's short side."
+  },
+  {
+   "name": "body",
+   "type": "color",
+   "default": "#ececed",
+   "description": "Body and arm fill."
+  },
+  {
+   "name": "ink",
+   "type": "color",
+   "default": "#18181b",
+   "description": "Outlines, eyes, mouth, brows and feet."
+  },
+  {
+   "name": "cheek",
+   "type": "color",
+   "default": "#c6c6c7",
+   "description": "Cheek fill, shown on the happy mood."
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#ff5b36",
+   "description": "The antenna dot, the one accent element."
+  }
+ ],
+ "entry": "design.html",
+ "component": "mascot-rig.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mascot-rig",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

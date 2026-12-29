@@ -1,0 +1,29 @@
+{
+ "id": "hf-caption-emoji-pop",
+ "name": "Emoji Pop",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "Emoji integration with stroked text and horizontal squeeze entrance",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "captions",
+  "caption-style",
+  "emoji",
+  "social"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "caption-emoji-pop.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caption-emoji-pop",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

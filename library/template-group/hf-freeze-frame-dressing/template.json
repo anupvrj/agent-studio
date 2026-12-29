@@ -1,0 +1,31 @@
+{
+ "id": "hf-freeze-frame-dressing",
+ "name": "Freeze-Frame Dressing",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "Timeline-driven paper, tape, and flash dressing for a freeze-frame or background-removed subject",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "freeze-frame",
+  "cutout",
+  "scrapbook",
+  "paper",
+  "social",
+  "overlay",
+  "media-treatment-overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: freeze-frame-dressing",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

@@ -1,0 +1,49 @@
+{
+ "id": "hf-multiplayer-cursors",
+ "name": "Multiplayer Cursors",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Labeled collaborator cursors with token-derived colors and soft glows drift from spread positions into a shared center zone, proving live multiplayer presence.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "cursor",
+  "pointer",
+  "multiplayer",
+  "collaboration",
+  "presence",
+  "loop",
+  "prove"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "cursorCount",
+   "type": "number",
+   "default": 4,
+   "min": 2,
+   "max": 6,
+   "description": "Number of labeled collaborator cursors."
+  },
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "Ana,Ken,Wen,Mia",
+   "description": "Comma-separated cursor names, in order."
+  }
+ ],
+ "entry": "design.html",
+ "component": "multiplayer-cursors.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: multiplayer-cursors",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

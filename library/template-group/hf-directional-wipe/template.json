@@ -1,0 +1,49 @@
+{
+ "id": "hf-directional-wipe",
+ "name": "Directional Wipe",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A directional scene push that slides one panel over another.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "palette",
+   "type": "enum",
+   "default": "slate",
+   "options": [
+    "slate",
+    "teal",
+    "ember"
+   ],
+   "description": "Theme token for the ring marking the incoming panel. Slate rides --accent, teal --brand, ember --accent-2; each falls back to a neutral hairline."
+  },
+  {
+   "name": "corner",
+   "type": "enum",
+   "default": "rounded",
+   "options": [
+    "square",
+    "rounded",
+    "soft"
+   ],
+   "description": "Corner radius of the transition card."
+  }
+ ],
+ "entry": "design.html",
+ "component": "directional-wipe.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: directional-wipe",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

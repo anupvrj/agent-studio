@@ -1,0 +1,42 @@
+<!-- checklist-ticks: a dark table card (label + command/value per row) slides in from the left on a slight 3D turn, then a
+     green tick (or red cross) pops beside each row, 0.1 s apart. Source: Claude skills reel s08 "readme-ticks";
+     the real README table capture is rebuilt as HTML rows so it takes any content. -->
+<style>
+/* Repo Dive kit (Claude skills reel. Paste into a template's <style>; the compiler scopes it to the clip. */
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.table{background:#0D1117;border-radius:34px;box-shadow:0 50px 110px rgba(28,28,60,.35);width:100%;height:100%;transform:rotateY(9deg) rotateZ(-1.5deg);overflow:hidden;padding:18px 0;color:#E6EDF3}
+.table .hd{display:flex;padding:0 44px;height:92px;align-items:center;font:700 34px/1 var(--font-body);color:#8B949E;letter-spacing:.02em;text-transform:uppercase;border-bottom:2px solid #30363D}
+.table .row{display:flex;align-items:center;gap:28px;padding:0 44px;border-bottom:2px solid #21262D}
+.table .row:last-child{border-bottom:0}
+.table .l{flex:1;font:600 44px/1.15 var(--font-body);letter-spacing:-.01em}
+.table .v{font:500 36px/1 var(--font-mono);background:#161B22;border:2px solid #30363D;border-radius:14px;padding:14px 20px;color:#C9D1D9;white-space:nowrap}
+.mark{border-radius:50%;display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:var(--mc);box-shadow:0 20px 46px color-mix(in srgb,var(--mc) 50%,transparent),0 4px 0 rgba(255,255,255,.4) inset}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-good) 22%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-accent) 14%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="table-space" style="left:60px;top:340px;width:960px;height:860px;perspective:1600px">
+<div class="layer" data-name="table" style="left:20px;top:0;width:740px;height:{{= 36 + (header ? 92 : 0) + rows.length * row_h }}px"><div class="in" id="{{sid}}-table" style="width:100%;height:100%;perspective:1600px;perspective-origin:460px 430px"><div class="table">
+{{#header}}<div class="hd">{{header}}</div>{{/header}}
+{{#rows}}<div class="row" style="height:{{row_h}}px"><div class="l">{{label}}</div>{{#value}}<div class="v">{{value}}</div>{{/value}}</div>
+{{/rows}}</div></div></div>
+</div>
+{{#rows}}<div class="layer" data-name="mark-{{@n}}" style="left:{{= 850 - i*4 }}px;top:{{= 340 + 18 + (header ? 92 : 0) + i*row_h + row_h/2 - 66 }}px;width:132px;height:132px"><div class="in mark" id="{{sid}}-mark-{{@n}}" style="--mc:var({{^bad}}--c-good{{/bad}}{{#bad}}--c-bad{{/bad}})">{{^bad}}<svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>{{/bad}}{{#bad}}<svg width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>{{/bad}}</div></div>
+{{/rows}}</div></div>
+<script>
+const R = {{json rows}}, first = Math.min(D - 0.5, {{ticks_at}});
+tl.fromTo("#{{sid}}-table", {x:-1100}, {x:0,duration:0.35,ease:"expo.out",immediateRender:true}, T(0));
+R.forEach((r, k) => { const el = "#{{sid}}-mark-" + (k + 1), at = r.at ?? first + k * 0.1;
+  tl.fromTo(el, {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(at));
+  tl.fromTo(el, {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(at)); });
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+</script>

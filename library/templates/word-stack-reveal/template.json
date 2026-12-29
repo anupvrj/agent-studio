@@ -1,0 +1,19 @@
+{
+ "id": "word-stack-reveal", "name": "Numbered word stack with proof", "category": "list",
+ "description": "Dark stage over a blurred real page. 2-3 big serif words stack down the frame ('Find. / Prove. / Fix.'); each rises on its cue word and a proof strip (a real screenshot crop or a text line) pops under it with a red, amber or green ring.",
+ "best_for": ["a 3-step method said as three words", "numbered list reveal with evidence per step", "rule of three"],
+ "duration": {"min": 2, "max": 6, "default": 4},
+ "key_moment": 3.6, "theme": "default", "clip_class": "stage",
+ "props": {
+  "items": {"type": "list", "max_items": 3, "item": {"word": {"type": "text", "max_chars": 8}, "image": {"type": "image"}, "position": {"type": "text"}, "size": {"type": "text"}, "proof_text": {"type": "text", "max_chars": 34}, "ring": {"type": "color"}, "at": {"type": "number"}},
+   "default": [{"word": "Find.", "image": "assets/page-safe-check.png", "position": "-582.1px -635.5px", "size": "2969.7px auto", "ring": "var(--c-bad)"},
+               {"word": "Prove.", "image": "assets/terminal-safe-check.png", "position": "-784px -1009.7px", "size": "5939.4px auto", "ring": "var(--c-mark)"},
+               {"word": "Fix.", "proof_text": "Suggests the fix, line by line", "ring": "var(--c-good)"}]},
+  "bg_image": {"type": "image", "default": "assets/terminal-safe-check.png"},
+  "top": {"type": "number", "default": 306},
+  "gap": {"type": "number", "default": 300}
+ },
+ "layers": ["background", "panel-space", "shade", "word-1..3", "proof-1..3"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s27-s29", "note": "evidence-find, evidence-prove, evidence-stack merged"}
+}

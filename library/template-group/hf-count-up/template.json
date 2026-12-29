@@ -1,0 +1,87 @@
+{
+ "id": "hf-count-up",
+ "name": "Count Up",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A token-native stat counter that eases between values, counting up or down, and lands with a restrained scale pulse.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "proof",
+  "stats",
+  "counter",
+  "number",
+  "countdown",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "start",
+   "type": "number",
+   "default": 0,
+   "description": "First value shown by the count."
+  },
+  {
+   "name": "end",
+   "type": "number",
+   "default": 100,
+   "description": "Final value where the count lands."
+  },
+  {
+   "name": "prefix",
+   "type": "string",
+   "default": "",
+   "description": "Optional text shown before the value."
+  },
+  {
+   "name": "suffix",
+   "type": "string",
+   "default": "%",
+   "description": "Optional text shown after the value."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the count."
+  },
+  {
+   "name": "glow",
+   "type": "boolean",
+   "default": false,
+   "description": "Optional soft accent glow under the count. Off by default."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the landed value holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "count-up.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: count-up",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

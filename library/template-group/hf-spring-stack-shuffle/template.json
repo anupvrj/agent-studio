@@ -1,0 +1,69 @@
+{
+ "id": "hf-spring-stack-shuffle",
+ "name": "Spring Stack Shuffle",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A stack of 3 to 5 slotted cards reshuffles on cues: the back card throws over the top and lands at the front with real mass, the rest compress and resettle; cues that land mid-flight redirect the moving cards with velocity preserved.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "physics",
+  "stack",
+  "interruptible-spring"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "cards",
+   "type": "number",
+   "default": 4,
+   "min": 3,
+   "max": 5,
+   "description": "Number of cards in the stack, 3 to 5."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "0.9, 1.7, 1.95",
+   "description": "Comma-separated seconds from mount start; each cue throws the back card to the front. Cues inside a running throw redirect it mid-flight, velocity preserved. Empty keeps the default rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Active-card ring color from the contract token map."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the settled stack holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "spring-stack-shuffle.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: spring-stack-shuffle",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

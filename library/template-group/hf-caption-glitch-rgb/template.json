@@ -1,0 +1,49 @@
+{
+ "id": "hf-caption-glitch-rgb",
+ "name": "Glitch RGB captions (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "caption",
+ "description": "RGB chromatic aberration with CRT scanline overlay Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+ "best_for": [
+  "glitch",
+  "cyber",
+  "tech"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4,
+ "duration_range": {
+  "min": 1,
+  "max": 600,
+  "default": 30
+ },
+ "theme": "default",
+ "tags": [
+  "caption",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "bottom",
+   "type": "number",
+   "default": 470,
+   "description": "px from the bottom of the frame to the caption line (>= 420)"
+  }
+ ],
+ "layers": [
+  "caption-glitch-rgb (sub-composition)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-caption-glitch-rgb",
+ "origin": "library/templates/hf-caption-glitch-rgb",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "component": "caption-glitch-rgb",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 3
+}

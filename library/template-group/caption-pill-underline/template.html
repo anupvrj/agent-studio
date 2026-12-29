@@ -1,0 +1,13 @@
+<!-- caption-pill-underline: a white pill low on screen; words turn from grey to ink as spoken, the key word turns accent with
+     an accent underline. Source: resume reel. -->
+<style>
+.cap .pu-chunk{position:absolute;inset:0;text-align:center;white-space:nowrap}
+.cap .pu-pill{display:inline-block;height:132px;padding:0 60px;border-radius:66px;background:var(--c-card);box-shadow:0 14px 40px rgba(60,45,30,.22);font:800 58px/132px var(--font-head);letter-spacing:-.02em;white-space:nowrap;color:color-mix(in srgb,var(--c-muted) 85%,var(--c-bg))}
+.cap .pu-pill u{text-decoration-color:transparent;text-decoration-thickness:6px;text-underline-offset:10px}
+</style>
+<div class="layer" data-name="caption: {{text}}" style="left:40px;top:{{top}}px;width:1000px;height:132px"><div class="pu-chunk" id="{{cid}}-in"><div class="pu-pill">{{#words}}{{#key}}<u id="{{cid}}-u">{{/key}}<span id="{{cid}}-w{{j}}">{{w}}</span>{{#key}}</u>{{/key}}{{^@last}} {{/@last}}{{/words}}</div></div></div>
+<script>
+tl.fromTo("#" + C + "-in", {opacity:0, scale:0.94}, {opacity:1, scale:1, duration:0.12, ease:"power2.out", immediateRender:true}, S);
+W.forEach((w) => { tl.set("#" + C + "-w" + w.j, {color: w.key ? "var(--c-accent-text, var(--c-accent))" : "var(--c-ink)"}, w.at);
+  if (w.key) tl.set("#" + C + "-u", {textDecorationColor:"var(--c-accent-text, var(--c-accent))"}, w.at); });
+</script>

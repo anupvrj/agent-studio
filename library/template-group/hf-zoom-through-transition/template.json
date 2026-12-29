@@ -1,0 +1,61 @@
+{
+ "id": "hf-zoom-through-transition",
+ "name": "Zoom Through Transition",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transition that zooms through a focal card into the next scene.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "from-label",
+   "type": "string",
+   "default": "Before",
+   "description": "Caption on the outgoing scene, the one on screen when the transition starts."
+  },
+  {
+   "name": "to-label",
+   "type": "string",
+   "default": "Zoom Through Transition",
+   "description": "Caption on the incoming scene, the one the timeline wipes into frame."
+  },
+  {
+   "name": "depth",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Multiplies how far both scenes travel and how hard the outgoing one blurs, so the push covers a shorter or longer run in the same time."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "blue",
+    "green",
+    "violet"
+   ],
+   "description": "Theme token for the ring marking the incoming scene. Blue rides --accent, green --brand, violet --accent-2; each falls back to a neutral hairline."
+  }
+ ],
+ "entry": "design.html",
+ "component": "zoom-through-transition.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: zoom-through-transition",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

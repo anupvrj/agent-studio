@@ -1,0 +1,30 @@
+.anchor { display: block; position: relative; margin-bottom: 10px; }
+.smallAnchor { margin: 0; } .phoneAnchor { margin: 0 auto; min-width: 0; }
+.box { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; height: 46px; padding: 0 10px 0 9px; border: 1px solid var(--line-strong); border-radius: var(--r); background: #fff; color: var(--text-3); font-family: var(--font); font-size: 14px; line-height: 20px; text-align: left; cursor: pointer; }
+.box:hover:not(:disabled) { border-color: #b8c0cf; } .box:disabled { cursor: default; }
+.box b { flex: 1; min-width: 0; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .box svg { flex: none; }
+.phoneAnchor .box { height: 42px; max-width: 220px; }
+.small { width: 40px; height: 40px; border-radius: var(--r); }
+.box:focus-visible, .small:focus-visible, .item:focus-visible, .act:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.blank { width: 28px; height: 28px; border-radius: 6px; background: var(--track); }
+.dot { position: absolute; top: -3px; right: -3px; width: 9px; height: 9px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 2px var(--side); }
+
+.menu { z-index: var(--z-pop); width: 300px; padding: 12px 8px 8px; border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; box-shadow: var(--shadow-pop); overflow: auto; font-family: var(--font); font-size: 14px; line-height: 20px; color: var(--text); }
+.menu p { padding: 0 10px; margin: 0 0 6px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--text-2); }
+.menu hr { border: 0; border-top: 1px solid var(--line-soft); margin: 7px 0; }
+.item, .act { display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 10px; border: 0; border-radius: var(--r); background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.act { padding: 8px 12px; font-weight: 500; } .act svg { color: var(--text); flex: none; }
+.item:hover, .item:focus, .act:hover, .act:focus { background: var(--blue-soft); outline: none; } .item[aria-checked='true'] { background: var(--side); }
+.item > span:nth-child(2) { flex: 1; min-width: 0; } .item b { display: block; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .item small { display: block; font-size: 13px; line-height: 18px; color: var(--text); }
+.item em { flex: none; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 10px; background: #ffe39a; color: var(--amber-ink); font: 700 12px/19px var(--font); text-align: center; } .check { flex: none; color: var(--blue); }
+@media (max-width: 560px) { .menu { top: auto !important; left: 0 !important; right: 0 !important; bottom: 0 !important; width: auto; max-width: none !important; max-height: 80vh !important; padding: 20px 14px calc(20px + env(safe-area-inset-bottom)); border-radius: 16px 16px 0 0; box-shadow: 0 0 0 100vmax var(--shade); } .menu p { font-size: 18px; line-height: 26px; font-weight: 600; color: var(--ink); margin-bottom: 10px; } .act { min-height: 44px; } }
+
+.form { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+.label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--ink); }
+.picks { display: flex; flex-wrap: wrap; gap: 8px; margin-left: -5px; } .picks button { display: flex; padding: 5px; border: 2px solid transparent; border-radius: 12px; background: none; cursor: pointer; } .picks button:hover { border-color: var(--line-strong); } .picks button[aria-checked='true'] { border-color: var(--blue); } .picks button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.facts { padding: 14px 16px; border-radius: 10px; background: var(--band); } .facts > b { font-weight: 600; color: var(--ink); } .facts ul { display: grid; gap: 7px; margin: 7px 0 0; padding: 0; list-style: none; } .facts li { display: flex; gap: 10px; color: var(--text); } .facts svg { flex: none; margin-top: 2px; } .facts .green { color: var(--green-ink); }
+.facts + .facts { margin-top: -8px; }
+.moving b { display: block; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; } .moving span { font-size: 13px; line-height: 19px; color: var(--text-3); }
+
+/* the heading of a part that belongs to one workspace */
+.head { display: flex; align-items: center; gap: 10px; font-size: 18px; line-height: 26px; } .headSub { margin: 4px 0 14px; }

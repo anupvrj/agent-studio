@@ -1,0 +1,82 @@
+{
+ "id": "hf-light-sweep-pass",
+ "name": "Light Sweep Pass",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A traveling key light re-shades a slotted scene: a soft diagonal gradient band crosses the frame once while every per-element highlight and shadow shifts in lockstep (all driven by one --light-x property), then the light settles into a resting key. Quiet, expensive-feeling; the scene itself never moves. Callers fill the named scene slot; a token hero-and-cards default renders when it is left empty.",
+ "best_for": [
+  "texture"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "overlay",
+  "light",
+  "sweep",
+  "slots",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "angle",
+   "type": "number",
+   "default": 115,
+   "min": 60,
+   "max": 160,
+   "description": "Band and highlight gradient angle in degrees."
+  },
+  {
+   "name": "sweep_at",
+   "type": "number",
+   "default": 0.9,
+   "min": 0,
+   "max": 8,
+   "description": "Seconds after mount start when the band starts crossing."
+  },
+  {
+   "name": "strength",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "subtle",
+    "standard"
+   ],
+   "description": "Band opacity and highlight bloom multiplier."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Tint inside the band and the highlight blooms."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. None holds the settled key."
+  }
+ ],
+ "entry": "design.html",
+ "component": "light-sweep-pass.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: light-sweep-pass",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

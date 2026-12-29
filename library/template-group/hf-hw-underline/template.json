@@ -1,0 +1,28 @@
+{
+ "id": "hf-hw-underline",
+ "name": "Squiggle Marks",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Hand-drawn squiggle underline, double-pass strikethrough, and bracket marks that draw on",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "handwritten",
+  "annotation",
+  "text-treatment"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "hw-underline.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-underline",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

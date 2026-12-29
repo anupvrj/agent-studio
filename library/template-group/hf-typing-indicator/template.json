@@ -1,0 +1,58 @@
+{
+ "id": "hf-typing-indicator",
+ "name": "Typing Indicator",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "The three-dot chat bubble that says someone is writing: it pops in at the thread's edge exactly as messaging apps do, holds while the reply is coming, and vanishes when the message lands",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "video-primitive",
+  "chat",
+  "mock-ui",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "size",
+   "type": "number",
+   "default": 124,
+   "min": 80,
+   "max": 220,
+   "description": "Bubble width in pixels; dots and tail scale with it."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "dark",
+   "options": [
+    "dark",
+    "light"
+   ],
+   "description": "Dark is the reference iOS bubble; light suits bright chat grounds."
+  },
+  {
+   "name": "tail",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "The two shrinking circles anchoring the bubble to the sender side."
+  }
+ ],
+ "entry": "design.html",
+ "component": "typing-indicator.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: typing-indicator",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

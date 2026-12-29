@@ -1,0 +1,31 @@
+{
+ "id": "hf-mark-to-wordmark",
+ "name": "Mark to Wordmark",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "A tilted product window pushes in on its tiny sidebar logo, which hands off to a large two-part mark; the mark slides aside and the wordmark unfolds from behind it letter by letter with a tagline.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 9.4,
+ "tags": [
+  "logo",
+  "outro",
+  "reveal",
+  "wordmark",
+  "showcase",
+  "launch-film",
+  "branding"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mark-to-wordmark",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "MIT"
+ },
+ "poster": 2
+}

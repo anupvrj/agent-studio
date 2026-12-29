@@ -1,0 +1,28 @@
+{
+ "id": "hf-stagger-lattice",
+ "name": "Stagger Lattice",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A staggered grid reveal inspired by Anime.js v4 stagger utilities, implemented with GSAP for HyperFrames.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "advanced-motion",
+  "anime-inspired",
+  "hyperframes-native"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "stagger-lattice.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: stagger-lattice",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

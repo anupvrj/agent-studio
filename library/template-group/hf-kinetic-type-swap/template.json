@@ -1,0 +1,79 @@
+{
+ "id": "hf-kinetic-type-swap",
+ "name": "Kinetic Type Swap",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A held sentence keeps its fixed text in place while one widest-word masked slot rolls through alternatives and settles on the final option.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "kinetic-type",
+  "word-swap",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "prefix",
+   "type": "string",
+   "default": "Ship",
+   "description": "Fixed sentence text before the rolling word slot."
+  },
+  {
+   "name": "options",
+   "type": "string",
+   "default": "faster,smarter,together",
+   "description": "Comma-separated words shown in the rolling slot."
+  },
+  {
+   "name": "suffix",
+   "type": "string",
+   "default": "",
+   "description": "Fixed sentence text after the rolling word slot."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds (from mount start) for each word swap. Empty keeps the authored even spread."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the rolling word slot."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the sentence holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "kinetic-type-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: kinetic-type-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

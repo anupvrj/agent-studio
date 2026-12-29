@@ -1,0 +1,18 @@
+/* One big chat in the middle; what is opened stands to its right (Figma: Chat first, results on the right). */
+.room { position: relative; display: flex; height: 100%; min-height: 0; overflow: clip; background: #fff; }
+.chat { flex: 1; min-width: 0; display: flex; flex-direction: column; min-height: 0; }
+.track { flex: none; width: 100%; max-width: 768px; margin: 0 auto; padding: 0 24px; }
+.talk { flex: 1; min-height: 0; } .load { max-width: 768px; margin: 0 auto; padding: 40px 24px; }
+.panel { position: relative; flex: 1; min-width: 0; min-height: 0; overflow: clip; background: #fff; } .panel:focus { outline: none; }
+.split .chat { flex: none; width: clamp(var(--min), var(--chat), calc(100% - var(--other))); }
+.list .chat { flex: 1; width: auto; } .list .panel { flex: none; width: 400px; border-left: 1px solid var(--line); }
+.wide .chat, .wide .divider { display: none; }
+.divider { position: relative; flex: none; width: 1px; background: var(--line); cursor: col-resize; touch-action: none; }
+.divider::before { content: ''; position: absolute; inset: 0 -5px; z-index: 2; } .divider::after { content: ''; position: absolute; inset: 0 -1px; background: transparent; transition: background .12s; }
+.divider:hover::after, .dragging::after { background: var(--blue); } .divider:focus-visible { outline: none; } .divider:focus-visible::after { background: var(--blue); inset: 0 -2px; }
+/* A phone or a small window: the result takes the whole page, and closing it brings the chat back. */
+@media (max-width: 999px) {
+  .split .chat, .list .chat { flex: 1; width: auto; visibility: hidden; } .divider { display: none; }
+  .panel, .list .panel { position: absolute; inset: 0; width: auto; border: 0; z-index: 3; }
+}
+@media (max-width: 760px) { .track { padding: 0 8px; } }

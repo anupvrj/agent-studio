@@ -1,0 +1,31 @@
+{
+ "id": "hf-camcorder-hud",
+ "name": "Camcorder HUD",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "Responsive REC, battery, editable date placeholder, and timeline-driven counter overlay for creator-camera and camcorder treatments",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "camcorder",
+  "camera",
+  "recording",
+  "hud",
+  "overlay",
+  "creator",
+  "media-treatment-overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: camcorder-hud",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

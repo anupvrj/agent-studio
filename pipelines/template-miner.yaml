@@ -1,0 +1,47 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+# Template miner: viral reels in, derived template specs out. Source reels and frames stay private on this Mac
+# (library/mined/SLUG/reference); the product shows only template.json, SKILL.md and previews rendered from our own
+# library templates, with the creator credited.
+id: template-miner
+name: Template miner
+description: "Learn reel templates from viral reels: one Sonnet session per reel decodes it locally and writes a template spec (hook, scenes on a timing grid, layout, type, palette, motion, transitions, captions, sound, pacing, performance) plus a style SKILL.md, mapped to our scene templates. Then a tool rebuilds the mined index, the missing-components list and our own previews. No voice, no render, no ElevenLabs."
+input:
+  label: Reel links or video files, one per line (or a .txt file that lists them)
+  placeholder: "https://www.instagram.com/reel/...\nhttps://www.instagram.com/reel/...\n~/Downloads/viral/reel3.mp4"
+rules:
+  - global/*
+concurrency: 4
+stages:
+  - id: list
+    tool: steps/mine-list.mjs
+    outputs:
+      - name: items
+        file: items.json
+        description: One item per reel, minus reels already mined
+  - id: mine
+    agent: template-miner-agent
+    needs: [list]
+    inputs: [list.items]
+    forEach:
+      from: list.items
+      path: ""
+    maxParallel: 4
+    outputs:
+      - name: items
+        file: items.json
+        description: One mined template per item (library/mined/SLUG/template.json + SKILL.md)
+    instructions: "Mine only your one reel, as your agent file says: run steps/mine-one.py, then one vision pass, then template.json and SKILL.md in library/mined/<slug>/."
+  - id: index
+    tool: steps/mine-index.mjs
+    needs: [mine]
+    outputs:
+      - name: index
+        file: index.json
+        description: Copy of library/mined/index.json
+      - name: missing
+        file: missing-components.json
+        description: Components no library template covers, with counts
+layout:
+  list: {x: 80, y: 80}
+  mine: {x: 380, y: 80}
+  index: {x: 680, y: 80}

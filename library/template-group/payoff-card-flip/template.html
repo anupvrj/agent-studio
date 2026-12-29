@@ -1,0 +1,32 @@
+<!-- payoff-card-flip: the payoff. A muted "before" card sits tilted behind; the green payoff card flips over in 3D
+     (rotationY -180 to 0) with a tick badge, a sans line and a big serif key. Source: Claude skills reel s30. -->
+<style>
+/* Repo Dive kit (Claude skills reel. Paste into a template's <style>; the compiler scopes it to the clip. */
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.before{left:120px;top:400px;width:840px;height:720px;border-radius:60px;background:linear-gradient(160deg,color-mix(in srgb,var(--c-bad) 80%,#fff),var(--c-bad));transform:rotateY(48deg) rotateZ(-11deg) translateX(-190px);opacity:.75;filter:blur(3px)}
+.pose{border-radius:64px;background:linear-gradient(160deg,var(--c-good),color-mix(in srgb,var(--c-good) 70%,#000));color:#fff;box-shadow:30px 70px 140px color-mix(in srgb,var(--c-good) 48%,transparent),0 5px 0 rgba(255,255,255,.4) inset;width:100%;height:100%;backface-visibility:hidden;transform:rotateY(-13deg) rotateX(5deg) rotateZ(2.5deg)}
+.badge{left:64px;top:62px;width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-good) 30%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-good) 18%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="flip-space" style="inset:0;perspective:1500px"><div class="layer before" data-name="before-card"></div>
+<div class="layer" data-name="payoff-card" style="left:110px;top:390px;width:860px;height:750px;perspective:1500px;perspective-origin:430px 570px"><div class="in" id="{{sid}}-card" style="width:100%;height:100%;transform-style:preserve-3d"><div class="pose">
+<div class="layer badge" data-name="tick"><svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+<div class="layer head" data-name="headline" style="left:64px;top:324px;font-size:136px">{{headline}}</div>
+<div class="layer serif" data-name="headline-key" style="left:60px;top:456px;font-size:230px;color:#fff">{{headline_key}}</div>
+</div></div></div></div>
+</div></div>
+<script>
+tl.fromTo("#{{sid}}-card", {rotationY:-180}, {rotationY:0,duration:0.5,ease:"power2.inOut",immediateRender:true}, T(Math.min(D - 0.6, {{flip_at}})));
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+</script>

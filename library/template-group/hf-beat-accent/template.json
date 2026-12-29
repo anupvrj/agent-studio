@@ -1,0 +1,59 @@
+{
+ "id": "hf-beat-accent",
+ "name": "Beat Accent",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A single music-hit sting: impact flash, micro scale-pulse on the subject, immediate decay.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "effects",
+  "burst",
+  "sting",
+  "emphasize",
+  "impact"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "BOOM",
+   "description": "Word or short label emphasized by the beat hit."
+  },
+  {
+   "name": "flashColor",
+   "type": "enum",
+   "default": "accent",
+   "options": [
+    "accent",
+    "soft",
+    "bright"
+   ],
+   "description": "Token-backed accent tone used by the radial flash."
+  },
+  {
+   "name": "intensity",
+   "type": "number",
+   "default": 1,
+   "min": 0.5,
+   "max": 2,
+   "description": "Strength of the scale pulse, flash, and shake."
+  }
+ ],
+ "entry": "design.html",
+ "component": "beat-accent.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: beat-accent",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

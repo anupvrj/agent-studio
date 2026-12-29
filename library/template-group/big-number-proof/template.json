@@ -1,0 +1,106 @@
+{
+ "id": "big-number-proof",
+ "name": "Big percentage + proof crop",
+ "source": "our-library",
+ "category": "stat",
+ "description": "A rounded paper window with a close crop of a real document drops in and a hand-drawn ring circles the proof; then a huge accent number counts up above it (19% ... 58%) with its source line, and pulses once.",
+ "best_for": [
+  "a survey or study percentage tied to something on a page",
+  "'X% of people do Y' with proof",
+  "a stat next to the mistake it is about"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3.3,
+ "duration_range": {
+  "min": 2.2,
+  "max": 5,
+  "default": 3.3
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "stat"
+ ],
+ "params": [
+  {
+   "name": "value",
+   "type": "number",
+   "default": 58
+  },
+  {
+   "name": "value_text",
+   "type": "text",
+   "max_chars": 4,
+   "default": "58%"
+  },
+  {
+   "name": "number_px",
+   "type": "number",
+   "default": 440
+  },
+  {
+   "name": "source",
+   "type": "text",
+   "max_chars": 34,
+   "default": "CareerBuilder survey, 2013"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/resume.png",
+   "description": "the document (screenshot or page render)"
+  },
+  {
+   "name": "crop_w",
+   "type": "number",
+   "default": 1800,
+   "description": "the image's width inside the 920x440 window (zoom)"
+  },
+  {
+   "name": "crop_x",
+   "type": "number",
+   "default": -617
+  },
+  {
+   "name": "crop_y",
+   "type": "number",
+   "default": -1543
+  },
+  {
+   "name": "crop_rot",
+   "type": "number",
+   "default": 0
+  },
+  {
+   "name": "ring",
+   "type": "object",
+   "default": {
+    "x": 288,
+    "y": 252,
+    "w": 205,
+    "h": 100
+   },
+   "description": "{x,y,w,h} in window px; null for none"
+  },
+  {
+   "name": "number_at",
+   "type": "number",
+   "default": 1.1
+  }
+ ],
+ "layers": [
+  "big-number",
+  "source",
+  "proof-window"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "big-number-proof",
+ "origin": "library/templates/big-number-proof",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s18"
+ },
+ "poster": 6
+}

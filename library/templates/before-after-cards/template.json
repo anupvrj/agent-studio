@@ -1,0 +1,20 @@
+{
+ "id": "before-after-cards", "name": "Before vs after cards", "category": "comparison",
+ "description": "Red/green split-tinted room. The 'without' card (cross + title + bullets) slides in from the left and marker highlights wipe over its worst lines; then the 'with' card rises from below with a green ring and a logo tile pops on its corner.",
+ "best_for": ["without X vs with X", "old way vs new way", "problem then fix in one scene"],
+ "duration": {"min": 2.5, "max": 5, "default": 3.7},
+ "key_moment": 3.4, "theme": "default",
+ "props": {
+  "before_title": {"type": "text", "max_chars": 22, "default": "Without Docs Kit"},
+  "before_lines": {"type": "list", "max_items": 4, "item": {"text": {"type": "text", "max_chars": 40}, "mark": {"type": "boolean"}},
+   "default": [{"text": "Code examples are a year out of date"}, {"text": "Hallucinated APIs that don't exist", "mark": true}, {"text": "Answers for old package versions"}]},
+  "after_title": {"type": "text", "max_chars": 22, "default": "With Docs Kit"},
+  "after_lines": {"type": "list", "max_items": 3, "item": {"type": "text", "max_chars": 40}, "default": ["Pulls current docs from the source", "and hands them to your coding agent"]},
+  "logo": {"type": "image", "default": "assets/logo-docs-kit.png"},
+  "marks_at": {"type": "number", "default": 1.31},
+  "after_at": {"type": "number", "default": 2.47}
+ },
+ "layers": ["background", "before-card (marker-n)", "after-card", "logo"],
+ "transitions": {"in": ["hard-cut", "whip"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s11", "note": "without-with"}
+}

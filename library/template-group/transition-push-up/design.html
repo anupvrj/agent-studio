@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{background:var(--c-bg);color:var(--c-ink)}
+#s01.dark{background:var(--c-dark);color:#fff}
+#s01 .line{left:90px;top:760px;width:900px;height:300px;display:flex;align-items:center;justify-content:center}
+#s01 .line .in{font:800 120px/1 var(--font-head);letter-spacing:-.05em;text-align:center}
+#s02{background:var(--c-bg);color:var(--c-ink)}
+#s02.dark{background:var(--c-dark);color:#fff}
+#s02 .line{left:90px;top:760px;width:900px;height:300px;display:flex;align-items:center;justify-content:center}
+#s02 .line .in{font:800 120px/1 var(--font-head);letter-spacing:-.05em;text-align:center}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="3">
+<!-- s01 | template bg-plain |  -->
+<div id="s01" class="clip shot tpl-bg-plain light" data-name="s01 bg-plain" data-track-kind="graphics" data-start="0" data-duration="1.5" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer line" data-name="text"><div class="in" id="s01-text">Scene A</div></div>
+</div></div>
+</div>
+<!-- s02 | template bg-plain |  -->
+<div id="s02" class="clip shot tpl-bg-plain dark" data-name="s02 bg-plain" data-track-kind="graphics" data-start="1.5" data-duration="1.5" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:2">
+<div class="layer full" data-name="transition"><div class="fx" id="s02-fx">
+<div class="layer line" data-name="text"><div class="in" id="s02-text">Scene B</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template bg-plain
+{ const S = 0, D = 1.5, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo("#s01-text", {opacity:0, y:40}, {opacity:1, y:0, duration:0.35, ease:"expo.out", immediateRender:true}, T(0.05));
+
+tl.to("#s01-fx",{y:-1920,duration:0.3,ease:"power2.in"},T(D - 0.3));
+}
+// s02 | template bg-plain
+{ const S = 1.5, D = 1.5, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo("#s02-text", {opacity:0, y:40}, {opacity:1, y:0, duration:0.35, ease:"expo.out", immediateRender:true}, T(0.05));
+
+tl.fromTo("#s02-fx",{y:1920},{y:0,duration:0.38,ease:"expo.out",immediateRender:true},T(0));
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

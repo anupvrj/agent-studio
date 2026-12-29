@@ -1,0 +1,25 @@
+{
+ "id": "transition-flash",
+ "name": "Flash (white dip)",
+ "category": "transition",
+ "description": "A camera-flash cut: the outgoing scene burns to white and the next one comes back from white. Use once or twice per reel, on a reveal.",
+ "best_for": [
+  "a reveal or a result",
+  "a big number landing",
+  "a turn in the story"
+ ],
+ "duration": {
+  "min": 0.15,
+  "max": 0.5,
+  "default": 0.3
+ },
+ "key_moment": 1.6,
+ "theme": "default",
+ "usage": "set a scene's transition_in and/or the previous scene's transition_out to \"flash\" (both sides for the full effect)",
+ "props": {},
+ "layers": [],
+ "source": {
+  "run": "library",
+  "note": "brightness flash, no overlay element"
+ }
+}

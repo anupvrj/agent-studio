@@ -1,0 +1,33 @@
+{
+ "id": "v-glass-shard-title",
+ "name": "Glass Shard Title (vertical)",
+ "source": "vertical",
+ "category": "kinetic-text",
+ "description": "Glass shards fly in through fog and tile themselves into the headline.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 12.16,
+ "tags": [
+  "3d-motion",
+  "title-card",
+  "glass",
+  "voronoi",
+  "shards",
+  "fog",
+  "hdr"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-glass-shard-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-glass-shard-title",
+ "notes": "Laid out again for a vertical frame.",
+ "poster": 3
+}

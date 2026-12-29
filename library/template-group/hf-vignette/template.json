@@ -1,0 +1,29 @@
+{
+ "id": "hf-vignette",
+ "name": "Vignette",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "Cinematic radial vignette overlay using a pure-CSS gradient — darkens the edges to pull focus toward the center",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "vignette",
+  "overlay",
+  "cinematic",
+  "effect"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "vignette.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vignette",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

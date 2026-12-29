@@ -1,0 +1,27 @@
+/* Base styles for the whole app. Views never add global CSS: they use a CSS module and the tokens. */
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font); font-size: 14px; line-height: 20px; font-weight: 400;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+button, input, textarea, select { font: inherit; color: inherit; letter-spacing: inherit; }
+
+/* Zero specificity: any class wins over these. */
+:where(h1, h2, h3, h4, p, ul, ol, figure, dl, dd) { margin: 0; }
+:where(ul, ol) { padding: 0; list-style: none; }
+:where(h1) { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -.02em; }
+:where(h2) { font-size: 21px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; }
+:where(h3) { font-size: 15px; line-height: 22px; font-weight: 600; letter-spacing: -.005em; }
+:where(a) { color: var(--blue); text-decoration: none; }
+:where(a:hover) { text-decoration: underline; }
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

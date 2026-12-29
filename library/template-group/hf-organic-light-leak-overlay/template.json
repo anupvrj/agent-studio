@@ -1,0 +1,30 @@
+{
+ "id": "hf-organic-light-leak-overlay",
+ "name": "Organic Light Leak Overlay",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Finite CSS light-leak overlay for memory beats and motivated transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "light-leak",
+  "film",
+  "memory",
+  "transition",
+  "overlay",
+  "media-treatment-overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: organic-light-leak-overlay",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

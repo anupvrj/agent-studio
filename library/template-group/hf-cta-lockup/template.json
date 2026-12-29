@@ -1,0 +1,63 @@
+{
+ "id": "hf-cta-lockup",
+ "name": "CTA Lockup",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A canonical closing lockup that reveals an action line, pops in an accent CTA capsule, settles supporting microcopy, and holds with confidence.",
+ "best_for": [
+  "ask"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "ui-props",
+  "cta",
+  "end-card",
+  "lockup",
+  "ask"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "action_line",
+   "type": "string",
+   "default": "Start building today",
+   "description": "Primary action statement shown above the CTA."
+  },
+  {
+   "name": "button_label",
+   "type": "string",
+   "default": "Get HyperFrames",
+   "description": "Text displayed inside the CTA capsule."
+  },
+  {
+   "name": "microcopy",
+   "type": "string",
+   "default": "Free while in beta",
+   "description": "Supporting detail shown below the CTA capsule."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Fill color used by the CTA capsule."
+  }
+ ],
+ "entry": "design.html",
+ "component": "cta-lockup.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cta-lockup",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

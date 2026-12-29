@@ -1,0 +1,60 @@
+{
+ "id": "hf-star-rating-fill",
+ "name": "Star Rating Fill",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A token-driven star row whose colored layer sweeps to a rating, preserves the fractional final star, and can count the value in sync.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "data",
+  "rating",
+  "stars",
+  "fractional",
+  "fill",
+  "prove"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "rating",
+   "type": "number",
+   "default": 4.8,
+   "min": 0,
+   "max": 5,
+   "description": "Target rating in star units from 0 to 5."
+  },
+  {
+   "name": "starCount",
+   "type": "number",
+   "default": 5,
+   "min": 1,
+   "max": 10,
+   "description": "Number of stars shown in the row."
+  },
+  {
+   "name": "showValue",
+   "type": "enum",
+   "default": "yes",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "description": "Show or hide the synchronized numeric rating."
+  }
+ ],
+ "entry": "design.html",
+ "component": "star-rating-fill.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: star-rating-fill",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

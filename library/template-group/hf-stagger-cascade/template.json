@@ -1,0 +1,61 @@
+{
+ "id": "hf-stagger-cascade",
+ "name": "Stagger Cascade",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A responsive grid of tile cards that fades and travels into place with an evenly spaced per-item GSAP stagger. The ordered cascade is the only visual mechanic.",
+ "best_for": [
+  "exhibit"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "effects",
+  "grid",
+  "stagger",
+  "entrance",
+  "exhibit"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "itemCount",
+   "type": "number",
+   "default": 6,
+   "min": 3,
+   "max": 12,
+   "description": "Number of tiles in the responsive grid."
+  },
+  {
+   "name": "stagger",
+   "type": "number",
+   "default": 60,
+   "min": 20,
+   "max": 150,
+   "description": "Delay between consecutive tile entrances."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down",
+    "left",
+    "right"
+   ],
+   "description": "Direction each tile travels into its resting position."
+  }
+ ],
+ "entry": "design.html",
+ "component": "stagger-cascade.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: stagger-cascade",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

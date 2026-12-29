@@ -1,0 +1,12 @@
+{
+  "source": "github",
+  "url": "https://github.com/nexu-io/openmotion",
+  "repoUrl": "https://github.com/nexu-io/openmotion.git",
+  "owner": "nexu-io",
+  "repo": "openmotion",
+  "ref": null,
+  "path": "library/skills/openmotion-step-by-step-tutorial",
+  "sha": "056d8855a794922838407415eeeec470f2392a02",
+  "importedAt": "2026-12-19T14:11:27.212Z",
+  "flagsAtImport": 0
+}

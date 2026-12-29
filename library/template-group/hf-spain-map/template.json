@@ -1,0 +1,30 @@
+{
+ "id": "hf-spain-map",
+ "name": "Spain Map",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Animated Spain choropleth by autonomous community with staggered reveals and gradient legend — D3 conic conformal projection",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "data",
+  "map",
+  "geography",
+  "spain",
+  "europe",
+  "choropleth"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: spain-map",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

@@ -1,0 +1,31 @@
+{
+ "id": "hf-caption-blend-difference",
+ "name": "Blend Difference",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "Auto-inverting text using mix-blend-mode: difference — flips between white and black per-pixel against the background",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "text",
+  "text-effect",
+  "effect",
+  "blend-mode",
+  "contrast",
+  "inversion"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "caption-blend-difference.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caption-blend-difference",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

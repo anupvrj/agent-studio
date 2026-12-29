@@ -1,0 +1,65 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+id: channel-learner
+name: Channel learner
+description: "Paste an Instagram channel (or reel links). It downloads the reels, cuts each one into frames, learns the editing style that repeats, and saves a named style skill and named components to your library. Your video pipelines and chat then use them. No video is made."
+input:
+  label: Instagram channel link (and how many reels, default 12)
+  placeholder: https://www.instagram.com/<handle>/  ·  12 reels
+rules:
+  - global/*
+concurrency: 1
+stages:
+  - id: fetch
+    agent: channel-fetch-agent
+    outputs:
+      - name: reels
+        file: reels.json
+        description: The reels fetched, with duration, cuts and views
+    instructions: Download the reels and cut them into frames with the channel-learning fetch script.
+  - id: analyse
+    agent: channel-analyst-agent
+    needs:
+      - fetch
+    inputs:
+      - fetch.reels
+    outputs:
+      - name: patterns
+        file: patterns.md
+        description: The channel's editing style and top patterns, with example frames
+      - name: patterns-json
+        file: patterns.json
+        description: Ranked patterns with measurements
+    instructions: Study every reel and merge what repeats into ranked patterns.
+  - id: build
+    agent: component-builder-agent
+    needs:
+      - analyse
+    inputs:
+      - analyse.patterns
+      - analyse.patterns-json
+    outputs:
+      - name: components
+        file: components.md
+        description: Each component by name, with its preview, source and licence
+      - name: skill
+        file: SKILL.md
+        description: Copy of the draft style skill
+    instructions: Reuse, source or rebuild the top visual patterns as named components, and draft the style skill.
+  - id: install
+    agent: style-installer-agent
+    gate: approval
+    needs:
+      - build
+    inputs:
+      - build.components
+      - build.skill
+    outputs:
+      - name: installed
+        file: installed.md
+        description: What was added to the library
+    instructions: After the user approves, install the components and the style skill and update the indexes.
+layout:
+  fetch: { x: 80, y: 160 }
+  analyse: { x: 360, y: 160 }
+  build: { x: 640, y: 160 }
+  install: { x: 920, y: 160 }

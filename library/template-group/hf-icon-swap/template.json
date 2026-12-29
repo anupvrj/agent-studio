@@ -1,0 +1,75 @@
+{
+ "id": "hf-icon-swap",
+ "name": "Icon Swap",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A scale-and-blur icon swap primitive for toolbar and action state changes",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "icon",
+  "swap"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "dark",
+   "options": [
+    "dark",
+    "light",
+    "accent"
+   ],
+   "description": "Button fill and glyph colour. Accent rides --brand."
+  },
+  {
+   "name": "size",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "small",
+    "standard",
+    "large"
+   ],
+   "description": "Button box and glyph size, from a toolbar chip to a hero action."
+  },
+  {
+   "name": "shape",
+   "type": "enum",
+   "default": "rounded",
+   "options": [
+    "rounded",
+    "circle",
+    "square"
+   ],
+   "description": "Corner treatment of the button box."
+  },
+  {
+   "name": "blur",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "soft",
+    "standard",
+    "heavy"
+   ],
+   "description": "Scales the blur radius the timeline drives through the swap, from a light haze to a full smear."
+  }
+ ],
+ "entry": "design.html",
+ "component": "icon-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: icon-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

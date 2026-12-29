@@ -1,0 +1,58 @@
+{
+ "id": "hf-focus-rack",
+ "name": "Focus Rack",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "Focus shifts once between two cards at different apparent depths through synchronized blur, dimming, scale, and parallax.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "camera",
+  "focus",
+  "focus-rack",
+  "depth",
+  "parallax",
+  "emphasize"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label_a",
+   "type": "string",
+   "default": "Draft",
+   "description": "Label on the card that begins in focus."
+  },
+  {
+   "name": "label_b",
+   "type": "string",
+   "default": "Published",
+   "description": "Label on the card that receives focus."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Highlight color shared by both cards."
+  }
+ ],
+ "entry": "design.html",
+ "component": "focus-rack.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: focus-rack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

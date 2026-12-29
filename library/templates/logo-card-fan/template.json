@@ -1,0 +1,21 @@
+{
+ "id": "logo-card-fan", "name": "Logo card fan", "category": "list",
+ "description": "Dark stage. A bold headline, a hero logo tile pops, then 2-5 logo cards fan out from behind it. The last card can be a blurred, glowing mystery; the others dim when the serif key line lands.",
+ "best_for": ["'N tools / skills / apps' hook", "introducing the set the video walks through", "teasing a favourite (#5)"],
+ "duration": {"min": 2.5, "max": 6, "default": 4.2},
+ "key_moment": 3.2, "theme": "default", "clip_class": "stage",
+ "props": {
+  "headline": {"type": "text", "max_chars": 10, "default": "5 skills."},
+  "headline_key": {"type": "text", "max_chars": 20, "default": "#5 is my favourite"},
+  "cards": {"type": "list", "max_items": 5, "item": {"image": {"type": "image"}, "bg": {"type": "color"}},
+   "default": [{"image": "assets/page-agent-skills.png", "bg": "#ffffff"}, {"image": "assets/logo-docs-kit.png", "bg": "#050505"}, {"image": "assets/logo-code-map.png", "bg": "#428C56"}, {"image": "assets/logo-ui-kit.png", "bg": "#0037FF"}, {"image": "assets/logo-safe-check.png", "bg": "#141210"}]},
+  "mystery_last": {"type": "boolean", "default": true},
+  "dim_at": {"type": "number", "default": 2.45, "description": "seconds into the scene when the key line lands and the other cards dim (cue word)"},
+  "hero_logo": {"type": "image", "default": "assets/claude.svg", "description": "a one-colour mark (svg or png with alpha), drawn cream on the tile"},
+  "hero_bg": {"type": "color", "default": "linear-gradient(160deg,#E88B69,#D97757 45%,#B9583A)"},
+  "hero_bg_glow": {"type": "color", "default": "#D97757"}
+ },
+ "layers": ["background", "headline", "headline-key", "card-1..card-5", "hero-logo"],
+ "transitions": {"in": ["zoom-through", "hard-cut"], "out": ["hard-cut", "zoom-through"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s02", "note": "Claude skills reel, logo-fan"}
+}

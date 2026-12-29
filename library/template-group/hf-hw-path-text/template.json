@@ -1,0 +1,28 @@
+{
+ "id": "hf-hw-path-text",
+ "name": "Text Along a Path",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Handwriting flowing along any SVG path with a per-character reveal; the path is the only geometry input",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "handwritten",
+  "typography",
+  "path",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-path-text",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

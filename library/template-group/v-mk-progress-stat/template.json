@@ -1,0 +1,29 @@
+{
+ "id": "v-mk-progress-stat",
+ "name": "Count-Up Stat Card (vertical)",
+ "source": "vertical",
+ "category": "chart",
+ "description": "Big-numeral statistic with count-up, label, thin progress track filling to value/max, and caption; light and dark schemes",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 7,
+ "tags": [
+  "data-viz",
+  "stat",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-mk-progress-stat",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-mk-progress-stat",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 6
+}

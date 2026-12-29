@@ -1,0 +1,236 @@
+{
+ "app-showcase": {
+  "mode": "zoom",
+  "scale": 0.93,
+  "bg": "#ecede1",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "apple-money-count": {
+  "mode": "swap"
+ },
+ "glass-shard-title": {
+  "mode": "swap"
+ },
+ "code-typing": {
+  "mode": "zoom",
+  "scale": 1.15,
+  "bg": "#060a12",
+  "x": 293,
+  "y": 0,
+  "fade": true
+ },
+ "code-diff": {
+  "mode": "zoom",
+  "scale": 1.15,
+  "bg": "#060a12",
+  "x": 293,
+  "y": 0,
+  "fade": true
+ },
+ "code-morph": {
+  "mode": "zoom",
+  "scale": 1.15,
+  "bg": "#060a12",
+  "x": 293,
+  "y": 0,
+  "fade": true
+ },
+ "code-highlight": {
+  "mode": "zoom",
+  "scale": 1.15,
+  "bg": "#060a12",
+  "x": 293,
+  "y": 0,
+  "fade": true
+ },
+ "data-chart": {
+  "mode": "zoom",
+  "scale": 0.66,
+  "bg": "#f9f6f3",
+  "x": 81,
+  "y": 0
+ },
+ "exploded-stack": {
+  "mode": "zoom",
+  "scale": 0.8,
+  "bg": "#f3f3f3",
+  "x": 205,
+  "y": 0
+ },
+ "extruded-logo": {
+  "mode": "zoom",
+  "scale": 0.72,
+  "bg": "#090b0f",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "gallery-tunnel": {
+  "mode": "zoom",
+  "scale": 1.78,
+  "bg": "#000",
+  "x": 0,
+  "y": 0
+ },
+ "glass-hero": {
+  "mode": "zoom",
+  "scale": 0.68,
+  "bg": "#090909",
+  "x": 0,
+  "y": 0
+ },
+ "hw-pipeline": {
+  "mode": "zoom",
+  "scale": 0.76,
+  "bg": "#141418",
+  "x": 0,
+  "y": 0
+ },
+ "hw-title": {
+  "mode": "zoom",
+  "scale": 0.95,
+  "bg": "#141418",
+  "x": 0,
+  "y": 0
+ },
+ "hw-write-title": {
+  "mode": "zoom",
+  "scale": 1.5,
+  "bg": "#141418",
+  "x": 0,
+  "y": 0
+ },
+ "logo-outro": {
+  "mode": "zoom",
+  "scale": 1.35,
+  "bg": "#09090c",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "lt-bold-block": {
+  "mode": "zoom",
+  "scale": 1.9,
+  "bg": "linear-gradient(#4a5563,#1b2129)",
+  "x": 1172,
+  "y": -260
+ },
+ "lt-dark-card": {
+  "mode": "zoom",
+  "scale": 1.9,
+  "bg": "linear-gradient(#4a5563,#1b2129)",
+  "x": 1140,
+  "y": -260
+ },
+ "lt-soft-pill": {
+  "mode": "zoom",
+  "scale": 1.9,
+  "bg": "linear-gradient(#4a5563,#1b2129)",
+  "x": 1140,
+  "y": -260
+ },
+ "macos-notification": {
+  "mode": "zoom",
+  "scale": 2.3,
+  "bg": "linear-gradient(#4a5563,#1b2129)",
+  "x": -1739,
+  "y": 473
+ },
+ "mark-to-wordmark": {
+  "mode": "zoom",
+  "scale": 0.9,
+  "bg": "#e7e4da",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "mk-callout-highlight": {
+  "mode": "zoom",
+  "scale": 1.5,
+  "bg": "#fdfdfd",
+  "x": -558,
+  "y": -90
+ },
+ "mk-line-graph": {
+  "mode": "zoom",
+  "scale": 0.95,
+  "bg": "#fdfdfd",
+  "x": 283,
+  "y": 0
+ },
+ "mk-progress-stat": {
+  "mode": "zoom",
+  "scale": 1.8,
+  "bg": "#fdfdfd",
+  "x": -1000,
+  "y": 0
+ },
+ "mk-specs-list": {
+  "mode": "zoom",
+  "scale": 1.45,
+  "bg": "#fdfdfd",
+  "x": 681,
+  "y": 0
+ },
+ "orbit-card": {
+  "mode": "zoom",
+  "scale": 1.3,
+  "bg": "#131618",
+  "x": 0,
+  "y": 0
+ },
+ "reddit-post": {
+  "mode": "zoom",
+  "scale": 1.15,
+  "bg": "#f2f3f5",
+  "x": 0,
+  "y": 0
+ },
+ "x-post": {
+  "mode": "zoom",
+  "scale": 1.2,
+  "bg": "#f2f3f5",
+  "x": 0,
+  "y": -234
+ },
+ "split-flap-board": {
+  "mode": "zoom",
+  "scale": 0.6,
+  "bg": "#121517",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "us-map": {
+  "mode": "zoom",
+  "scale": 0.68,
+  "bg": "#131c30",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "yt-logo-intro": {
+  "mode": "zoom",
+  "scale": 1.5,
+  "bg": "#e7e7e2",
+  "x": 0,
+  "y": 0,
+  "fade": true
+ },
+ "yt-lower-third": {
+  "mode": "zoom",
+  "scale": 1.6,
+  "bg": "linear-gradient(#4a5563,#1b2129)",
+  "x": 0,
+  "y": -230
+ },
+ "yt-prism-title": {
+  "mode": "zoom",
+  "scale": 0.92,
+  "bg": "#fdfdfd",
+  "x": 0,
+  "y": 0
+ }
+}

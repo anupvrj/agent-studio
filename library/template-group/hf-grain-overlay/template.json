@@ -1,0 +1,29 @@
+{
+ "id": "hf-grain-overlay",
+ "name": "Grain Overlay",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Animated film grain texture overlay using CSS keyframes — adds warmth and analog character to any composition",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "texture",
+  "grain",
+  "overlay",
+  "film"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "grain-overlay.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: grain-overlay",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

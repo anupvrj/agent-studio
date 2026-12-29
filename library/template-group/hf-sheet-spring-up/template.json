@@ -1,0 +1,57 @@
+{
+ "id": "hf-sheet-spring-up",
+ "name": "Sheet Spring-Up",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "A bottom sheet rushes up from below the frame on a real spring sampled frame by frame from reference footage, overshooting its resting place and settling back without an approximated ease",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "video-primitive",
+  "sheet",
+  "spring",
+  "mock-ui",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "width",
+   "type": "number",
+   "default": 668,
+   "min": 400,
+   "max": 900,
+   "description": "Sheet width in pixels."
+  },
+  {
+   "name": "radius",
+   "type": "number",
+   "default": 34,
+   "min": 16,
+   "max": 48,
+   "description": "Sheet corner radius."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Light is the reference near-white sheet; dark is the raised surface token."
+  }
+ ],
+ "entry": "design.html",
+ "component": "sheet-spring-up.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: sheet-spring-up",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

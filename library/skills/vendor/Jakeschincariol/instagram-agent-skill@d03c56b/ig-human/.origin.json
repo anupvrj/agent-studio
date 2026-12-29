@@ -1,0 +1,12 @@
+{
+  "source": "github",
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "repoUrl": "https://github.com/Jakeschincariol/instagram-agent-skill.git",
+  "owner": "Jakeschincariol",
+  "repo": "instagram-agent-skill",
+  "ref": null,
+  "path": "skills/ig-human",
+  "sha": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+  "importedAt": "2026-12-19T13:54:35.250Z",
+  "flagsAtImport": 6
+}

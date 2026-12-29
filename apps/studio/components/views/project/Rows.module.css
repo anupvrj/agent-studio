@@ -1,0 +1,11 @@
+.rows h3 { margin-bottom: 4px; }
+.rows li { border-top: 1px solid var(--line-soft); } .rows li:first-child { border-top: 0; }
+.line { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 8px 4px; border: 0; background: none; border-radius: var(--r); text-align: left; color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 20px; }
+button.line { cursor: pointer; } button.line:hover { background: var(--side); }
+.icon { display: inline-flex; color: var(--text-2); flex: none; }
+.line b { flex: 1; min-width: 0; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fact { flex: none; max-width: 60%; font-size: 13px; color: var(--text-2); text-align: right; font-variant-numeric: tabular-nums; } .work { color: var(--blue); } .turn { color: var(--amber-ink); } .bad { color: var(--red); }
+.line svg { flex: none; } .line > svg { color: var(--text-2); transition: transform .15s; } .up { transform: rotate(180deg); }
+.open { background: var(--side); border-radius: var(--r-lg); } .open + li { border-top-color: transparent; }
+.open .line { padding: 8px 14px; } .open button.line:hover { background: none; }
+.more { display: grid; gap: 12px; padding: 0 14px 14px; } .more p { color: var(--text); overflow-wrap: anywhere; } .more > div { display: flex; flex-wrap: wrap; gap: 8px; } .more > div:empty { display: none; }

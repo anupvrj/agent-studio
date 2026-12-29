@@ -1,0 +1,5 @@
+<!-- transition-flash: A camera-flash cut: the outgoing scene burns to white and the next one comes back from white. Use once or twice per reel, on a reveal. Runs on the scene's #SID-fx wrapper; "in" plays at the scene start, "out" at its end. -->
+<script>
+{{#in}}tl.fromTo("#{{sid}}-fx",{filter:"brightness(0) invert(1)"},{filter:"brightness(1) invert(0)",duration:0.35,ease:"power2.out",immediateRender:true},T(0));{{/in}}
+{{#out}}tl.to("#{{sid}}-fx",{filter:"brightness(0) invert(1)",duration:0.15,ease:"power2.in"},T(D - 0.15));{{/out}}
+</script>

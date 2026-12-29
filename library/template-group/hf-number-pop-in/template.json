@@ -1,0 +1,65 @@
+{
+ "id": "hf-number-pop-in",
+ "name": "Number Pop In",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired digit pop-in with blur, lift, and staggered value reveal",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "number",
+  "pop"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "value",
+   "type": "string",
+   "default": "5.7",
+   "description": "The number itself. Every character becomes its own span, so the stagger still lands character by character."
+  },
+  {
+   "name": "unit",
+   "type": "string",
+   "default": "k",
+   "description": "Small suffix printed after the number. Pass an empty string to drop it."
+  },
+  {
+   "name": "lift",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the offset the timeline drives, so the characters cover a shorter or longer run in the same time."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Number colour: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "number-pop-in.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: number-pop-in",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

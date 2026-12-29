@@ -1,0 +1,44 @@
+{
+ "id": "caption-pill-underline",
+ "name": "White pill + accent underline",
+ "source": "our-library",
+ "category": "caption",
+ "description": "A white rounded pill low on the frame (y 1352-1484). Words go from soft grey to ink as they are spoken; the key word turns accent and gets a thick accent underline. Reads on any background, including photos and b-roll.",
+ "best_for": [
+  "warm / paper styles and photo-heavy reels",
+  "b-roll and people footage"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 1,
+ "duration_range": {
+  "min": 0.3,
+  "max": 3,
+  "default": 1
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "caption"
+ ],
+ "params": [
+  {
+   "name": "top",
+   "type": "number",
+   "default": 1352,
+   "description": "pill top; keep the bottom (top + 132) above 1500"
+  }
+ ],
+ "layers": [
+  "caption pill (one clip per chunk)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "caption-pill-underline",
+ "origin": "library/templates/caption-pill-underline",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "captions"
+ },
+ "poster": 5
+}

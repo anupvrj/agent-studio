@@ -1,0 +1,92 @@
+{
+ "id": "hf-vox-annotate",
+ "name": "Vox Annotate",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "The Vox-style annotate gesture: a keyword in a held sentence gets a hand-drawn marker while a thin connector draws up to a mono callout label, all as one choreographed beat on the cue.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "annotation",
+  "marker",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Ship the story, not the spec",
+   "description": "Full line of display text."
+  },
+  {
+   "name": "keyword",
+   "type": "string",
+   "default": "story",
+   "description": "First case-insensitive substring match in text receives the marker and annotation. Empty or unmatched draws nothing."
+  },
+  {
+   "name": "note",
+   "type": "string",
+   "default": "the annotate beat",
+   "description": "Mono callout label at the end of the connector. Empty draws the marker only."
+  },
+  {
+   "name": "style",
+   "type": "enum",
+   "default": "highlight",
+   "options": [
+    "highlight",
+    "circle",
+    "underline",
+    "scribble"
+   ],
+   "description": "Shape of the hand-drawn marker stroke."
+  },
+  {
+   "name": "draw_at",
+   "type": "number",
+   "default": 0.9,
+   "min": 0,
+   "description": "Second (from mount start) the annotate gesture starts. Clamped so the gesture completes before any exit."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Annotation ink color from the contract token map."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the lockup holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "vox-annotate.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vox-annotate",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

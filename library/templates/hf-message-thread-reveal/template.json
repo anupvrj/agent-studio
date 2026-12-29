@@ -1,0 +1,159 @@
+{
+ "id": "hf-message-thread-reveal",
+ "name": "Message Thread Reveal (HyperFrames)",
+ "category": "mock-ui",
+ "description": "A full text conversation plays out on a phone - bubbles popping in, typing indicators, a shared link card, emoji, delivered receipts - with the whole thread scrolling up beat by beat until a closing card lands. The complete chat ad-template, measured message by message Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a text message story",
+  "DM screenshots re-enacted"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 25.7667,
+  "default": 15
+ },
+ "key_moment": 12.37,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "message-thread-reveal",
+  "width": 1080,
+  "height": 1920,
+  "duration": 25.7667,
+  "fit": "full"
+ },
+ "props": {
+  "title": {
+   "type": "text",
+   "max_chars": 28,
+   "default": "Message Thread Reveal"
+  },
+  "mtr_sb_time": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:41"
+  },
+  "mtr_hdr_badge": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "12"
+  },
+  "mtr_message_question": {
+   "type": "text",
+   "max_chars": 49,
+   "default": "what r u using for the launch video??"
+  },
+  "mtr_message_teaser": {
+   "type": "text",
+   "max_chars": 16,
+   "default": "wait look 👀"
+  },
+  "delivered": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Delivered"
+  },
+  "cardtitle": {
+   "type": "text",
+   "max_chars": 68,
+   "default": "HyperFrames | Write HTML, render pixel-perfect video"
+  },
+  "carddomain": {
+   "type": "text",
+   "max_chars": 29,
+   "default": "hyperframes.heygen.com"
+  },
+  "mtr_message_reaction": {
+   "type": "text",
+   "max_chars": 17,
+   "default": "OMG IT'S HTML"
+  },
+  "mtr_message_emoji": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "🤯🤯🤯"
+  },
+  "mtr_message_benefit": {
+   "type": "text",
+   "max_chars": 32,
+   "default": "renders in 4K. no editor"
+  },
+  "mtr_message_discovery": {
+   "type": "text",
+   "max_chars": 28,
+   "default": "where did u find this"
+  },
+  "mtr_message_source": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "on heygen"
+  },
+  "mtr_message_workflow": {
+   "type": "text",
+   "max_chars": 37,
+   "default": "u just write plain html tags"
+  },
+  "image": {
+   "type": "image",
+   "default": "assets/card-image.jpg"
+  },
+  "image2": {
+   "type": "image",
+   "default": "assets/hyperframes-logo-black.svg"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "title": "Message Thread Reveal",
+  "mtr_sb_time": "9:41",
+  "mtr_hdr_badge": "12",
+  "mtr_message_question": "\n                  what r u using for the launch video??\n                ",
+  "mtr_message_teaser": "\n                  wait look 👀\n                ",
+  "delivered": "Delivered",
+  "cardtitle": "\n                        HyperFrames | Write HTML, render pixel-perfect video\n                      ",
+  "carddomain": "hyperframes.heygen.com",
+  "mtr_message_reaction": "\n                  OMG IT&#39;S HTML\n                ",
+  "mtr_message_emoji": "\n                  🤯🤯🤯\n                ",
+  "mtr_message_benefit": "\n                  renders in 4K. no editor\n                ",
+  "mtr_message_discovery": "\n                  where did u find this\n                ",
+  "mtr_message_source": "\n                  on heygen\n                ",
+  "mtr_message_workflow": "\n                  u just write plain html tags\n                "
+ },
+ "images": {
+  "image": "assets/card-image.jpg",
+  "image2": "assets/hyperframes-logo-black.svg"
+ },
+ "layers": [
+  "background",
+  "message-thread-reveal (sub-composition: open compositions/<scene>-message-thread-reveal.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "message-thread-reveal",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

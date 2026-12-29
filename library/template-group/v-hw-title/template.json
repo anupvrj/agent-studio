@@ -1,0 +1,30 @@
+{
+ "id": "v-hw-title",
+ "name": "Handwritten Title (vertical)",
+ "source": "vertical",
+ "category": "kinetic-text",
+ "description": "Handwritten display text with a scalar-driven word-by-word highlight sweep and a seeded squiggle underline sized to the text; boils",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 6,
+ "tags": [
+  "handwritten",
+  "typography",
+  "title-card",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-hw-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-hw-title",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

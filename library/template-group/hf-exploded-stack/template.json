@@ -1,0 +1,32 @@
+{
+ "id": "hf-exploded-stack",
+ "name": "Exploded Stack",
+ "source": "hyperframes",
+ "category": "diagram",
+ "description": "Isometric layer plates explode apart with a label beside each layer, hold, then collapse back into one stack. Built for architecture and system diagrams.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "3d-object",
+  "three-js",
+  "webgl",
+  "isometric",
+  "exploded-view",
+  "layers",
+  "diagram",
+  "architecture"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: exploded-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,59 @@
+{
+ "id": "hf-gloss-sweep",
+ "name": "Gloss Sweep",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A card lands with a restrained slam, catches one diagonal specular gloss, and holds perfectly still.",
+ "best_for": [
+  "celebrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.5,
+ "tags": [
+  "motion-primitive",
+  "celebration",
+  "gloss",
+  "card",
+  "badge",
+  "payoff"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Pro",
+   "description": "Text displayed on the card."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color treatment for the card."
+  },
+  {
+   "name": "sweep_angle",
+   "type": "number",
+   "default": 25,
+   "min": -60,
+   "max": 60,
+   "description": "Angle of the specular gloss in degrees."
+  }
+ ],
+ "entry": "design.html",
+ "component": "gloss-sweep.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: gloss-sweep",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

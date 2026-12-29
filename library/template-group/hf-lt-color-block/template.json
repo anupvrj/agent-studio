@@ -1,0 +1,29 @@
+{
+ "id": "hf-lt-color-block",
+ "name": "Lower Third — Color Block",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "High-energy lower third: bold accent-color block slides in with overshoot, condensed name + mono role",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview",
+  "bold"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lt-color-block",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

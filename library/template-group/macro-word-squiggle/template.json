@@ -1,0 +1,97 @@
+{
+ "id": "macro-word-squiggle",
+ "name": "Macro word with a red squiggle",
+ "source": "our-library",
+ "category": "kinetic-text",
+ "description": "Paper texture fills the frame. A small grey lead-in line, then one huge word in a document font scales in; on the cue word the wrong (or key) letters turn accent and a wavy spell-check underline draws under it.",
+ "best_for": [
+  "calling out a typo or a mistake",
+  "one word that matters, shown up close",
+  "'look at this word' moments"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.2,
+ "duration_range": {
+  "min": 1.5,
+  "max": 4,
+  "default": 2.2
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "kinetic-text"
+ ],
+ "params": [
+  {
+   "name": "paper",
+   "type": "image",
+   "default": "assets/paper.jpg"
+  },
+  {
+   "name": "font",
+   "type": "text",
+   "default": "Carlito",
+   "description": "Carlito looks like a Word document; Inter for UI"
+  },
+  {
+   "name": "lead",
+   "type": "text",
+   "max_chars": 14,
+   "default": "Attention to"
+  },
+  {
+   "name": "word_before",
+   "type": "text",
+   "max_chars": 6,
+   "default": "det"
+  },
+  {
+   "name": "word_hit",
+   "type": "text",
+   "max_chars": 4,
+   "default": "ia",
+   "description": "the letters that turn accent"
+  },
+  {
+   "name": "word_after",
+   "type": "text",
+   "max_chars": 6,
+   "default": "l"
+  },
+  {
+   "name": "word_px",
+   "type": "number",
+   "default": 392,
+   "description": "392 fits 6 letters; ~300 for 8"
+  },
+  {
+   "name": "hit_at",
+   "type": "number",
+   "default": 1.07
+  },
+  {
+   "name": "tag",
+   "type": "text",
+   "max_chars": 22,
+   "default": "Your resume (sample)"
+  }
+ ],
+ "layers": [
+  "paper",
+  "lead-in",
+  "word",
+  "squiggle",
+  "tag"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "macro-word-squiggle",
+ "origin": "library/templates/macro-word-squiggle",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s17",
+  "note": "paper texture from Pexels 4207707 (kaboompics)"
+ },
+ "poster": 6
+}

@@ -1,0 +1,86 @@
+{
+ "id": "hf-marker-highlight",
+ "name": "Marker Highlight",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Display text settles in, then one hand-drawn marker stroke (highlight, circle, underline, or scribble) draws over the emphasized word on cue.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "emphasis",
+  "marker",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Ship it with confidence",
+   "description": "Full line of display text."
+  },
+  {
+   "name": "emphasis_word",
+   "type": "string",
+   "default": "confidence",
+   "description": "First case-insensitive substring match in text receives the marker. Empty or unmatched draws no marker."
+  },
+  {
+   "name": "style",
+   "type": "enum",
+   "default": "highlight",
+   "options": [
+    "highlight",
+    "circle",
+    "underline",
+    "scribble"
+   ],
+   "description": "Shape of the hand-drawn marker stroke."
+  },
+  {
+   "name": "draw_at",
+   "type": "number",
+   "default": 0.9,
+   "min": 0,
+   "description": "Second (from mount start) the marker starts drawing. Clamped so the stroke completes before any exit."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Marker ink color from the contract token map."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the lockup holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "marker-highlight.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: marker-highlight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

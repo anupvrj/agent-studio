@@ -1,0 +1,48 @@
+{
+ "id": "hf-streaming-text",
+ "name": "Streaming Text",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "Words arrive the way an AI answer streams - in uneven bursts on a measured token rhythm, each word landing grey and inking to full colour - rather than the even tick of a typewriter",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5.5,
+ "tags": [
+  "video-primitive",
+  "text-effect",
+  "ai",
+  "chat"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "size",
+   "type": "number",
+   "default": 27,
+   "min": 18,
+   "max": 64,
+   "description": "Type size of the streamed words."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "dark-on-light",
+   "options": [
+    "dark-on-light",
+    "light-on-dark"
+   ],
+   "description": "Ink pair: dark words on a light ground, or light words on a dark ground."
+  }
+ ],
+ "entry": "design.html",
+ "component": "streaming-text.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: streaming-text",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

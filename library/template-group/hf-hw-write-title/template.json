@@ -1,0 +1,29 @@
+{
+ "id": "hf-hw-write-title",
+ "name": "Handwritten Write-On Title",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "True glyph write-on: filled Caveat letterforms revealed by baked per-glyph centerline strokes traced in real stroke order with a curvature-adaptive pen-velocity ease (fast on straights, slow into curves, inter-stroke pen lifts); optional squiggle underline; boils",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "handwritten",
+  "typography",
+  "title-card",
+  "write-on",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-write-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

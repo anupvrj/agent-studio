@@ -1,0 +1,49 @@
+{
+ "id": "hf-caption-kinetic-slam",
+ "name": "Kinetic Slam captions (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "caption",
+ "description": "Full-screen single-word display with alternating entrance directions Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+ "best_for": [
+  "kinetic",
+  "typography",
+  "slam"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4,
+ "duration_range": {
+  "min": 1,
+  "max": 600,
+  "default": 30
+ },
+ "theme": "default",
+ "tags": [
+  "caption",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "bottom",
+   "type": "number",
+   "default": 470,
+   "description": "px from the bottom of the frame to the caption line (>= 420)"
+  }
+ ],
+ "layers": [
+  "caption-kinetic-slam (sub-composition)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-caption-kinetic-slam",
+ "origin": "library/templates/hf-caption-kinetic-slam",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "component": "caption-kinetic-slam",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 4
+}

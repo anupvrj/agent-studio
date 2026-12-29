@@ -1,0 +1,65 @@
+{
+ "id": "hf-page-slide",
+ "name": "Page Slide",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired page slide primitive with outgoing and incoming panels",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "page",
+  "slide"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label_a",
+   "type": "string",
+   "default": "Dashboard",
+   "description": "Label printed on the page that slides out."
+  },
+  {
+   "name": "label_b",
+   "type": "string",
+   "default": "Analytics",
+   "description": "Label printed on the page that slides in."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Gradient family painted on the incoming page. The outgoing page stays slate."
+  },
+  {
+   "name": "corner",
+   "type": "enum",
+   "default": "round",
+   "options": [
+    "square",
+    "soft",
+    "round"
+   ],
+   "description": "Corner radius of the frame the pages slide inside."
+  }
+ ],
+ "entry": "design.html",
+ "component": "page-slide.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: page-slide",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

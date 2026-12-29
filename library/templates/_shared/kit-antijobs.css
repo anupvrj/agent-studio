@@ -1,0 +1,6 @@
+/* Clean UI kit (LinkedIn / anti-jobs reel. The compiler scopes it to the clip. */
+#{{sid}}{--shadow:0 15px 39px rgba(24,30,48,.10),0 3px 9px rgba(24,30,48,.06);background:var(--c-bg);color:var(--c-ink);font-family:var(--font-body);font-optical-sizing:none}
+.grid{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-ink) 5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 0/64.005px 64.005px,linear-gradient(color-mix(in srgb,var(--c-ink) 4.5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 31.5px/64.005px 64.005px}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.b{position:absolute;display:block}.t{position:absolute;line-height:1;white-space:nowrap}
+.card{background:var(--c-card);box-shadow:var(--shadow)}

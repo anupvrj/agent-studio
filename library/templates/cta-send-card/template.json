@@ -1,0 +1,18 @@
+{
+ "id": "cta-send-card", "name": "CTA: send to a friend (loop)", "category": "cta",
+ "description": "End card. 'Send this to / a friend' headline, the reel's own first frame as a tilted phone card with two ghost copies, a send button pops, a 'Follow for more' pill rises and pulses; in the last 0.5 s everything fades and the card zooms flat to fill the frame, so the reel loops into its first frame.",
+ "best_for": ["last scene (share trigger + follow)", "seamless loop back to the hook"],
+ "duration": {"min": 3, "max": 6, "default": 4.5},
+ "key_moment": 3.0, "theme": "default",
+ "props": {
+  "headline": {"type": "text", "max_chars": 13, "default": "Send this to"},
+  "headline_key": {"type": "text", "max_chars": 9, "default": "a friend"},
+  "follow": {"type": "text", "max_chars": 24, "default": "Follow for more AI tips"},
+  "frame": {"type": "image", "default": "assets/loop-frame1.png", "description": "a PNG of the reel's first frame (snapshot at 0.05 s)"},
+  "follow_at": {"type": "number", "default": 1.99},
+  "loop": {"type": "boolean", "default": true, "description": "zoom the card flat at the end to loop into the first frame"}
+ },
+ "layers": ["background", "headline", "headline-key", "ghost-1", "ghost-2", "reel-card", "send-button", "follow-pill"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s32", "note": "send-card"}
+}

@@ -1,0 +1,150 @@
+{
+ "id": "hf-notes-reveal",
+ "name": "Notes Reveal (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "mock-ui",
+ "description": "A personal note is typed character by character in a notes app - caret riding every letter, the page scrolling up on measured settle curves as each line lands - then cuts to a hand-lettered paper card with a marker headline and a ticked checklist Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a notes-app list typed out",
+  "a checklist or plan"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 12,
+ "duration_range": {
+  "min": 2,
+  "max": 24.85,
+  "default": 15
+ },
+ "theme": "default",
+ "tags": [
+  "mock-ui",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 16,
+   "default": "Notes Reveal"
+  },
+  {
+   "name": "hl1",
+   "type": "text",
+   "max_chars": 12,
+   "default": "THE POWER"
+  },
+  {
+   "name": "hl2",
+   "type": "text",
+   "max_chars": 12,
+   "default": "OF"
+  },
+  {
+   "name": "cl_label",
+   "type": "text",
+   "max_chars": 12,
+   "default": "RENDER"
+  },
+  {
+   "name": "cl_value",
+   "type": "text",
+   "max_chars": 12,
+   "default": "IN 4K"
+  },
+  {
+   "name": "cl_label_2",
+   "type": "text",
+   "max_chars": 12,
+   "default": "SHIP"
+  },
+  {
+   "name": "cl_value_2",
+   "type": "text",
+   "max_chars": 12,
+   "default": "TODAY"
+  },
+  {
+   "name": "brand_domain",
+   "type": "text",
+   "max_chars": 29,
+   "default": "hyperframes.heygen.com"
+  },
+  {
+   "name": "sb_time",
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:41"
+  },
+  {
+   "name": "title_l1",
+   "type": "text",
+   "max_chars": 28,
+   "default": "Things nobody told me"
+  },
+  {
+   "name": "title_l2",
+   "type": "text",
+   "max_chars": 16,
+   "default": "about video."
+  },
+  {
+   "name": "sug",
+   "type": "text",
+   "max_chars": 12,
+   "default": "The"
+  },
+  {
+   "name": "sug_2",
+   "type": "text",
+   "max_chars": 12,
+   "default": "My"
+  },
+  {
+   "name": "key",
+   "type": "text",
+   "max_chars": 12,
+   "default": "123"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/hyperframes-logo-black.svg"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "notes-reveal (sub-composition: open compositions/<scene>-notes-reveal.html to edit its layers)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-notes-reveal",
+ "origin": "library/templates/hf-notes-reveal",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "notes-reveal",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 6
+}

@@ -1,0 +1,52 @@
+{
+ "id": "hf-input-feedback",
+ "name": "Input Feedback",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired input feedback primitive with shake, clear affordance, and success state",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive",
+  "transitions-dev-port",
+  "input",
+  "feedback"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "status",
+   "type": "enum",
+   "default": "valid",
+   "options": [
+    "valid",
+    "error"
+   ],
+   "description": "Whether the field reads as accepted or rejected, colouring the border, chip and hint."
+  },
+  {
+   "name": "value",
+   "type": "string",
+   "default": "mia@example.com",
+   "description": "Text held by the field."
+  },
+  {
+   "name": "hint",
+   "type": "string",
+   "default": "Looks good.",
+   "description": "Helper line under the field."
+  }
+ ],
+ "entry": "design.html",
+ "component": "input-feedback.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: input-feedback",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

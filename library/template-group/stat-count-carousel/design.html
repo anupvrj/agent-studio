@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#s01.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+#s01 .cam{transform-origin:50% 13%}
+#s01 .wash{inset:0}
+#s01 .head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#s01 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+#s01 .stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+#s01 .tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+#s01 .rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+#s01 .rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}
+#s01 .rail i.on{background:var(--accent)}
+#s01 .rail span{margin-right:14px}
+#s01 .num{text-align:center;font-family:var(--font-head);font-size:250px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--accent);width:100%}
+#s01 .chip{height:100%;border-radius:60px;background:#fff;box-shadow:0 24px 60px rgba(20,24,80,.3);display:flex;align-items:center;gap:26px;padding:0 50px 0 18px;font-size:60px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;color:var(--c-ink)}
+#s01 .chip i{width:88px;height:88px;border-radius:24px;background-position:center;background-size:cover}
+#s01 .pose{background-color:#000;background-repeat:no-repeat;background-size:cover;background-position:center top;border-radius:26px;box-shadow:0 40px 90px rgba(20,24,80,.36),0 0 0 5px #fff;width:100%;height:100%}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="2.5">
+<!-- s01 | template stat-count-carousel |  -->
+<div id="s01" class="clip shot tpl-stat-count-carousel" data-name="s01 stat-count-carousel" data-track-kind="graphics" data-start="0" data-duration="2.5" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer full" data-name="camera"><div class="cam" id="s01-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-accent) 22%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-accent) 30%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="card-space" style="inset:0;perspective:1400px;perspective-origin:50% 45%">
+<div class="layer" data-name="card-1" style="left:-330px;top:700px;width:470px;height:294px"><div class="in" id="s01-card-1" style="width:100%;height:100%;perspective:1400px;perspective-origin:870px 164px"><div class="pose" style="background-image:url(assets/img/page-ui-kit-long.png);transform:rotateY(46deg)"></div></div></div>
+<div class="layer" data-name="card-2" style="left:40px;top:660px;width:440px;height:275px"><div class="in" id="s01-card-2" style="width:100%;height:100%;perspective:1400px;perspective-origin:500px 204px"><div class="pose" style="background-image:url(assets/img/page-ui-kit.png);transform:rotateY(16deg)"></div></div></div>
+<div class="layer" data-name="card-3" style="left:600px;top:660px;width:440px;height:329px"><div class="in" id="s01-card-3" style="width:100%;height:100%;perspective:1400px;perspective-origin:-60px 204px"><div class="pose" style="background-image:url(assets/img/page-ui-kit-long.png);transform:rotateY(-16deg)"></div></div></div>
+<div class="layer" data-name="card-4" style="left:690px;top:900px;width:500px;height:313px"><div class="in" id="s01-card-4" style="width:100%;height:100%;perspective:1400px;perspective-origin:-150px -36px"><div class="pose" style="background-image:url(assets/img/page-ui-kit.png);transform:rotateY(-46deg)"></div></div></div>
+<div class="layer" data-name="card-5" style="left:-170px;top:1010px;width:430px;height:322px"><div class="in" id="s01-card-5" style="width:100%;height:100%;perspective:1400px;perspective-origin:710px -146px"><div class="pose" style="background-image:url(assets/img/page-ui-kit-long.png);transform:rotateY(34deg)"></div></div></div>
+<div class="layer" data-name="card-6" style="left:270px;top:860px;width:540px;height:338px"><div class="in" id="s01-card-6" style="width:100%;height:100%;perspective:1400px;perspective-origin:270px 4px"><div class="pose" style="background-image:url(assets/img/page-ui-kit.png)"></div></div></div>
+</div>
+<div class="layer" data-name="number" style="left:0;top:330px;width:1080px"><div class="in num" id="s01-number">12,000+</div></div>
+<div class="layer" data-name="name-chip" style="left:333px;top:596px;height:120px"><div class="chip in" id="s01-chip"><i style="background-image:url(assets/img/logo-ui-kit.png)"></i>UI Kit</div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template stat-count-carousel
+{ const S = 0, D = 2.5, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo(counter("#s01-number"), {v:0}, {v:12000, duration:0.45, ease:"expo.out"}, T(0));
+tl.fromTo("#s01-chip", {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(0.4));
+tl.fromTo("#s01-chip", {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(0.4));
+for (let k = 1; k <= 6; k++) { const el = "#s01-card-" + k, at = 0.288 + k * 0.12;
+  tl.fromTo(el, {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(at));
+  tl.fromTo(el, {x:k % 2 ? -700 : 700, y:300}, {x:0,y:0,duration:0.6,ease:"expo.out",immediateRender:true}, T(at)); }
+tl.fromTo("#s01-cam", {scale:1}, {scale:1.06, duration:D, ease:"none"}, T(0));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

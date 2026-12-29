@@ -1,0 +1,26 @@
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; align-items: start; }
+.wide { grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); }
+.player { max-width: max(220px, calc((100dvh - 384px) * var(--shape, .5625))); width: 100%; margin: 0 auto; } .screen { position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #10141d; }
+.screen video { display: block; width: 100%; height: 100%; object-fit: contain; cursor: crosshair; } .screen video:focus-visible { outline-offset: -3px; }
+.broken { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 24px; text-align: center; color: #fff; }
+.pin { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--amber); color: var(--ink); font-size: 13px; line-height: 22px; font-weight: 600; text-align: center; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); } .fresh { pointer-events: none; background: var(--blue); color: #fff; }
+.bar { display: flex; align-items: center; gap: 8px; margin-top: 10px; } .bar > button { margin-left: -6px; }
+.segs { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; height: 24px; }
+.segs > span { flex: 1 1 0; min-width: 1px; height: 6px; border-radius: 3px; background: #d5dae4; overflow: hidden; } .segs i { display: block; height: 100%; background: var(--ink); }
+.segs input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; } .segs:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+.clock { font-size: 13px; color: var(--text-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tools { display: flex; align-items: center; justify-content: space-between; margin: 4px 0 0 -10px; }
+.old { margin-top: 8px; font-size: 13px; line-height: 19px; color: var(--text-2); }
+.right { display: grid; gap: 30px; min-width: 0; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 30px; margin: -4px 0 6px; }
+.count, .quiet { font-size: 13px; line-height: 19px; color: var(--text-2); }
+.write { padding: 16px; border: 1px solid var(--blue); border-radius: var(--r-lg); } .write h3 { margin-bottom: 10px; } .buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.checkBox { border: 1px solid var(--line); border-radius: var(--r-lg); } .checkBox > button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 8px 14px; border: 0; background: none; border-radius: var(--r-lg); text-align: left; color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 20px; cursor: pointer; } .checkBox > button:hover { background: var(--side); } .checkBox > button b { flex: 1; font-weight: 500; } .checkBox svg { flex: none; } .checkBox > button > svg:last-child { color: var(--text-2); transition: transform .15s; } .checkBox .up { transform: rotate(180deg); }
+.checkBox > div { padding: 4px 14px 10px; } .checkBox > div > a { margin-left: -10px; margin-top: 8px; } .fine { color: var(--green); } .warn { color: var(--amber-ink); }
+.checks { display: grid; gap: 8px; } .checks li { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; line-height: 20px; color: var(--text); } .checks svg { margin-top: 3px; } .checks div { flex: 1; min-width: 0; } .checks p { color: var(--text-2); overflow-wrap: anywhere; }
+.building { font-size: 13px; }
+.hf { display: inline-flex; align-items: center; gap: 12px; }
+.lone { margin-top: 28px; max-width: 720px; }
+@container panel (max-width: 640px) { .cols, .wide { grid-template-columns: minmax(0, 1fr); } .player { max-width: 340px; } .wide .player { max-width: none; } }
+/* Next to the chat the whole video and its bar stay in sight, also on a low screen. */
+@media (min-width: 1000px) { @container panel (max-width: 640px) { .player { max-width: min(340px, max(236px, calc((100dvh - 370px) * var(--shape, .5625)))); } } }

@@ -1,0 +1,30 @@
+{
+ "id": "hf-caption-editorial-emphasis",
+ "name": "Editorial Emphasis",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "Dual-font system with dramatic size contrast for emphasis words",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "captions",
+  "caption-style",
+  "editorial",
+  "typography",
+  "emphasis"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "caption-editorial-emphasis.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caption-editorial-emphasis",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

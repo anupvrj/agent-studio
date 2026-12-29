@@ -1,0 +1,33 @@
+<!-- page-stamp: a page lies on a desk; the camera swoops from a close-up out to the whole page, a label tags it, a big stamp
+     (Rejected / Approved) slams on with a shake, then the page and stamp fly off. Source: resume reel s19 "Rejected". -->
+<style>
+/* Warm paper kit (resume reel. The compiler scopes it to the clip. */
+#{{sid}}{--bg:var(--c-bg);--ink:var(--c-ink);--accent:var(--c-accent);--accent-text:var(--c-accent-text,color-mix(in srgb,var(--c-accent) 80%,#000));--marker:var(--c-mark);--marker-grey:color-mix(in srgb,var(--c-muted) 35%,var(--c-bg));--grey:var(--c-muted);--terra:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 88%,#fff),color-mix(in srgb,var(--c-accent) 92%,#000));--stone:linear-gradient(color-mix(in srgb,var(--c-muted) 25%,var(--c-bg)),color-mix(in srgb,var(--c-muted) 42%,var(--c-bg)));background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.a{color:var(--accent-text)}
+.title{text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+.panel{border-radius:56px;overflow:hidden}
+.paper-window{border-radius:56px;overflow:hidden;box-shadow:0 34px 80px rgba(60,45,30,.24)}
+.window-shade{position:absolute;inset:0;border-radius:56px;box-shadow:inset 0 0 90px rgba(60,45,30,.15)}
+.card{background:var(--c-card);border-radius:40px;box-shadow:0 30px 70px rgba(60,45,30,.2),0 3px 10px rgba(60,45,30,.08)}
+.lab{font:800 42px/1 var(--font-head);letter-spacing:-.01em;white-space:nowrap}.lab span{font-weight:600}
+.tag{display:inline-block;background:var(--c-card);border-radius:34px;padding:20px 30px;box-shadow:0 14px 34px rgba(60,45,30,.22)}
+.stamp{padding:20px 40px;border:8px solid var(--ink);border-radius:18px;background:#FFFFFFEE;font:800 112px/1.02 var(--font-head);letter-spacing:-.03em;text-align:center;box-shadow:0 20px 50px rgba(60,45,30,.25);white-space:nowrap}
+.hl{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 60%/100% 82%;padding:0 3px;margin:0 -3px;border-radius:4px}
+.draw{fill:none;stroke:var(--accent-text);stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:110}
+</style>
+<div class="layer full" data-name="desk"><div class="in" id="{{sid}}-desk" style="transform-origin:50% 50%;overflow:hidden"><img src="{{desk}}" alt="" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(1.06)"></div></div>
+<div class="layer" data-name="page" style="left:{{= 540 - page_w/2 }}px;top:{{page_top}}px;width:{{page_w}}px"><div class="in" id="{{sid}}-page" style="position:relative;transform:rotate(3deg)"><img src="{{page}}" alt="" style="display:block;width:100%;box-shadow:0 50px 90px rgba(60,35,10,.38),0 8px 18px rgba(60,35,10,.22)"></div></div>
+<div class="layer" data-name="stamp" style="left:140px;top:{{stamp_top}}px;width:800px;height:199px;text-align:center"><div class="in" id="{{sid}}-stamp" style="transform:rotate(-9deg)"><div class="stamp" style="display:inline-block;font-size:140px;color:var(--{{= good ? 'c-good' : 'accent-text' }});border-color:var(--{{= good ? 'c-good' : 'accent-text' }})">{{stamp}}</div></div></div>
+{{#label}}<div class="layer" data-name="label" style="left:60px;top:236px;height:82px;transform:rotate(4deg)"><div class="in" id="{{sid}}-label" style="position:relative"><div class="tag"><div class="lab" style="color:var(--grey)">{{label}}</div></div></div></div>{{/label}}
+<script>
+const SA = Math.min(D - 0.7, {{stamp_at}}), OUT = {{fly_out}} && D > SA + 1.2;
+tl.fromTo("#{{sid}}-desk",{scale:1.25},{scale:1.08,duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-page",{scale:2.4,x:-200,y:-500,rotation:-3},{scale:1,x:0,y:0,rotation:3,duration:0.7,ease:"expo.inOut",immediateRender:true},T(0));
+{{#label}}tl.fromTo("#{{sid}}-label",{y:20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(0.68));{{/label}}
+tl.fromTo("#{{sid}}-stamp",{scale:2.2,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in",immediateRender:true},T(SA));
+tl.to("#{{sid}}-stamp",{x:6,duration:0.05,ease:"sine.inOut",repeat:3,yoyo:true},T(SA + 0.25));
+if (OUT) { tl.to("#{{sid}}-page",{x:1000,y:60,rotation:10,duration:0.4,ease:"power2.in"},T(D - 0.5));
+  tl.to("#{{sid}}-stamp",{x:1400,y:300,duration:0.4,ease:"power2.in"},T(D - 0.5));
+  {{#label}}tl.to("#{{sid}}-label",{x:1400,duration:0.4,ease:"power2.in"},T(D - 0.5));{{/label}} }
+</script>

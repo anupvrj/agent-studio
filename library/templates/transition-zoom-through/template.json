@@ -1,0 +1,11 @@
+{
+ "id": "transition-zoom-through", "name": "Zoom through", "category": "transition",
+ "description": "The outgoing scene rushes toward the camera with a blur; the next scene lands from 1.35x with a blur that clears (expo out). The house cut of the Claude skills reel.",
+ "best_for": ["energy cuts inside a list", "going deeper into one thing", "hook to body"],
+ "duration": {"min": 0.15, "max": 0.5, "default": 0.3},
+ "key_moment": 1.56, "theme": "default",
+ "usage": "set a scene's transition_in and/or the previous scene's transition_out to \"zoom-through\" (both sides for the full effect)",
+ "props": {},
+ "layers": [],
+ "source": {"run": "a reel made with the Studio", "scene": "s02-s30", "note": "the reel cuts on beats with this push"}
+}

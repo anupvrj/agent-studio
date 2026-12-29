@@ -1,0 +1,29 @@
+{
+ "id": "hf-us-map",
+ "name": "US Map",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Animated US choropleth map with staggered state reveals, value labels, and gradient legend — pure inline SVG with GSAP",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "data",
+  "map",
+  "geography",
+  "usa",
+  "choropleth"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: us-map",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

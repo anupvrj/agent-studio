@@ -1,0 +1,21 @@
+{
+ "id": "page-stamp", "name": "Page on a desk + stamp", "category": "verdict",
+ "description": "A real page (resume, form, letter, screenshot) lies on a wooden desk; the camera swoops from a close-up out to the whole page, a small label tags it, then a big bordered stamp (Rejected, Approved, Fake...) slams on with a shake; optionally the page and stamp fly off to the right at the end.",
+ "best_for": ["a verdict on a document (rejected, approved, flagged)", "'and this is what happens' payoffs", "turning a page into a punchline"],
+ "duration": {"min": 2, "max": 5, "default": 3.4},
+ "key_moment": 2.4, "theme": "warm-paper",
+ "props": {
+  "desk": {"type": "image", "default": "assets/desk.jpg"},
+  "page": {"type": "image", "default": "assets/resume.png", "description": "the page image, portrait"},
+  "page_w": {"type": "number", "default": 760}, "page_top": {"type": "number", "default": 380},
+  "stamp": {"type": "text", "max_chars": 10, "default": "Rejected"},
+  "good": {"type": "boolean", "default": false, "description": "true = green stamp (Approved)"},
+  "stamp_top": {"type": "number", "default": 760},
+  "stamp_at": {"type": "number", "default": 1.55},
+  "label": {"type": "text", "max_chars": 16, "default": "Yours (sample)"},
+  "fly_out": {"type": "boolean", "default": true}
+ },
+ "layers": ["desk", "page", "stamp", "label"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut", "whip"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s19", "note": "desk: Pexels 4207707 (kaboompics). Never stamp a real person's photo."}
+}

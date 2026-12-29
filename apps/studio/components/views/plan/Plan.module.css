@@ -1,0 +1,16 @@
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+.main, .side { display: grid; gap: 16px; min-width: 0; }
+.choices { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin: 4px 0; }
+.choice { min-width: 0; } .choice > span { display: block; margin-bottom: 5px; font-size: 13px; line-height: 18px; color: var(--text-2); }
+.totals { display: grid; gap: 12px; margin-bottom: 16px; }
+.totals > div { display: flex; justify-content: space-between; gap: 16px; }
+.totals dt { flex: none; color: var(--text-2); } .totals dd { text-align: right; font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.totals dd span { display: block; }
+.notes { display: grid; gap: 8px; margin-bottom: 16px; }
+.notes > * { flex-wrap: wrap; align-items: flex-start; padding: 12px; font-size: 13px; line-height: 19px; }
+.notes > * > div:nth-child(2) { flex-basis: calc(100% - 40px); }
+.notes > * > div:nth-child(3) { margin-left: 32px; }
+.start { height: 44px; margin-bottom: 6px; }
+.foot { margin-top: 2px; text-align: center; font-size: 13px; line-height: 18px; color: var(--text-3); }
+@media (max-width: 1040px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .choices { grid-template-columns: minmax(0, 1fr); gap: 12px; } }

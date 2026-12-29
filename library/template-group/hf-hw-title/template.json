@@ -1,0 +1,28 @@
+{
+ "id": "hf-hw-title",
+ "name": "Handwritten Title",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Handwritten display text with a scalar-driven word-by-word highlight sweep and a seeded squiggle underline sized to the text; boils",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "handwritten",
+  "typography",
+  "title-card",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,30 @@
+{
+ "id": "v-mk-callout-highlight",
+ "name": "Word-Sweep Highlight (vertical)",
+ "source": "vertical",
+ "category": "caption",
+ "description": "A sentence whose word-by-word emphasis is driven by a single scalar — tween it to sync the highlight with a voiceover",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 8,
+ "tags": [
+  "typography",
+  "karaoke",
+  "captions",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-mk-callout-highlight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-mk-callout-highlight",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

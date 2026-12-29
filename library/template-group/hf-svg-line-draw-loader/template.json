@@ -1,0 +1,29 @@
+{
+ "id": "hf-svg-line-draw-loader",
+ "name": "SVG Line Draw Loader",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "An Anime.js-style path drawing loader implemented as a seekable GSAP stroke timeline.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "advanced-motion",
+  "anime-inspired",
+  "hyperframes-native"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "svg-line-draw-loader.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: svg-line-draw-loader",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

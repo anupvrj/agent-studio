@@ -1,0 +1,11 @@
+<!-- bg-plain: a plain room with one centred line. Utility scene for previews, holds and gaps. -->
+<style>
+#{{sid}}{background:var(--c-bg);color:var(--c-ink)}
+#{{sid}}.dark{background:var(--c-dark);color:#fff}
+.line{left:90px;top:760px;width:900px;height:300px;display:flex;align-items:center;justify-content:center}
+.line .in{font:800 120px/1 var(--font-head);letter-spacing:-.05em;text-align:center}
+</style>
+<div class="layer line" data-name="text"><div class="in" id="{{sid}}-text">{{text}}</div></div>
+<script>
+tl.fromTo("#{{sid}}-text", {opacity:0, y:40}, {opacity:1, y:0, duration:0.35, ease:"expo.out", immediateRender:true}, T(0.05));
+</script>

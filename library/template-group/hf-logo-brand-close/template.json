@@ -1,0 +1,74 @@
+{
+ "id": "hf-logo-brand-close",
+ "name": "Logo Brand Close",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "A display-scale wordmark cascades letter by letter into a centered lockup, the accent brand period lands last, an optional tagline and wide-tracked mono URL settle beneath, and the finished identity holds dead still to the end of the film.",
+ "best_for": [
+  "celebrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "brand",
+  "logo",
+  "end-card",
+  "close"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "wordmark",
+   "type": "string",
+   "default": "HYPERFRAMES",
+   "description": "Brand name whose letters cascade into the centered lockup."
+  },
+  {
+   "name": "tagline",
+   "type": "string",
+   "default": "Write HTML. Render video.",
+   "description": "Optional tagline that settles beneath the wordmark. Empty hides it."
+  },
+  {
+   "name": "url",
+   "type": "string",
+   "default": "hyperframes.heygen.com",
+   "description": "Optional mono URL line beneath the tagline. Empty hides it."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Contract color used by the brand period at the end of the wordmark."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Films end on the still hold, so the default is none."
+  }
+ ],
+ "entry": "design.html",
+ "component": "logo-brand-close.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: logo-brand-close",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

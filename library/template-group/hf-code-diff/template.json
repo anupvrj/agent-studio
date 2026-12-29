@@ -1,0 +1,28 @@
+{
+ "id": "hf-code-diff",
+ "name": "Code Diff",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "An edit shown as a colored diff — removed lines collapse in red, added lines expand in green.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "code",
+  "code-animation",
+  "diff",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-diff",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

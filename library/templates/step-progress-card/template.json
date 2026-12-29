@@ -1,0 +1,23 @@
+{
+ "id": "step-progress-card", "name": "Step progress card (agent at work)", "category": "steps",
+ "description": "White grid paper. An app card ('X is on it' + red live timer) slides up with grey skeleton rows; each numbered step pops in over its skeleton with a coloured icon tile, title, sub line and a spinning loader, and can turn done with a green tick.",
+ "best_for": ["an AI agent or tool doing steps for you", "a process in 2-4 steps", "'it does three things'"],
+ "duration": {"min": 1.5, "max": 6, "default": 2.6},
+ "key_moment": 2.4, "theme": "anti-jobs",
+ "props": {
+  "title": {"type": "text", "max_chars": 22, "default": "antijob is on it"},
+  "subtitle": {"type": "text", "max_chars": 30, "default": "linkedin.com/jobs/view/4488..."},
+  "timer": {"type": "text", "max_chars": 5, "default": "0:01"},
+  "card_top": {"type": "number", "default": 560},
+  "steps": {"type": "list", "max_items": 4, "item": {"title": {"type": "text", "max_chars": 24}, "sub": {"type": "text", "max_chars": 30}, "color": {"type": "color"}, "spin": {"type": "color"}, "icon": {"type": "text", "description": "SVG inner markup on a 24x24 stroke grid, e.g. <rect x='3' y='5' width='18' height='14' rx='2.6'/>"}, "at": {"type": "number"}, "done_at": {"type": "number"}},
+   "default": [
+    {"title": "Reading the job post", "sub": "linkedin.com/jobs/view/4488...", "color": "linear-gradient(170deg,#38bdf8,#0284c7)", "spin": "#0284c7", "icon": "<rect x='3' y='7.5' width='18' height='12.5' rx='2.4'/><path d='M8.5 7.5V5.6A1.6 1.6 0 0 1 10.1 4h3.8a1.6 1.6 0 0 1 1.6 1.6v1.9'/>", "done_at": 1.9},
+    {"title": "Finding who hires for it", "sub": "searching the company team", "color": "linear-gradient(170deg,#a78bfa,#8b5cf6)", "spin": "#7c6cf0", "icon": "<circle cx='9' cy='8' r='3.6'/><path d='M2.6 20v-1.2A4.8 4.8 0 0 1 7.4 14h3.2a4.8 4.8 0 0 1 4.8 4.8V20M15.6 4.6a3.6 3.6 0 0 1 0 6.8M18.2 14.4a4.8 4.8 0 0 1 3.2 4.4V20'/>"},
+    {"title": "Writing your email", "sub": "pulling from 4 sources", "color": "linear-gradient(170deg,#fb5f7c,#e11d48)", "spin": "#c92a45", "icon": "<rect x='3' y='5' width='18' height='14' rx='2.6'/><path d='M3.6 7.6l8.4 5.8 8.4-5.8'/>"}]},
+  "steps_at": {"type": "number", "default": 0.725},
+  "step_gap": {"type": "number", "default": 0.2}
+ },
+ "layers": ["background", "steps-card", "step-1..4 (spinner, done)"],
+ "transitions": {"in": ["hard-cut", "push-up"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s08", "note": "agent-progress-card (s08-s12)"}
+}

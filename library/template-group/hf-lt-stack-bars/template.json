@@ -1,0 +1,29 @@
+{
+ "id": "hf-lt-stack-bars",
+ "name": "Lower Third — Stack Bars",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "Two stacked bars: a dark name bar wipes from the left, an accent role bar wipes from the right",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview",
+  "bold"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lt-stack-bars",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

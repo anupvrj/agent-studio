@@ -1,0 +1,59 @@
+{
+ "id": "hf-badge-pop",
+ "name": "Badge Pop",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired notification badge pop with elastic scale and count reveal",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "badge",
+  "microinteraction"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "count",
+   "type": "string",
+   "default": "3",
+   "description": "Text shown inside the notification badge, up to four characters."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "red",
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "violet"
+   ],
+   "description": "Colour family of the badge."
+  },
+  {
+   "name": "surface",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Chrome of the button and the badge ring: light for bright frames, dark for dark ones."
+  }
+ ],
+ "entry": "design.html",
+ "component": "badge-pop.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: badge-pop",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

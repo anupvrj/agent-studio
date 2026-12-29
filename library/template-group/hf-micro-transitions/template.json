@@ -1,0 +1,66 @@
+{
+ "id": "hf-micro-transitions",
+ "name": "Micro Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired pack of badge, dropdown, modal, tabs, tooltip, and success-check micro transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive",
+  "motion-primitive",
+  "transitions-dev-port",
+  "ui",
+  "transition",
+  "microinteraction"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "badge",
+   "type": "string",
+   "default": "3",
+   "description": "Count inside the notification badge on the bell."
+  },
+  {
+   "name": "tooltip",
+   "type": "string",
+   "default": "Copied",
+   "description": "Wording inside the small dark tooltip."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "red",
+   "options": [
+    "red",
+    "amber",
+    "violet"
+   ],
+   "description": "Colour of the notification badge chip."
+  },
+  {
+   "name": "travel",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales how far every panel starts from its resting place before it settles."
+  }
+ ],
+ "entry": "design.html",
+ "component": "micro-transitions.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: micro-transitions",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

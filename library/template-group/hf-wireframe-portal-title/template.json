@@ -1,0 +1,32 @@
+{
+ "id": "hf-wireframe-portal-title",
+ "name": "Wireframe Portal Title",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "3d-motion",
+  "title-card",
+  "wireframe",
+  "portal",
+  "burst",
+  "typography",
+  "post-processing",
+  "phrase-swap"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: wireframe-portal-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

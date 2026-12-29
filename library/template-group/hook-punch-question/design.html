@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#s01.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+#s01 .cam{transform-origin:50% 13%}
+#s01 .wash{inset:0}
+#s01 .head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#s01 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+#s01 .stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+#s01 .tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+#s01 .rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+#s01 .rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}
+#s01 .rail i.on{background:var(--accent)}
+#s01 .rail span{margin-right:14px}
+#s01 .frozen{inset:0;filter:grayscale(1) brightness(.32) blur(5px)}
+#s01 .win{left:70px;top:470px;width:940px;height:700px;border-radius:44px;overflow:hidden;background-color:#08080A;background-repeat:no-repeat;box-shadow:0 70px 150px rgba(20,24,80,.42),0 0 0 3px rgba(255,255,255,.7)}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="2.1">
+<!-- s01 | template hook-punch-question |  -->
+<div id="s01" class="clip shot tpl-hook-punch-question stage" data-name="s01 hook-punch-question" data-track-kind="graphics" data-start="0" data-duration="2.1" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer full" data-name="camera"><div class="cam" id="s01-cam">
+<div class="layer" data-name="background" style="inset:0;background:#050506"></div>
+<div class="layer frozen" data-name="frozen-screen"><div class="layer win" style="background-image:url(assets/img/page-ui-kit.png);background-position:-744px -1003.5px;background-size:4325.4px auto"></div></div>
+<div class="layer" data-name="glow" style="inset:0;background:radial-gradient(760px 620px at 50% 44%,rgba(5,5,6,.82),transparent 90%),radial-gradient(1200px 800px at 50% 105%,color-mix(in srgb,var(--c-bad) 34%,transparent),transparent 70%)"></div>
+<div class="layer" data-name="line" style="left:0;top:560px;width:1080px"><div class="in head" id="s01-line" style="text-align:center;font-size:140px;width:100%;white-space:normal;padding:0 70px">Has anyone<br>tried to</div></div>
+<div class="layer" data-name="key" style="left:0;top:836px;width:1080px"><div class="serif in" id="s01-key" style="text-align:center;font-size:312px;color:#fff;width:100%">hack it?</div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template hook-punch-question
+{ const S = 0, D = 2.1, T = (t) => +(S + t).toFixed(3);
+
+const KEY = Math.min(D - 0.4, 1.4);
+tl.fromTo("#s01-line", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(0.3));
+tl.fromTo("#s01-line", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(0.3));
+tl.fromTo("#s01-key", {scale:1.12}, {scale:1,duration:0.35,ease:"expo.out",immediateRender:true}, T(KEY));
+tl.fromTo("#s01-key", {opacity:0}, {opacity:1,duration:0.08,ease:"none",immediateRender:true}, T(KEY));
+tl.fromTo("#s01-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

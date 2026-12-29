@@ -1,0 +1,31 @@
+{
+ "id": "v-code-morph",
+ "name": "Code Morph (vertical)",
+ "source": "vertical",
+ "category": "code",
+ "description": "One snippet transforms into another — tokens glide between positions, leavers fade out, enterers fade in. Shiki Magic Move re-driven as a paused GSAP timeline.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 7,
+ "tags": [
+  "code",
+  "code-animation",
+  "morph",
+  "refactor",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-code-morph",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-code-morph",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 3
+}

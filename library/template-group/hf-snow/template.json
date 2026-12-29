@@ -1,0 +1,54 @@
+{
+ "id": "hf-snow",
+ "name": "Snow",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Seek-safe falling-snow overlay: sparse or dense flakes drift down with size, speed and opacity correlated per flake for depth, radial-masked so the frame center stays clear",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "snow",
+  "snowfall",
+  "winter",
+  "weather",
+  "overlay",
+  "ambient",
+  "particles",
+  "media-treatment-overlay",
+  "loopable"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "sparse",
+   "options": [
+    "sparse",
+    "dense"
+   ],
+   "description": "Flake count across the frame."
+  },
+  {
+   "name": "speed",
+   "type": "enum",
+   "default": "calm",
+   "options": [
+    "calm",
+    "gust"
+   ],
+   "description": "How fast flakes fall and sway."
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: snow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,34 @@
+{
+ "id": "hf-extended-keyframe",
+ "name": "Extended Keyframe",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "The never-fully-lands arrival: an element covers most of its move in the first fifth of the duration and creeps the rest to the last frame, exits along its arrival vector, and carries shutter motion blur — from any side or by scale, one call per element, plus the ease on its own for any tween",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "motion",
+  "ease",
+  "arrival",
+  "kinetic-type",
+  "text",
+  "motion-blur",
+  "after-effects",
+  "slide-in",
+  "scale-in"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "extended-keyframe.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: extended-keyframe",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

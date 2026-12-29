@@ -1,0 +1,79 @@
+{
+ "id": "hf-scroll-camera-story",
+ "name": "Scroll Camera Story",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A compressed forced-scroll cinematic pass: a tall scene of slotted sections travels past the camera top to bottom, depth layers parallax at different rates, each section rises as the camera reaches it, and the pass decelerates into a held final section.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5.5,
+ "tags": [
+  "camera",
+  "scroll",
+  "parallax",
+  "story",
+  "sections",
+  "slot",
+  "servo"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "sections",
+   "type": "number",
+   "default": 3,
+   "min": 2,
+   "max": 4,
+   "description": "How many skeleton sections ride the pass. A sections slot overrides this with its own child count."
+  },
+  {
+   "name": "travel",
+   "type": "number",
+   "default": 220,
+   "min": 100,
+   "max": 400,
+   "description": "Total camera travel in cqh. The world is 100 + travel cqh tall."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds: arrival times for the sections after the first. Empty keeps the authored default rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Token the skeleton accents and foreground motes ride."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. None holds the final section."
+  }
+ ],
+ "entry": "design.html",
+ "component": "scroll-camera-story.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: scroll-camera-story",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

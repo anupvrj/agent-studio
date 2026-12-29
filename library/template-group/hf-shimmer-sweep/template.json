@@ -1,0 +1,29 @@
+{
+ "id": "hf-shimmer-sweep",
+ "name": "Shimmer Sweep",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Animated light sweep across text or elements using a CSS gradient mask — ideal for AI accents and premium reveals",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "text",
+  "shimmer",
+  "highlight",
+  "effect"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "shimmer-sweep.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: shimmer-sweep",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

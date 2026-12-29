@@ -1,0 +1,91 @@
+{
+ "id": "big-number-proof",
+ "name": "Big percentage + proof crop",
+ "category": "stat",
+ "description": "A rounded paper window with a close crop of a real document drops in and a hand-drawn ring circles the proof; then a huge accent number counts up above it (19% ... 58%) with its source line, and pulses once.",
+ "best_for": [
+  "a survey or study percentage tied to something on a page",
+  "'X% of people do Y' with proof",
+  "a stat next to the mistake it is about"
+ ],
+ "duration": {
+  "min": 2.2,
+  "max": 5,
+  "default": 3.3
+ },
+ "key_moment": 2.9,
+ "theme": "warm-paper",
+ "props": {
+  "value": {
+   "type": "number",
+   "default": 58
+  },
+  "value_text": {
+   "type": "text",
+   "max_chars": 4,
+   "default": "58%"
+  },
+  "number_px": {
+   "type": "number",
+   "default": 440
+  },
+  "source": {
+   "type": "text",
+   "max_chars": 34,
+   "default": "CareerBuilder survey, 2013"
+  },
+  "image": {
+   "type": "image",
+   "default": "assets/resume.png",
+   "description": "the document (screenshot or page render)"
+  },
+  "crop_w": {
+   "type": "number",
+   "default": 1800,
+   "description": "the image's width inside the 920x440 window (zoom)"
+  },
+  "crop_x": {
+   "type": "number",
+   "default": -617
+  },
+  "crop_y": {
+   "type": "number",
+   "default": -1543
+  },
+  "crop_rot": {
+   "type": "number",
+   "default": 0
+  },
+  "ring": {
+   "type": "object",
+   "default": {
+    "x": 288,
+    "y": 252,
+    "w": 205,
+    "h": 100
+   },
+   "description": "{x,y,w,h} in window px; null for none"
+  },
+  "number_at": {
+   "type": "number",
+   "default": 1.1
+  }
+ },
+ "layers": [
+  "big-number",
+  "source",
+  "proof-window"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "a reel made with the Studio",
+  "scene": "s18"
+ }
+}

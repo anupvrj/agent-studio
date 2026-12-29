@@ -1,0 +1,77 @@
+{
+ "id": "phone-frame",
+ "name": "iPhone frame with a real screen",
+ "category": "device",
+ "description": "White grid paper. A realistic iPhone (buttons, dynamic island, status bar, optional URL pill) rises into frame; its screen shows a real phone capture, which can scroll on a cue, and an optional tap ring pulses where the finger taps.",
+ "best_for": [
+  "showing an app or site on mobile",
+  "a screen recording in a device",
+  "'open your phone and...' steps"
+ ],
+ "duration": {
+  "min": 1.5,
+  "max": 6,
+  "default": 2.6
+ },
+ "key_moment": 2.3,
+ "theme": "anti-jobs",
+ "props": {
+  "screen": {
+   "type": "image",
+   "default": "assets/phone-docs-kit.png",
+   "description": "a tall phone capture, ~685 px wide when shown"
+  },
+  "url": {
+   "type": "text",
+   "max_chars": 28,
+   "default": "yourproject.com/docs-kit"
+  },
+  "clock": {
+   "type": "text",
+   "max_chars": 5,
+   "default": "10:42"
+  },
+  "phone_top": {
+   "type": "number",
+   "default": 490
+  },
+  "scroll": {
+   "type": "object",
+   "default": {
+    "from": 0,
+    "to": 900,
+    "at": 0.8
+   },
+   "description": "{from, to, at}: scroll the screen (px) from 'at' seconds to the end; null for none"
+  },
+  "tap": {
+   "type": "object",
+   "default": null,
+   "description": "{x, y, at}: a tap ring at frame px x,y (top-left of a 120 px ring)"
+  },
+  "cam_end": {
+   "type": "number",
+   "default": 1.02
+  }
+ },
+ "layers": [
+  "background",
+  "iphone",
+  "tap-ring"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut",
+   "push-up"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "a reel made with the Studio",
+  "scene": "s04",
+  "note": "iphone (s04/s05)"
+ },
+ "notes": "A <video> cannot sit inside a scene in HyperFrames, so the screen is a still (a tall capture that scrolls). For a screen recording use quote-card-photo's video background or a custom scene with the video lifted to its own clip."
+}

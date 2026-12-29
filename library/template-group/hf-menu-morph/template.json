@@ -1,0 +1,57 @@
+{
+ "id": "hf-menu-morph",
+ "name": "Menu Morph",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired hamburger and plus-menu morph primitive for compact action menus",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "menu",
+  "morph"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "actions",
+   "type": "string",
+   "default": "Text, Image, Audio",
+   "description": "Comma separated labels for the pills that fan out under the button. Up to six."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Colour of the round button behind the white bars."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 68,
+   "min": 52,
+   "max": 112,
+   "description": "Diameter of the round button in pixels. The bars scale with it."
+  }
+ ],
+ "entry": "design.html",
+ "component": "menu-morph.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: menu-morph",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,34 @@
+{
+ "id": "v-exploded-stack",
+ "name": "Exploded Stack (vertical)",
+ "source": "vertical",
+ "category": "diagram",
+ "description": "Isometric layer plates explode apart with a label beside each layer, hold, then collapse back into one stack. Built for architecture and system diagrams.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "3d-object",
+  "three-js",
+  "webgl",
+  "isometric",
+  "exploded-view",
+  "layers",
+  "diagram",
+  "architecture"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-exploded-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-exploded-stack",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hf-push-in",
+ "name": "Push In",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A centered headline gains focus through one slow, continuous camera push and a gentle fade out.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "camera",
+  "push-in",
+  "focus",
+  "emphasize",
+  "holdable"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Focus",
+   "description": "Text centered in the camera frame."
+  },
+  {
+   "name": "intensity",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "subtle",
+    "standard",
+    "bold"
+   ],
+   "description": "Final camera scale reached by the push."
+  }
+ ],
+ "entry": "design.html",
+ "component": "push-in.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: push-in",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

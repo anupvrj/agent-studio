@@ -1,0 +1,65 @@
+{
+ "id": "hf-tilt-card",
+ "name": "Tilt Card",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired tilt card primitive with depth layers and hover-style parallax",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "card",
+  "tilt"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "eyebrow",
+   "type": "string",
+   "default": "Primitive",
+   "description": "Small uppercase kicker above the headline."
+  },
+  {
+   "name": "headline",
+   "type": "string",
+   "default": "Agent-ready motion",
+   "description": "Large card headline."
+  },
+  {
+   "name": "glow",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "tight",
+    "standard",
+    "wide"
+   ],
+   "description": "How far the corner glow reaches past the card edges, which sets both its spread at rest and how far the timeline drift carries it."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "indigo",
+   "options": [
+    "indigo",
+    "emerald",
+    "violet"
+   ],
+   "description": "Colour family of the card gradient, corner glow, eyebrow and drop shadow."
+  }
+ ],
+ "entry": "design.html",
+ "component": "tilt-card.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: tilt-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

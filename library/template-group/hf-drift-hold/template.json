@@ -1,0 +1,50 @@
+{
+ "id": "hf-drift-hold",
+ "name": "Drift Hold",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A centered content card stays subtly alive through loop-exact rotation, scale breathing, and a slow light sweep.",
+ "best_for": [
+  "orient"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "camera",
+  "ambient",
+  "drift",
+  "hold",
+  "loopable"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Always alive",
+   "description": "Text displayed in the default centered card."
+  },
+  {
+   "name": "intensity",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "whisper",
+    "standard"
+   ],
+   "description": "Amplitude of the ambient rotation, breathing, and light sweep."
+  }
+ ],
+ "entry": "design.html",
+ "component": "drift-hold.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: drift-hold",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

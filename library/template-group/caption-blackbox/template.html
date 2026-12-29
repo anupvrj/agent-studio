@@ -1,0 +1,19 @@
+<!-- caption-blackbox: a line high on screen (under the safe top); each word blurs in as it is spoken, the earlier words go
+     grey, and the key word sits in a black box that pops. Source: LinkedIn / anti-jobs reel. -->
+<style>
+.cap .bb-line{position:absolute;left:0;top:0;width:1080px;height:80px;display:flex;justify-content:center;align-items:center;font:640 62px/67px var(--font-head);letter-spacing:-.03em;white-space:nowrap}
+.cap .bb-line .w{display:inline-block;color:var(--c-ink);margin:0 10px}
+.cap .bb-box{position:relative;margin:0 8px;padding:0 4px}
+.cap .bb-box .w{color:#fff;position:relative}
+.cap .bb-bg{position:absolute;left:0;top:-4px;width:100%;height:75px;border-radius:13.5px;background:#08090b}
+.cap.dark .bb-line .w,.cap.ondark .bb-line .w{color:#fff}
+.cap.dark .bb-bg,.cap.ondark .bb-bg{background:var(--c-accent)}
+</style>
+<div class="layer" data-name="caption: {{text}}" style="left:0;top:{{top}}px;width:1080px;height:80px"><div class="bb-line" id="{{cid}}-in">{{#words}}{{#key}}<span class="bb-box"><span class="bb-bg" id="{{cid}}-box"></span>{{/key}}<span class="w" id="{{cid}}-w{{j}}">{{w}}</span>{{#key}}</span>{{/key}}{{/words}}</div></div>
+<script>
+W.forEach((w, k) => { const el = "#" + C + "-w" + w.j;
+  tl.fromTo(el, {opacity:0, filter:"blur(8px)", y:8}, {opacity:1, filter:"blur(0px)", y:0, duration:0.133, ease:"power2.out", immediateRender:true}, w.at);
+  if (!w.key && W[k + 1]) tl.set(el, {color:"{{past}}"}, W[k + 1].at);
+  if (w.key) tl.fromTo("#" + C + "-box", {opacity:0, scale:0.86}, {opacity:1, scale:1, duration:0.2, ease:"back.out(1.6)", immediateRender:true}, w.at); });
+tl.to("#" + C + "-in", {opacity:0, duration:0.15, ease:"power1.in"}, Math.max(S, E - 0.15));
+</script>

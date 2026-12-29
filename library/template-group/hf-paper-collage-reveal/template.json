@@ -1,0 +1,61 @@
+{
+ "id": "hf-paper-collage-reveal",
+ "name": "Paper Collage Reveal",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A scrapbook patchwork of torn paper scraps, each with its own texture and tilt, flutters away in a staggered scatter to reveal the content underneath.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.6,
+ "tags": [
+  "collage",
+  "scrapbook",
+  "torn paper",
+  "reveal",
+  "transition",
+  "motion-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "panels",
+   "type": "number",
+   "default": 6,
+   "min": 4,
+   "max": 8,
+   "description": "How many torn paper scraps cover the frame."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "mixed",
+   "options": [
+    "cream",
+    "kraft",
+    "mixed"
+   ],
+   "description": "Color per scrap. Mixed seeds a different tone per scrap for a real scrapbook mix."
+  },
+  {
+   "name": "spread",
+   "type": "enum",
+   "default": "outward",
+   "options": [
+    "outward",
+    "scatter"
+   ],
+   "description": "Outward sends each scrap away from the frame center. Scatter sends every scrap the same general direction with seeded variance."
+  }
+ ],
+ "entry": "design.html",
+ "component": "paper-collage-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: paper-collage-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

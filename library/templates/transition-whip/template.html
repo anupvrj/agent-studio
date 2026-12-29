@@ -1,0 +1,5 @@
+<!-- transition-whip: A fast horizontal whip: the outgoing scene slides out left with a motion blur and the next one slides in from the right. Runs on the scene's #SID-fx wrapper; "in" plays at the scene start, "out" at its end. -->
+<script>
+{{#in}}tl.fromTo("#{{sid}}-fx",{x:1080,filter:"blur(18px)"},{x:0,filter:"blur(0px)",duration:0.32,ease:"expo.out",immediateRender:true},T(0));{{/in}}
+{{#out}}tl.to("#{{sid}}-fx",{x:-1080,filter:"blur(18px)",duration:0.2,ease:"power3.in"},T(D - 0.2));{{/out}}
+</script>

@@ -1,0 +1,80 @@
+{
+ "id": "hf-line-swap",
+ "name": "Line Swap",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A masked full-line beat replacement: line A holds center then exits up through an overflow-hidden mask as line B enters bottom-up on the same beat, with an optional accent underline drawing beneath one word of line B.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "swap",
+  "beat",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "line_a",
+   "type": "string",
+   "default": "Everyone promised you AI.",
+   "description": "First line; holds center inside the mask, then exits up on the swap beat."
+  },
+  {
+   "name": "line_b",
+   "type": "string",
+   "default": "Almost nobody promised you control.",
+   "description": "Replacement line; enters bottom-up on the swap beat and holds."
+  },
+  {
+   "name": "swap_at",
+   "type": "number",
+   "default": 1.5,
+   "min": 0,
+   "description": "Second (from mount start) of the beat replacement. Clamped so the swap and underline complete before any exit."
+  },
+  {
+   "name": "underline_word",
+   "type": "string",
+   "default": "control",
+   "description": "First case-insensitive substring match in line B gets the accent underline after landing. Empty disables it."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Underline color from the contract token map."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the landed line holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "line-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: line-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

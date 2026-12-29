@@ -1,0 +1,32 @@
+/* The one card over the chat box, for everything that waits (Figma: Chat in the middle, 9 and 10). */
+.card { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 10px; padding: 16px; border: 1.5px solid var(--amber); border-radius: 14px; background: #fff; min-width: 0; }
+.bad { border-color: var(--red); } .calm { border-color: var(--line-strong); }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 18px; margin-bottom: -6px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--amber-ink); } .bad .head { color: var(--red); } .calm .head { color: var(--text-2); }
+.pager { display: flex; align-items: center; gap: 2px; margin: -6px -6px -6px 0; color: var(--text-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+.card h3, .card legend { padding: 0; font-size: 16px; line-height: 23px; font-weight: 700; letter-spacing: 0; color: var(--ink); overflow-wrap: anywhere; }
+.card p { color: var(--text); overflow-wrap: anywhere; }
+.card fieldset { border: 0; margin: 0; padding: 0; min-width: 0; } .card legend + * { margin-top: 10px; }
+.options { display: flex; flex-wrap: wrap; gap: 8px; } .options + * { margin-top: 8px; }
+.options button { display: inline-flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; max-width: 100%; padding: 8px 14px; text-align: left; border: 1px solid var(--line-strong); border-radius: var(--r); background: #fff; color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 20px; cursor: pointer; }
+.options b { font-weight: 600; min-width: 0; overflow-wrap: anywhere; } .options span { flex: none; font-size: 13px; color: var(--text-2); }
+.options button:hover:not(:disabled) { background: var(--band); border-color: #b8c0cf; } .options button[aria-pressed="true"] { border-color: var(--blue); background: var(--blue-soft); box-shadow: inset 0 0 0 1px var(--blue); } .options button:disabled { cursor: default; opacity: .6; }
+.options .best, .options .best:hover:not(:disabled) { border-color: var(--ink); background: var(--ink); color: #fff; } .options .best span { color: #d5dae5; } .options .best:hover:not(:disabled) { background: #2a3347; }
+.long { display: grid; } .long button { width: 100%; }
+.link { padding: 2px 0; border: 0; background: none; color: var(--blue); font-family: var(--font); font-size: 13px; line-height: 20px; font-weight: 600; cursor: pointer; } .link:hover, .quiet:hover { text-decoration: underline; }
+.quiet { display: inline-flex; align-items: center; min-height: 36px; padding: 0 6px; color: var(--text-2); font-size: 13px; text-decoration: none; }
+.card .detail { margin-top: 4px; font-size: 13px; line-height: 19px; white-space: pre-wrap; color: var(--text-2); }
+.card .spends { font-size: 13px; line-height: 19px; color: var(--amber-ink); }
+.lines { display: grid; gap: 4px; padding-left: 12px; border-left: 2px solid var(--line); } .lines p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; } .lines span { font-size: 13px; color: var(--text-2); }
+.pictures { display: flex; align-items: center; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; border-radius: 6px; } .pictures img { flex: none; display: block; width: 78px; height: 116px; object-fit: cover; border-radius: 6px; background: var(--chip); } .pictures span { flex: none; padding: 0 8px; font-size: 13px; color: var(--text-2); }
+.sheet img { width: auto; height: auto; max-width: 100%; max-height: min(25vh, 220px); object-fit: contain; }
+.player { display: flex; align-items: center; gap: 14px; } .player > span { flex: none; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.play { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; cursor: pointer; }
+.wave { flex: 1; min-width: 0; cursor: pointer; } .wave > i { display: block; height: 4px; border-radius: 2px; background: var(--blue); min-width: 4px; }
+.film { display: flex; gap: 8px; } .film video, .film img { display: block; height: clamp(120px, 25vh, 190px); border-radius: 8px; background: #0b0d12; object-fit: contain; } .film video { flex: 0 1 260px; width: 260px; min-width: 0; } .film img { flex: none; max-width: 45%; }
+.buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .buttons:empty { display: none; }
+/* When the card is too tall it scrolls, and its buttons stay in sight. */
+.card > .buttons { position: sticky; bottom: -16px; z-index: 1; margin-bottom: -16px; padding-bottom: 16px; background: #fff; }
+.open { margin-left: auto; padding: 8px 2px; color: var(--blue); font-weight: 600; text-decoration: none; } .open:hover { text-decoration: underline; }
+.doubt { display: grid; gap: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.first { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .first > button { max-width: 100%; } .first > span { color: var(--text-2); margin-right: 4px; }
+@media (pointer: coarse), (max-width: 760px) { .card button, .quiet, .open { min-height: 40px; } .pager button { width: 40px; } .open { display: inline-flex; align-items: center; } }

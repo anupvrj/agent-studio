@@ -1,0 +1,13 @@
+{
+ "id": "bg-plain", "name": "Plain room", "category": "utility",
+ "description": "A plain light or dark room with one centred line. For previews, holds and short gaps.",
+ "best_for": ["a breath between sections", "testing"],
+ "duration": {"min": 0.5, "max": 6, "default": 2},
+ "clip_class": "{{#tone}}{{tone}}{{/tone}}",
+ "props": {
+  "text": {"type": "text", "max_chars": 18, "default": ""},
+  "tone": {"type": "text", "default": "light", "options": ["light", "dark"]}
+ },
+ "layers": ["text"], "transitions": {"in": ["any"], "out": ["any"]},
+ "source": {"run": "library", "scene": null}
+}

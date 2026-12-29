@@ -1,0 +1,28 @@
+{
+ "id": "hf-news-ticker",
+ "name": "News Ticker",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "Premium broadcast-style lower-third ticker with live label, headline ribbon, and scrolling news crawl.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "news",
+  "ticker"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: news-ticker",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

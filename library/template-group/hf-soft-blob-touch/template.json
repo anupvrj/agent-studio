@@ -1,0 +1,90 @@
+{
+ "id": "hf-soft-blob-touch",
+ "name": "Soft Blob Touch",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A granular soft blob idles with slow internal drift; a scripted touch dot decel-arrives, the blob deforms toward it with an attraction bulge, then recovers with a velocity-preserving spring. No hard edges anywhere.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "material",
+  "blob",
+  "touch",
+  "grain"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "touch_x",
+   "type": "number",
+   "default": 66,
+   "min": 8,
+   "max": 92,
+   "description": "Touch point, percent of host width."
+  },
+  {
+   "name": "touch_y",
+   "type": "number",
+   "default": 38,
+   "min": 8,
+   "max": 92,
+   "description": "Touch point, percent of host height."
+  },
+  {
+   "name": "touch_at",
+   "type": "number",
+   "default": 1.6,
+   "min": 0.9,
+   "max": 10,
+   "description": "Seconds from mount start when the dot makes contact."
+  },
+  {
+   "name": "grain",
+   "type": "enum",
+   "default": "fine",
+   "options": [
+    "fine",
+    "coarse"
+   ],
+   "description": "Speck register for the granular body."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Body tint: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the settled blob holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "soft-blob-touch.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: soft-blob-touch",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

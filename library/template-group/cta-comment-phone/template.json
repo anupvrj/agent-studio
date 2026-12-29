@@ -1,0 +1,93 @@
+{
+ "id": "cta-comment-phone",
+ "name": "Comment-keyword CTA on a phone",
+ "source": "our-library",
+ "category": "cta",
+ "description": "End card for a comment-to-DM funnel: 'Comment' + a huge accent KEYWORD; an accent panel and a real hand holding a phone rise in; on the phone the keyword types into a comment bubble, then the auto-reply and a link card pop in.",
+ "best_for": [
+  "a ManyChat-style 'comment WORD and I'll DM you' CTA",
+  "a lead magnet ending",
+  "any end card that sends people to a link"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4.6,
+ "duration_range": {
+  "min": 2.5,
+  "max": 6,
+  "default": 4.6
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "cta"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 14,
+   "default": "Comment"
+  },
+  {
+   "name": "keyword",
+   "type": "text",
+   "max_chars": 8,
+   "default": "RESUME"
+  },
+  {
+   "name": "keyword_px",
+   "type": "number",
+   "default": 196
+  },
+  {
+   "name": "account",
+   "type": "text",
+   "max_chars": 16,
+   "default": "Your brand"
+  },
+  {
+   "name": "reply",
+   "type": "text",
+   "max_chars": 40,
+   "default": "Here's the resume builder"
+  },
+  {
+   "name": "link",
+   "type": "text",
+   "max_chars": 20,
+   "default": "yourbrand.com"
+  },
+  {
+   "name": "link_image",
+   "type": "image",
+   "default": "",
+   "description": "optional small preview image in the link card"
+  },
+  {
+   "name": "hand",
+   "type": "image",
+   "default": "assets/hand-phone-cutout.png"
+  },
+  {
+   "name": "hand_photo",
+   "type": "image",
+   "default": "assets/hand-phone-blank.jpg"
+  }
+ ],
+ "layers": [
+  "accent-panel",
+  "hand-phone",
+  "cta-title"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "cta-comment-phone",
+ "origin": "library/templates/cta-comment-phone",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s23",
+  "note": "hand photo: Pexels 8217475 (MART PRODUCTION), cut out"
+ },
+ "poster": 5
+}

@@ -1,0 +1,40 @@
+<!-- url-type-card: an iOS/Safari-style URL card; letters are typed one by one in front of the caret (the rest of the URL
+     shifts right as they land), then the typed part is selected and the caret blinks. Optional black hook pill on top and a
+     screenshot card under it. Source: LinkedIn / anti-jobs reel s01/s02 "url-card" + "hook-pill". -->
+<style>
+/* Clean UI kit (LinkedIn / anti-jobs reel. The compiler scopes it to the clip. */
+#{{sid}}{--shadow:0 15px 39px rgba(24,30,48,.10),0 3px 9px rgba(24,30,48,.06);background:var(--c-bg);color:var(--c-ink);font-family:var(--font-body);font-optical-sizing:none}
+.grid{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-ink) 5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 0/64.005px 64.005px,linear-gradient(color-mix(in srgb,var(--c-ink) 4.5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 31.5px/64.005px 64.005px}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.b{position:absolute;display:block}.t{position:absolute;line-height:1;white-space:nowrap}
+.card{background:var(--c-card);box-shadow:var(--shadow)}
+.pill{border-radius:28.95px;background:#08090b;color:#fff;font:700 24.75px/57.9px var(--font-body);text-align:center;white-space:nowrap;letter-spacing:-.01em;width:100%;height:100%}
+.url{line-height:67.5px;font-size:45px;font-weight:430;letter-spacing:-.045em;white-space:nowrap}
+.ch{display:inline-block;max-width:0;overflow:hidden;vertical-align:top;position:relative}
+.pre{position:relative}
+.sel{position:absolute;left:-1.5px;right:-7.5px;top:-4.5px;bottom:-5.25px;background:#050506;border-radius:0 10.5px 10.5px 0;opacity:0}
+.caret{display:inline-block;width:2.7px;height:56.25px;background:var(--c-accent);vertical-align:-11.25px;margin:0 -1.35px}
+.page{border-radius:30px;overflow:hidden;width:100%;height:100%;background-color:#fff;background-size:cover;background-position:center top}
+</style>
+<div class="layer grid" data-name="background"></div>
+<div class="cam" id="{{sid}}-cam">
+{{#hook_pill}}<div class="layer" data-name="hook-pill" style="left:{{= 540 - Math.max(240, hook_pill.length*7.6) }}px;top:224px;width:{{= Math.max(480, hook_pill.length*15.2) }}px;height:58px;"><div id="{{sid}}-pill" class="in pill">{{hook_pill}}</div></div>{{/hook_pill}}
+<div class="layer" data-name="url-card" style="left:171px;top:562px;width:738px;height:156px;"><div id="{{sid}}-url" class="in"><div class="b card" style="left:0px;top:0px;width:738px;height:156px;border-radius:43.5px">
+<div class="b" style="left:19.5px;top:19.5px;width:547.5px;height:117px;border-radius:156px;background:#eeeff4"></div>
+<div class="b" data-layout-allow-overflow style="left:48.75px;top:0px;width:488.25px;height:156px;overflow:hidden"><div class="t url" data-layout-allow-overflow style="left:3px;top:44.25px;color:#0c0d0f"><span class="pre" id="{{sid}}-pre"><span class="sel" id="{{sid}}-sel"></span>{{#chars}}<span class="ch" id="{{sid}}-ch{{@i}}">{{.}}</span>{{/chars}}</span><span class="caret" id="{{sid}}-caret" data-layout-allow-occlusion></span><span style="color:#0c0d0f">{{rest}}</span></div></div>
+<div class="t" style="left:588px;top:60.315px;font-size:35.1px;font-weight:400;color:var(--c-accent);letter-spacing:-0.012em;">Cancel</div>
+</div></div></div>
+{{#page}}<div class="layer" data-name="page-card" style="left:171px;top:760px;width:738px;height:{{page_h}}px"><div id="{{sid}}-page" class="in card page" style="background-image:url({{page}})"></div></div>{{/page}}
+</div>
+<script>
+const NCH = {{json chars}}.length, step = {{type_every}}, t0 = {{type_at}};
+tl.fromTo("#{{sid}}-cam", {scale: 1, transformOrigin: "50% 490px"}, {scale: 1.012, duration: D, ease: "none"}, T(0));
+tl.fromTo("#{{sid}}-url", {opacity: 0, y: 60, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4667, ease: "power3.out"}, T(0));
+if (document.querySelector("#{{sid}}-page")) tl.fromTo("#{{sid}}-page", {opacity: 0, y: 60, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4667, ease: "power3.out"}, T(0.1));
+for (let k = 0; k < NCH; k++) tl.set("#{{sid}}-ch" + k, {maxWidth: "2em"}, T(t0 + k * step));
+const done = t0 + NCH * step;
+tl.set("#{{sid}}-sel", {opacity: 1}, T(done + 0.2)); tl.set("#{{sid}}-pre", {color: "#fff"}, T(done + 0.2));
+for (let b = done + 0.5, k = 0; b < D - 0.1; b += 0.4, k++) tl.set("#{{sid}}-caret", {opacity: k % 2 ? 1 : 0}, T(b));
+if (document.querySelector("#{{sid}}-pill")) { tl.fromTo("#{{sid}}-pill", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.25, ease: "power3.out"}, T(0));
+  tl.fromTo("#{{sid}}-pill", {opacity: 1, filter: "blur(0px)"}, {opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in"}, T(D - 0.2)); }
+</script>

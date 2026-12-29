@@ -1,0 +1,58 @@
+{
+ "id": "hf-agent-cursor",
+ "name": "Agent Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "An AI agent operating a UI: a cursor with an accent name label that types out each step, clicks each target with a small ring, and ends on a check.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "agent",
+  "ai",
+  "status",
+  "click"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "agent_name",
+   "type": "string",
+   "default": "Agent",
+   "description": "Agent name"
+  },
+  {
+   "name": "steps",
+   "type": "string",
+   "default": "Reading the page,Opening Settings,Turning on backups,Done",
+   "description": "Comma-separated: a reading line, one line per target, then a done line."
+  },
+  {
+   "name": "targets",
+   "type": "string",
+   "default": "25,47;76,30",
+   "description": "Semicolon-separated x,y points in percent of the frame."
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#0a84ff",
+   "description": "Accent"
+  }
+ ],
+ "entry": "design.html",
+ "component": "agent-cursor.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: agent-cursor",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

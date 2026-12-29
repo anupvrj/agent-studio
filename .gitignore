@@ -1,0 +1,67 @@
+# dependencies and builds
+node_modules/
+.next/
+.next-*/
+dist/
+.turbo/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+graphify-out/
+
+# secrets and local state (vault, backups, logs)
+.studio/
+.env
+.env.*
+*.pem
+*.key
+
+# reels you let the Studio study: they belong to their creators
+library/mined/
+library/template-group/**/frames/source/
+
+# large media (rebuildable or source footage)
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.zip
+*.tar
+*.tgz
+projects/*/channel/
+projects/*/raw-footage/
+projects/*/reference/source/
+projects/**/renders/
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/**/*.webp
+projects/**/*.gif
+library/template-group/**/frames/
+library/template-group/**/*.gif
+library/template-group/contact-*.jpg
+
+# agent transcripts (large, may hold tool output)
+projects/*/logs/
+*.jsonl
+*.geojson
+*.info.json
+projects/**/tmp/
+
+# The Studio's own sound effects are free to share, so they are part of the copy. Your music and sounds stay on your computer.
+!library/sound/sfx/*.wav
+library/sound/mine/*
+!library/sound/mine/README.md
+
+# your own videos and what you made with them
+projects/*
+!projects/.gitkeep
+exports/

@@ -1,0 +1,12 @@
+{
+  "source": "github",
+  "url": "https://github.com/iart-ai/motion-skills",
+  "repoUrl": "https://github.com/iart-ai/motion-skills.git",
+  "owner": "iart-ai",
+  "repo": "motion-skills",
+  "ref": null,
+  "path": "skills/animated-infographic",
+  "sha": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+  "importedAt": "2026-12-19T13:54:35.440Z",
+  "flagsAtImport": 0
+}

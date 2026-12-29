@@ -1,0 +1,56 @@
+{
+ "id": "hf-grain-field",
+ "name": "Grain Field",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A clearly visible accent-tinted dot field drifts over a subtle luminance gradient in an exact ambient loop.",
+ "best_for": [
+  "orient"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "background",
+  "grain",
+  "dots",
+  "texture",
+  "ambient",
+  "loopable"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "fine",
+   "options": [
+    "fine",
+    "coarse"
+   ],
+   "description": "Dot size and spacing across the grain field."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used to color the dots and luminance wash."
+  }
+ ],
+ "entry": "design.html",
+ "component": "grain-field.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: grain-field",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

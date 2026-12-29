@@ -1,0 +1,28 @@
+{
+ "id": "hf-vpn-youtube-spot",
+ "name": "VPN YouTube Spot",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Snappy Apple-style YouTube insert showing a phone finding and installing a friendly VPN app with sound effects.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "app",
+  "showcase",
+  "youtube",
+  "sfx"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vpn-youtube-spot",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

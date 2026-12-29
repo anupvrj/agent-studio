@@ -1,0 +1,61 @@
+{
+ "id": "hf-separator",
+ "name": "Separator",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A one-pixel structural separator with horizontal and vertical variants plus a seek-safe progress reveal",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "video-primitive",
+  "separator",
+  "layout"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "orientation",
+   "type": "enum",
+   "default": "horizontal",
+   "options": [
+    "horizontal",
+    "vertical"
+   ],
+   "description": "Which way the rule runs, and so which way the reveal travels."
+  },
+  {
+   "name": "thickness",
+   "type": "enum",
+   "default": "hairline",
+   "options": [
+    "hairline",
+    "medium",
+    "bold"
+   ],
+   "description": "Size of the rule across its short edge, from a 1px hairline to a 4px bar."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "neutral",
+   "options": [
+    "neutral",
+    "accent",
+    "warning"
+   ],
+   "description": "Colour of the revealed fill: neutral grey, the theme accent, or the warning hue."
+  }
+ ],
+ "entry": "design.html",
+ "component": "separator.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: separator",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

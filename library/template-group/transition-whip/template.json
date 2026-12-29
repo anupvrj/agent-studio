@@ -1,0 +1,36 @@
+{
+ "id": "transition-whip",
+ "name": "Whip pan",
+ "source": "our-library",
+ "category": "transition",
+ "description": "A fast horizontal whip: the outgoing scene slides out left with a motion blur and the next one slides in from the right.",
+ "best_for": [
+  "moving to the next item or person",
+  "'meanwhile' or 'on the other side' cuts",
+  "lists said quickly"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 0.15,
+  "max": 0.5,
+  "default": 0.3
+ },
+ "theme": "default",
+ "tags": [
+  "transition"
+ ],
+ "params": [],
+ "layers": [],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "transition-whip",
+ "origin": "library/templates/transition-whip",
+ "source_detail": {
+  "run": "library",
+  "note": "built for the library (smooth-wipes / velocity-lines style)"
+ },
+ "poster": 3
+}

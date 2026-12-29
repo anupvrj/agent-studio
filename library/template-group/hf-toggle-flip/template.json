@@ -1,0 +1,58 @@
+{
+ "id": "hf-toggle-flip",
+ "name": "Toggle Flip",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "An oversized UI toggle switch that flips with real physicality: thumb overshoot, track color crossfade, and a soft press-compress before release. The reference prop of the ui-props family.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "prop",
+  "ui-props",
+  "toggle",
+  "interaction",
+  "reference-prop",
+  "demonstrate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Target end state the flip lands on."
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "default": "Auto-save",
+   "description": "Optional caption under the toggle. Blank hides the line."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 40,
+   "min": 20,
+   "max": 70,
+   "description": "Toggle width as a percent of the host box width."
+  }
+ ],
+ "entry": "design.html",
+ "component": "toggle-flip.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: toggle-flip",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

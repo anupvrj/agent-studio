@@ -1,0 +1,106 @@
+{
+ "id": "split-photo-compare",
+ "name": "Two photo panels compare (then flip)",
+ "source": "our-library",
+ "category": "before-after",
+ "description": "Two tall rounded photo panels side by side with name tags: the left person in an accent panel, the right one greyed in a stone panel. On the cue the right panel fills with the accent and its person comes into colour - 'you can be them'.",
+ "best_for": [
+  "them vs you, before vs after with people",
+  "two products or two choices side by side",
+  "the turn from problem to promise"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.8,
+ "duration_range": {
+  "min": 1.8,
+  "max": 5,
+  "default": 2.8
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "before-after"
+ ],
+ "params": [
+  {
+   "name": "left_image",
+   "type": "image",
+   "default": "assets/friend-cutout.png"
+  },
+  {
+   "name": "left_w",
+   "type": "number",
+   "default": 1360
+  },
+  {
+   "name": "left_x",
+   "type": "number",
+   "default": -490
+  },
+  {
+   "name": "left_y",
+   "type": "number",
+   "default": 0
+  },
+  {
+   "name": "right_image",
+   "type": "image",
+   "default": "assets/you-cutout.png"
+  },
+  {
+   "name": "right_w",
+   "type": "number",
+   "default": 1180
+  },
+  {
+   "name": "right_x",
+   "type": "number",
+   "default": -239
+  },
+  {
+   "name": "right_y",
+   "type": "number",
+   "default": -530
+  },
+  {
+   "name": "left_label",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Your friend"
+  },
+  {
+   "name": "right_label",
+   "type": "text",
+   "max_chars": 12,
+   "default": "You"
+  },
+  {
+   "name": "turn",
+   "type": "boolean",
+   "default": true,
+   "description": "colour the right panel on turn_at"
+  },
+  {
+   "name": "turn_at",
+   "type": "number",
+   "default": 1.7
+  }
+ ],
+ "layers": [
+  "left-panel",
+  "right-panel",
+  "left-tag",
+  "right-tag"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "split-photo-compare",
+ "origin": "library/templates/split-photo-compare",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s20",
+  "note": "photos: Pexels 4307713 and 16474886, cut out"
+ },
+ "poster": 6
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hf-sticky-mock-swap",
+ "name": "Sticky Mock Swap",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A pinned product mock cross-fades through accent-tinted feature states while matching captions rise, hold, and exit beside it.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "sticky",
+  "mock",
+  "crossfade",
+  "feature-tour"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "captions",
+   "type": "string",
+   "default": "Instant previews,Zero config,Ship on Friday",
+   "description": "Comma-separated feature captions shown beside the pinned mock."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "violet",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent tint used across the mock states."
+  }
+ ],
+ "entry": "design.html",
+ "component": "sticky-mock-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: sticky-mock-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

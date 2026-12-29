@@ -1,0 +1,71 @@
+{
+ "id": "hf-scramble-reveal",
+ "name": "Scramble Reveal",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A deterministic hacker-style text reveal that cycles fixed glyph rows and locks the target string from left to right.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "scramble",
+  "reveal",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "HYPERFRAMES",
+   "description": "Target string that resolves from deterministic wrong glyphs."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the text, prefix, and optional terminal frame."
+  },
+  {
+   "name": "style",
+   "type": "enum",
+   "default": "terminal",
+   "options": [
+    "terminal",
+    "clean"
+   ],
+   "description": "Terminal frame or clean text-only presentation."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the locked string holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "scramble-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: scramble-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

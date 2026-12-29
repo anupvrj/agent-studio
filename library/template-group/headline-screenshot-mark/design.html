@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#s01.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+#s01 .cam{transform-origin:50% 13%}
+#s01 .wash{inset:0}
+#s01 .head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#s01 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+#s01 .stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+#s01 .tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+#s01 .rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+#s01 .rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}
+#s01 .rail i.on{background:var(--accent)}
+#s01 .rail span{margin-right:14px}
+#s01 .tint{inset:0}
+#s01 .shot-card{border-radius:34px;overflow:hidden;box-shadow:0 44px 100px rgba(40,30,28,.28);background-color:#fff;background-repeat:no-repeat;width:100%;height:100%}
+#s01 .mk{background:var(--mk);border-radius:10px;width:100%;height:100%}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="3">
+<!-- s01 | template headline-screenshot-mark |  -->
+<div id="s01" class="clip shot tpl-headline-screenshot-mark" data-name="s01 headline-screenshot-mark" data-track-kind="graphics" data-start="0" data-duration="3" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer full" data-name="camera"><div class="cam" id="s01-cam">
+<div class="layer tint" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-bad) 30%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-bad) 18%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="headline" style="left:60px;top:330px"><div class="in head" id="s01-headline" style="font-size:140px">Old docs =</div></div>
+<div class="layer" data-name="headline-key" style="left:56px;top:462px"><div class="serif in" id="s01-headline-key" style="font-size:210px">old code</div></div>
+<div class="layer" data-name="screenshot" style="left:60px;top:704px;width:960px;height:486px;transform:rotate(-2deg)"><div class="in shot-card" id="s01-shot" style="background-image:url(assets/img/phone-docs-kit.png);background-position:-128.8px -2168.8px;background-size:1170.7px auto">
+<div class="layer" data-name="marker-1" style="left:553px;top:328px;width:287px;height:73px;mix-blend-mode:multiply"><div class="in mk" id="s01-marker-1" style="--mk:color-mix(in srgb,var(--c-bad) 55%,#fff)"></div></div>
+<div class="layer" data-name="marker-2" style="left:53px;top:398px;width:199px;height:73px;mix-blend-mode:multiply"><div class="in mk" id="s01-marker-2" style="--mk:color-mix(in srgb,var(--c-bad) 55%,#fff)"></div></div>
+</div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template headline-screenshot-mark
+{ const S = 0, D = 3, T = (t) => +(S + t).toFixed(3);
+
+const KEY = Math.min(D - 0.5, 1.3), M = [{"x":553,"y":328,"w":287,"h":73},{"x":53,"y":398,"w":199,"h":73}];
+tl.fromTo("#s01-headline", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(0.05));
+tl.fromTo("#s01-headline", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(0.05));
+tl.fromTo("#s01-shot", {y:1300}, {y:0,duration:0.45,ease:"expo.out",immediateRender:true}, T(0.5));
+tl.fromTo("#s01-headline-key", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(KEY));
+tl.fromTo("#s01-headline-key", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(KEY));
+M.forEach((m, k) => tl.fromTo("#s01-marker-" + (k + 1), {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)",duration:k ? 0.2 : 0.35,ease:"power2.inOut",immediateRender:true}, T(Math.min(D - 0.3, KEY + 0.38 + k * 0.25))));
+tl.fromTo("#s01-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

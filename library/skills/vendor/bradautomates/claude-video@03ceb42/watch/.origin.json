@@ -1,0 +1,12 @@
+{
+  "source": "github",
+  "url": "https://github.com/bradautomates/claude-video",
+  "repoUrl": "https://github.com/bradautomates/claude-video.git",
+  "owner": "bradautomates",
+  "repo": "claude-video",
+  "ref": null,
+  "path": "skills/watch",
+  "sha": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+  "importedAt": "2026-12-19T13:54:35.099Z",
+  "flagsAtImport": 37
+}

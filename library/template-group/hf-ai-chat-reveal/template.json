@@ -1,0 +1,121 @@
+{
+ "id": "hf-ai-chat-reveal",
+ "name": "AI Chat Reveal (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "mock-ui",
+ "description": "A question is typed on a rising keyboard, sent, and answered by an AI that streams its reply word by word on a measured token rhythm - thinking dot, uneven bursts, bulleted list - before the app cuts to a branded closing card Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "showing a prompt and an AI answer",
+  "AI tool explainers"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 12,
+ "duration_range": {
+  "min": 2,
+  "max": 19.3333,
+  "default": 12
+ },
+ "theme": "default",
+ "tags": [
+  "mock-ui",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 19,
+   "default": "AI Chat Reveal"
+  },
+  {
+   "name": "acr_clock",
+   "type": "text",
+   "max_chars": 12,
+   "default": "11:42"
+  },
+  {
+   "name": "acr_htitle",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Assistant"
+  },
+  {
+   "name": "acr_bubble",
+   "type": "text",
+   "max_chars": 50,
+   "default": "How do I turn my HTML into real video?"
+  },
+  {
+   "name": "acr_ph",
+   "type": "text",
+   "max_chars": 16,
+   "default": "Ask anything"
+  },
+  {
+   "name": "acr_sug",
+   "type": "text",
+   "max_chars": 12,
+   "default": "How"
+  },
+  {
+   "name": "acr_sug_2",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Can"
+  },
+  {
+   "name": "acr_sug_3",
+   "type": "text",
+   "max_chars": 12,
+   "default": "My"
+  },
+  {
+   "name": "acr_ecsub",
+   "type": "text",
+   "max_chars": 88,
+   "default": "Open-source video rendering — write HTML, ship pixel-perfect video."
+  },
+  {
+   "name": "acr_ecfoot",
+   "type": "text",
+   "max_chars": 29,
+   "default": "HYPERFRAMES.HEYGEN.COM"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "ai-chat-reveal (sub-composition: open compositions/<scene>-ai-chat-reveal.html to edit its layers)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-ai-chat-reveal",
+ "origin": "library/templates/hf-ai-chat-reveal",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "ai-chat-reveal",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 6
+}

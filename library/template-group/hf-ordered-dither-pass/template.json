@@ -1,0 +1,86 @@
+{
+ "id": "hf-ordered-dither-pass",
+ "name": "Ordered Dither Pass",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Bayer-matrix ordered dithering quantizes a slotted scene (rasterized once at mount): the image emerges from pure 2-tone noise to clean, or dissolves the reverse. Stateless per frame, never error diffusion.",
+ "best_for": [
+  "reveal",
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "experiment",
+  "texture",
+  "dither",
+  "transition",
+  "quantize"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "matrix",
+   "type": "enum",
+   "default": "4",
+   "options": [
+    "2",
+    "4",
+    "8"
+   ],
+   "description": "Bayer matrix size: 2 is the coarsest crosshatch, 8 the smoothest ordered grain."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "in",
+   "options": [
+    "in",
+    "out"
+   ],
+   "description": "in resolves noise to clean; out dissolves clean to noise and holds it."
+  },
+  {
+   "name": "levels",
+   "type": "number",
+   "default": 2,
+   "min": 2,
+   "max": 6,
+   "description": "Quantization levels per color channel during the dithered phase."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Light tone of the 2-tone noise phase: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the final state holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ordered-dither-pass.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ordered-dither-pass",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

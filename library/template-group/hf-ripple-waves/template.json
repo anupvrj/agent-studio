@@ -1,0 +1,26 @@
+{
+ "id": "hf-ripple-waves",
+ "name": "Ripple Waves",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Shader transition with concentric ripple wave distortion",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "transition",
+  "shader"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ripple-waves",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

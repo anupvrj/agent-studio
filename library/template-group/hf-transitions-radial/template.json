@@ -1,0 +1,26 @@
+{
+ "id": "hf-transitions-radial",
+ "name": "Radial Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Showcase of radial wipe and reveal transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 20,
+ "tags": [
+  "transition",
+  "showcase"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: transitions-radial",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

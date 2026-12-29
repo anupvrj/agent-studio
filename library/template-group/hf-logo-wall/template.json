@@ -1,0 +1,57 @@
+{
+ "id": "hf-logo-wall",
+ "name": "Logo Wall",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "A trusted-by wall of placeholder lettermark logos that fades and scales into place with a deterministic per-cell stagger.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "data",
+  "logos",
+  "social-proof",
+  "stagger",
+  "prove"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "rows",
+   "type": "number",
+   "default": 3,
+   "min": 2,
+   "max": 4,
+   "description": "Number of logo rows in the wall."
+  },
+  {
+   "name": "cols",
+   "type": "number",
+   "default": 5,
+   "min": 3,
+   "max": 6,
+   "description": "Number of logo columns in the wall."
+  },
+  {
+   "name": "stagger",
+   "type": "number",
+   "default": 45,
+   "min": 20,
+   "max": 75,
+   "description": "Delay between consecutive logo cell entrances."
+  }
+ ],
+ "entry": "design.html",
+ "component": "logo-wall.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: logo-wall",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

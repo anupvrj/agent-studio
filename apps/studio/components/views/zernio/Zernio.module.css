@@ -1,0 +1,39 @@
+/* Shared by the Zernio panel, "Post this reel" and "Your posts". */
+.panel { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); }
+.h3 { font-size: 15px; line-height: 21px; }
+.hint { margin-top: 2px; font-size: 13px; line-height: 19px; color: var(--text-3); }
+.list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.box { border: 1px solid var(--line); border-radius: 10px; background: #fff; min-width: 0; }
+.row { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 11px 14px; }
+.words { flex: 1; min-width: 0; } .words b { display: block; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; } .words > span { display: block; font-size: 13px; line-height: 18px; color: var(--text-3); overflow-wrap: anywhere; } .words .bad { color: var(--red); }
+.end { flex: none; display: flex; align-items: center; gap: 10px; }
+.mark { width: 32px; height: 32px; flex: none; border-radius: var(--r); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #fff; background: #5a6379; }
+.instagram { background: #e1306c; } .linkedin { background: #0a66c2; } .facebook { background: #0866ff; } .threads, .twitter, .tiktok { background: #121826; } .youtube { background: #d92020; }
+.link { all: unset; cursor: pointer; color: var(--blue); font-size: 13px; line-height: 19px; font-weight: 600; border-radius: 4px; } .link:hover { text-decoration: underline; } .link:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.after { margin-top: 12px; } .add { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 8px 0 0 -12px; font-size: 13px; color: var(--text-3); }
+.form { display: grid; gap: 12px; justify-items: start; margin-top: 14px; } .form > :first-child { width: 100%; } .buttons { display: flex; gap: 8px; }
+.open { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; }
+
+/* post this reel */
+.top { display: flex; gap: 18px; align-items: flex-start; } .cover { width: 90px; height: 160px; flex: none; border-radius: var(--r); object-fit: cover; background: var(--ink); }
+.topWords { min-width: 0; display: grid; gap: 6px; } .topWords b { font-size: 16px; line-height: 23px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; } .topWords span { color: var(--text-3); }
+.own { padding: 0 14px 14px; } .count { font-size: 13px; line-height: 18px; color: var(--text-3); } .over { color: var(--red); }
+.caption { margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; } .caption:focus-within { border-color: var(--blue); outline: 2px solid var(--blue-soft); }
+.caption textarea, .caption input { border: 0; padding: 0; min-height: 0; height: auto; border-radius: 0; resize: none; background: none; } .caption textarea:focus, .caption input:focus { outline: none; } .caption input { color: var(--blue); }
+.when { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; } .pick { height: var(--h); padding: 0 16px; border: 1px solid var(--line-strong); border-radius: var(--r); background: #fff; color: var(--ink); font-family: var(--font); font-size: 14px; font-weight: 600; cursor: pointer; } .pick:hover { border-color: #b8c0cf; }
+.pick[aria-checked='true'] { border-color: var(--blue); background: var(--blue-soft); color: var(--blue); } .pick:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; } .time { width: 220px; }
+/* The note shares the footer's row with the buttons; on a phone it sits above them. */
+:has(> .says) { flex: 1 1 200px; }
+@media (max-width: 560px) { :has(> .says) { flex-basis: 100%; } }
+.says { font-size: 13px; line-height: 19px; color: var(--text-3); } .says.over { color: var(--red); }
+
+/* your posts */
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; } .tiles > div { padding: 16px; border-radius: var(--r-lg); background: var(--band); }
+.tiles dt { font-size: 13px; line-height: 18px; color: var(--text-2); } .tiles dd { font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); } .tiles .change { min-height: 18px; font-size: 13px; line-height: 18px; font-weight: 400; letter-spacing: 0; color: var(--text-3); } .tiles .up { color: var(--green-ink); }
+.post { font-weight: 600; color: var(--ink); overflow: hidden; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.num { white-space: nowrap; font-variant-numeric: tabular-nums; } .before { color: var(--text-3); white-space: nowrap; } .studio { color: var(--ink); }
+.note { margin-top: 16px; font-size: 13px; line-height: 19px; color: var(--text-3); } .stale { opacity: .6; } .gapNote { margin-bottom: 20px; }
+.details { margin: 0; } .details > div { display: flex; justify-content: space-between; gap: 24px; padding: 12px 0; border-top: 1px solid var(--line-soft); } .details > div:first-child { border-top: 0; padding-top: 0; } .details dt { color: var(--text-2); } .details dd { margin: 0; color: var(--ink); text-align: right; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .row { flex-wrap: wrap; } }
+.posted { margin-bottom: 28px; } .posted .list { margin-top: 0; } .posted .hint { margin-top: 12px; } .posted .row { gap: 10px; padding: 12px; }

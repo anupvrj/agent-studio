@@ -1,0 +1,31 @@
+{
+ "id": "hf-glass-hero",
+ "name": "Glass Hero",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A solid glass object rises in front of a giant headline and keeps turning, so the type bends and splits into colour through it.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "3d-object",
+  "three-js",
+  "webgl",
+  "glass",
+  "refraction",
+  "hero",
+  "title-card"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: glass-hero",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

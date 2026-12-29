@@ -1,0 +1,56 @@
+{
+ "id": "hf-icon-morph-beat",
+ "name": "Icon Morph Beat",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "An icon morphs between authored state silhouettes, shifts to an accent color, and marks completion with one restrained pulse.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.5,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "icon",
+  "morph",
+  "state-change",
+  "completion"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "pair",
+   "type": "enum",
+   "default": "mic-check",
+   "options": [
+    "mic-check",
+    "play-check",
+    "lock-unlock"
+   ],
+   "description": "Before and after icon states used by the morph."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color applied as the morph completes."
+  }
+ ],
+ "entry": "design.html",
+ "component": "icon-morph-beat.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: icon-morph-beat",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

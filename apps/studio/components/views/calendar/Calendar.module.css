@@ -1,0 +1,20 @@
+.move { display: inline-flex; align-items: center; gap: 2px; height: var(--h); padding: 0 2px; border: 1px solid var(--line-strong); border-radius: var(--r); } .move b { min-width: 128px; text-align: center; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.stale { opacity: .6; } .none { margin-bottom: 20px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 14px; padding: 0; list-style: none; color: var(--text); } .legend li { display: flex; align-items: center; gap: 8px; } .legend i { width: 8px; height: 8px; border-radius: 50%; background: var(--blue); } .legend .automation { background: var(--off); } .legend .turn { background: var(--amber); }
+.names { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid var(--line); border-bottom: 0; border-radius: var(--r-lg) var(--r-lg) 0 0; background: var(--band); } .names span { padding: 10px 14px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--text); }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 var(--r-lg) var(--r-lg); }
+.day { min-height: 184px; min-width: 0; padding: 12px 10px 14px; border-top: 1px solid var(--line-soft); border-left: 1px solid var(--line-soft); } .day:nth-child(7n + 1) { border-left: 0; }
+.day ul { display: grid; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
+.date { display: flex; align-items: center; gap: 5px; height: 26px; margin-left: 2px; font-weight: 500; color: var(--text); } .short { min-width: 18px; } .month { color: var(--text-3); } .full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.today .short { min-width: 26px; height: 26px; border-radius: 13px; background: var(--blue); color: #fff; line-height: 26px; text-align: center; margin-left: -2px; }
+.item { display: block; min-width: 0; padding: 8px 10px; border-radius: var(--r); background: var(--blue-soft); color: var(--text); text-decoration: none; } a.item:hover { text-decoration: none; } a.item:hover b { text-decoration: underline; } .item:focus-visible, .more:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.item b { font-size: 13px; line-height: 18px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; } .under { display: block; margin-top: 2px; font-size: 13px; line-height: 17px; overflow-wrap: anywhere; }
+.item.automation { background: var(--chip); } .item.turn { background: var(--amber-soft); } .turn .under { color: var(--amber-ink); } .item.failed { background: var(--red-soft); } .failed .under { color: var(--red); }
+.item.past:not(.failed) { background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.more { border: 0; padding: 2px 10px; background: none; color: var(--blue); font: 600 13px/19px var(--font); cursor: pointer; border-radius: 4px; }
+.list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; } .wide { padding: 14px 16px; } .wide b { font-size: 14px; line-height: 20px; } .wide .under { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+/* A narrow window: the days under each other, and only those with something on them, and today. */
+@media (max-width: 900px) {
+  .names { display: none; } .grid { grid-template-columns: minmax(0, 1fr); border: 0; border-radius: 0; } .day { min-height: 0; padding: 14px 0; border-left: 0; border-top: 1px solid var(--line); } .empty:not(.today) { display: none; }
+  .short, .month { display: none; } .full { position: static; width: auto; height: auto; clip-path: none; font-weight: 600; color: var(--ink); } .today .full { color: var(--blue); } .date { margin-left: 0; }
+}

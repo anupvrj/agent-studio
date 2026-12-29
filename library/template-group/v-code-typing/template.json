@@ -1,0 +1,30 @@
+{
+ "id": "v-code-typing",
+ "name": "Code Typing (vertical)",
+ "source": "vertical",
+ "category": "code",
+ "description": "Token-streamed typing reveal with a caret that tracks the frontier — deterministic, no CSS animation.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "code",
+  "code-animation",
+  "typing",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-code-typing",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-code-typing",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 6
+}

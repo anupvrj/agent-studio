@@ -1,0 +1,43 @@
+{
+ "id": "hf-caption-highlight",
+ "name": "Highlight captions (HyperFrames)",
+ "category": "caption",
+ "description": "Red background sweep behind each active word, TikTok-style Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+ "best_for": [
+  "highlight",
+  "social",
+  "tiktok"
+ ],
+ "tone": "dark",
+ "preview_words": "This is how the captions look on screen today",
+ "key_moment": 1.2,
+ "duration": {
+  "min": 1,
+  "max": 600,
+  "default": 30
+ },
+ "theme": "default",
+ "caption_engine": {
+  "src": "engine.html",
+  "composition_id": "caption-highlight",
+  "words_var": "WORDS",
+  "bottom": 470
+ },
+ "props": {
+  "bottom": {
+   "type": "number",
+   "default": 470,
+   "description": "px from the bottom of the frame to the caption line (>= 420)"
+  }
+ },
+ "layers": [
+  "caption-highlight (sub-composition)"
+ ],
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "component": "caption-highlight",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "hf-transitions-scale",
+ "name": "Scale Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Showcase of scale and zoom transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 15,
+ "tags": [
+  "transition",
+  "showcase"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: transitions-scale",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

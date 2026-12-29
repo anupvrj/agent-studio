@@ -1,0 +1,51 @@
+{
+ "id": "hf-logo-sting",
+ "name": "Logo Sting",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "A wordmark slams into its final scale, fires one accent ring and one white impact frame, then holds completely still.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.2,
+ "tags": [
+  "motion-primitive",
+  "brand",
+  "logo",
+  "sting",
+  "impact",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "wordmark",
+   "type": "string",
+   "default": "HYPERFRAMES",
+   "description": "Brand name displayed in the final lockup."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color of the single impact ring."
+  }
+ ],
+ "entry": "design.html",
+ "component": "logo-sting.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: logo-sting",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

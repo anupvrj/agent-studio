@@ -1,0 +1,97 @@
+{
+ "id": "hf-tiktok-follow",
+ "name": "TikTok Follow (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "social-overlay",
+ "description": "Animated TikTok follow overlay with profile card and follow button Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "follow prompt",
+  "creator handle card"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 2,
+  "max": 4.5,
+  "default": 3
+ },
+ "theme": "default",
+ "tags": [
+  "social-overlay",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "display_name",
+   "type": "text",
+   "max_chars": 12,
+   "default": "HeyGen"
+  },
+  {
+   "name": "handle",
+   "type": "text",
+   "max_chars": 15,
+   "default": "@heygen.com"
+  },
+  {
+   "name": "follower_count",
+   "type": "text",
+   "max_chars": 20,
+   "default": "1,999 followers"
+  },
+  {
+   "name": "btn_follow",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Follow"
+  },
+  {
+   "name": "text",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Following"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/avatar.jpg"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "tiktok-follow (sub-composition: open compositions/<scene>-tiktok-follow.html to edit its layers)"
+ ],
+ "notes": "Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement.",
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-tiktok-follow",
+ "origin": "library/templates/hf-tiktok-follow",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "tiktok-follow",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 2
+}

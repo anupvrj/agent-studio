@@ -1,0 +1,63 @@
+{
+ "id": "hf-card-resize",
+ "name": "Card Resize",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired card resize primitive that expands a compact card into a detail panel",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "card",
+  "layout"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "surface",
+   "type": "enum",
+   "default": "paper",
+   "options": [
+    "paper",
+    "ink"
+   ],
+   "description": "Card colour scheme: paper is the original white card, ink is a dark card for dark frames."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "ocean",
+   "options": [
+    "ocean",
+    "forest",
+    "ember"
+   ],
+   "description": "Treatment of the media thumbnail: a plain plate, a hatched surface, or an image plate with a horizon-and-disc glyph."
+  },
+  {
+   "name": "elevation",
+   "type": "enum",
+   "default": "raised",
+   "options": [
+    "flat",
+    "raised",
+    "floating"
+   ],
+   "description": "How far the card lifts off the frame, from a contact shadow to a deep drop."
+  }
+ ],
+ "entry": "design.html",
+ "component": "card-resize.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: card-resize",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

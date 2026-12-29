@@ -1,0 +1,155 @@
+{
+ "id": "hf-message-thread-reveal",
+ "name": "Message Thread Reveal (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "mock-ui",
+ "description": "A full text conversation plays out on a phone - bubbles popping in, typing indicators, a shared link card, emoji, delivered receipts - with the whole thread scrolling up beat by beat until a closing card lands. The complete chat ad-template, measured message by message Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a text message story",
+  "DM screenshots re-enacted"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 12,
+ "duration_range": {
+  "min": 2,
+  "max": 25.7667,
+  "default": 15
+ },
+ "theme": "default",
+ "tags": [
+  "mock-ui",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 28,
+   "default": "Message Thread Reveal"
+  },
+  {
+   "name": "mtr_sb_time",
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:41"
+  },
+  {
+   "name": "mtr_hdr_badge",
+   "type": "text",
+   "max_chars": 12,
+   "default": "12"
+  },
+  {
+   "name": "mtr_message_question",
+   "type": "text",
+   "max_chars": 49,
+   "default": "what r u using for the launch video??"
+  },
+  {
+   "name": "mtr_message_teaser",
+   "type": "text",
+   "max_chars": 16,
+   "default": "wait look 👀"
+  },
+  {
+   "name": "delivered",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Delivered"
+  },
+  {
+   "name": "cardtitle",
+   "type": "text",
+   "max_chars": 68,
+   "default": "HyperFrames | Write HTML, render pixel-perfect video"
+  },
+  {
+   "name": "carddomain",
+   "type": "text",
+   "max_chars": 29,
+   "default": "hyperframes.heygen.com"
+  },
+  {
+   "name": "mtr_message_reaction",
+   "type": "text",
+   "max_chars": 17,
+   "default": "OMG IT'S HTML"
+  },
+  {
+   "name": "mtr_message_emoji",
+   "type": "text",
+   "max_chars": 12,
+   "default": "🤯🤯🤯"
+  },
+  {
+   "name": "mtr_message_benefit",
+   "type": "text",
+   "max_chars": 32,
+   "default": "renders in 4K. no editor"
+  },
+  {
+   "name": "mtr_message_discovery",
+   "type": "text",
+   "max_chars": 28,
+   "default": "where did u find this"
+  },
+  {
+   "name": "mtr_message_source",
+   "type": "text",
+   "max_chars": 12,
+   "default": "on heygen"
+  },
+  {
+   "name": "mtr_message_workflow",
+   "type": "text",
+   "max_chars": 37,
+   "default": "u just write plain html tags"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/card-image.jpg"
+  },
+  {
+   "name": "image2",
+   "type": "image",
+   "default": "assets/hyperframes-logo-black.svg"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "message-thread-reveal (sub-composition: open compositions/<scene>-message-thread-reveal.html to edit its layers)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-message-thread-reveal",
+ "origin": "library/templates/hf-message-thread-reveal",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "message-thread-reveal",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 5
+}

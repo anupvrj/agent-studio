@@ -1,0 +1,28 @@
+{
+ "id": "hf-heygen-avatar-promo-card",
+ "name": "HeyGen Avatar Promo Card",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A portrait HeyGen offer card pairs a moving avatar mosaic with bold promotional typography and a branded callout",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 10,
+ "tags": [
+  "showcase",
+  "avatar",
+  "promotion",
+  "vertical"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: heygen-avatar-promo-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

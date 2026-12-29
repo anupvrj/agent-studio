@@ -1,0 +1,28 @@
+{
+ "id": "hf-mk-usage-arc",
+ "name": "Hairline Arc Gauge",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Thin circular gauge that draws on while its percentage counts up; one helper call drives both",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "data-viz",
+  "gauge",
+  "minimal"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "mk-usage-arc.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-usage-arc",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

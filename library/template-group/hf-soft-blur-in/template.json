@@ -1,0 +1,62 @@
+{
+ "id": "hf-soft-blur-in",
+ "name": "Soft Blur In",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A soft opacity, blur, and lift reveal for headlines, captions, and product UI callouts",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "text",
+  "reveal",
+  "blur"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "distance",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "How far the element is offset before it slides home: 14px, 28px or 52px."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down"
+   ],
+   "description": "up starts the element below its resting place so it rises in, down starts it above so it drops in."
+  },
+  {
+   "name": "blur",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "soft",
+    "standard",
+    "heavy"
+   ],
+   "description": "Starting blur radius, from a light haze to a full smear."
+  }
+ ],
+ "entry": "design.html",
+ "component": "soft-blur-in.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: soft-blur-in",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

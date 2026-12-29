@@ -1,0 +1,91 @@
+{
+ "id": "hf-cursor-glyph-trail",
+ "name": "Cursor Glyph Trail",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A tutorial cursor path: on a settings screen the arrow clicks through three steps, leaving a dotted trail spaced evenly by distance and a numbered marker at each click; each step's trail fades as the next move begins.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "demonstrate",
+  "trail",
+  "tutorial",
+  "steps",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "glyphs",
+   "type": "string",
+   "default": "",
+   "description": "Deprecated and ignored: the trail draws evenly spaced dots."
+  },
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "med",
+   "options": [
+    "low",
+    "med",
+    "high"
+   ],
+   "description": "Spacing between trail dots."
+  },
+  {
+   "name": "path",
+   "type": "enum",
+   "default": "sweep",
+   "options": [
+    "sweep",
+    "arc",
+    "zigzag"
+   ],
+   "description": "How each move bends: sweep is a gentle curve, arc a deeper one, zigzag a straight line."
+  },
+  {
+   "name": "fade",
+   "type": "number",
+   "default": 0.5,
+   "description": "Seconds a step trail takes to fade once the next move begins, clamped 0.3 to 1.5."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Trail and step marker color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the finished screen holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-glyph-trail.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-glyph-trail",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

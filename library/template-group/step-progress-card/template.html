@@ -1,0 +1,48 @@
+<!-- step-progress-card: an app card ("X is on it" + live timer) with grey skeleton rows; each step pops in over its
+     skeleton (numbered, coloured icon tile, title, sub line, spinning loader), then turns done with a green tick.
+     Source: LinkedIn / anti-jobs reel s08-s12 "agent-progress-card". Coordinates kept 1:1. -->
+<style>
+/* Clean UI kit (LinkedIn / anti-jobs reel. The compiler scopes it to the clip. */
+#{{sid}}{--shadow:0 15px 39px rgba(24,30,48,.10),0 3px 9px rgba(24,30,48,.06);background:var(--c-bg);color:var(--c-ink);font-family:var(--font-body);font-optical-sizing:none}
+.grid{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-ink) 5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 0/64.005px 64.005px,linear-gradient(color-mix(in srgb,var(--c-ink) 4.5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 31.5px/64.005px 64.005px}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.b{position:absolute;display:block}.t{position:absolute;line-height:1;white-space:nowrap}
+.card{background:var(--c-card);box-shadow:var(--shadow)}
+.num{border-radius:50%;background:#08090b;color:#fff;font:700 22.5px/42px var(--font-body);text-align:center}
+.tile{border-radius:17.94px}
+.tt{font-size:30px;font-weight:700;color:var(--c-ink);letter-spacing:-0.015em}
+.ts{font-size:23.25px;font-weight:400;color:#62666d}
+.done{border-radius:50%;background:var(--c-good);display:flex;align-items:center;justify-content:center}
+</style>
+<div class="layer grid" data-name="background"></div>
+<div class="cam" id="{{sid}}-cam">
+<div class="layer" data-name="steps-card" style="left:171px;top:{{card_top}}px;width:738px;height:{{= 180 + steps.length*132 }}px;"><div id="{{sid}}-card" class="in">
+<div class="b card" style="left:0px;top:0px;width:738px;height:{{= 180 + steps.length*132 }}px;border-radius:30px;overflow:hidden">
+<div class="b" style="left:39px;top:36px;width:69px;height:69px;border-radius:17.94px;background:#16181c"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="left:20.01px;top:20.01px;width:28.98px;height:28.98px;"><path d="M12 3v18M3 12h18M5.8 5.8l12.4 12.4M18.2 5.8L5.8 18.2"/></svg></div>
+<div class="t" style="left:135px;top:40.08px;font-size:30px;font-weight:700;color:#16181c;letter-spacing:-0.015em;">{{title}}</div>
+<div class="t" style="left:135px;top:78.915px;font-size:23.25px;font-weight:400;color:#62666d;">{{subtitle}}</div>
+<div class="b" style="left:582px;top:43.5px;width:117px;height:54px;border-radius:27px;background:#f3f3f6"><div class="b" style="left:21px;top:21px;width:12px;height:12px;border-radius:50%;background:#e5484d"></div><div class="t" style="left:45px;top:14.52px;font-size:24px;font-weight:700;color:#16181c;letter-spacing:-0.012em;">{{timer}}</div></div>
+<div class="b" style="left:39px;top:138px;width:660px;height:1.5px;background:#ececf0"></div>
+{{#steps}}<div id="{{sid}}-wait{{@n}}"><div class="b" style="left:39px;top:{{= 199.5+i*132 }}px;width:42px;height:42px;border-radius:50%;background:#f0f1f4"></div><div class="b" style="left:105px;top:{{= 186+i*132 }}px;width:69px;height:69px;border-radius:18px;background:#f3f4f7"></div><div class="b" style="left:201px;top:{{= 193.5+i*132 }}px;width:264px;height:21px;border-radius:10.5px;background:#f0f1f4"></div><div class="b" style="left:201px;top:{{= 229.5+i*132 }}px;width:189px;height:16.5px;border-radius:9px;background:#f5f6f8"></div></div>
+<div class="layer" data-name="step-{{@n}}" style="left:21px;top:{{= 174+i*132 }}px;width:696px;height:93px;"><div id="{{sid}}-step{{@n}}" class="in"><div style="position:absolute;left:-21px;top:{{= -(174+i*132) }}px">
+<div class="b num" style="left:39px;top:{{= 199.5+i*132 }}px;width:42px;height:42px">{{@n}}</div>
+<div class="b tile" style="left:105px;top:{{= 186+i*132 }}px;width:69px;height:69px;background:{{color}}"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="left:20.01px;top:20.01px;width:28.98px;height:28.98px;">{{{icon}}}</svg></div>
+<div class="t tt" style="left:201px;top:{{= 188.58+i*132 }}px">{{title}}</div>
+<div class="t ts" style="left:201px;top:{{= 227.415+i*132 }}px">{{sub}}</div>
+<div class="layer" data-name="step-{{@n}}-spinner" style="left:664.5px;top:{{= 204+i*132 }}px;width:33px;height:33px;"><svg id="{{sid}}-spin{{@n}}" class="b" viewBox="0 0 22 22" fill="none" stroke-width="1.7" stroke-linecap="round" style="left:0;top:0;width:33px;height:33px;"><circle cx="11" cy="11" r="9.6" stroke="#e6e5ee"/><path d="M8 1.9A9.6 9.6 0 0 1 19.8 7.2" stroke="{{spin}}"/></svg></div>
+<div class="layer" data-name="step-{{@n}}-done" style="left:661px;top:{{= 200.5+i*132 }}px;width:40px;height:40px;"><div class="in done" id="{{sid}}-done{{@n}}" style="opacity:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+</div></div></div>
+{{/steps}}</div></div></div>
+</div>
+<script>
+const S2 = {{json steps}}, first = Math.min(D - 0.5, {{steps_at}}), gap = {{step_gap}};
+tl.fromTo("#{{sid}}-card", {opacity: 0, y: 60, scale: 0.9}, {opacity: 1, y: 0, scale: 1, duration: 0.4667, ease: "power3.out"}, T(0));
+tl.fromTo("#{{sid}}-cam", {scale: 1, transformOrigin: "50% 490px"}, {scale: 1.02, duration: D, ease: "none"}, T(0));
+S2.forEach((s, k) => { const n = k + 1, at = s.at ?? first + k * gap;
+  tl.to("#{{sid}}-wait" + n, {opacity: 0, duration: 0.1, ease: "power2.out"}, T(at));
+  tl.fromTo("#{{sid}}-step" + n, {opacity: 0, y: 24, scale: 0.94}, {opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(1.6)"}, T(at));
+  const end = s.done_at ?? D;
+  tl.fromTo("#{{sid}}-spin" + n, {rotation: 0}, {rotation: 450 * (end - at), duration: Math.max(0.05, end - at), ease: "none"}, T(at));
+  if (s.done_at != null) { tl.to("#{{sid}}-spin" + n, {opacity: 0, duration: 0.08, ease: "none"}, T(s.done_at));
+    tl.fromTo("#{{sid}}-done" + n, {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.8)"}, T(s.done_at)); } });
+</script>

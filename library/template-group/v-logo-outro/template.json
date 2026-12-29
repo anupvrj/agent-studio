@@ -1,0 +1,29 @@
+{
+ "id": "v-logo-outro",
+ "name": "Logo Outro (vertical)",
+ "source": "vertical",
+ "category": "logo-outro",
+ "description": "Cinematic logo reveal with piece-by-piece assembly, glow bloom, tagline fade-in, and URL pill",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 6,
+ "tags": [
+  "branding",
+  "outro",
+  "logo"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-logo-outro",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-logo-outro",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

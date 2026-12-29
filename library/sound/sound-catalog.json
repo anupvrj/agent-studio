@@ -1,0 +1,184 @@
+[
+ {
+  "id": "thump-01",
+  "file": "sfx/thump-01.wav",
+  "category": "sfx",
+  "mood": "hit",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "hit",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "tick-01",
+  "file": "sfx/tick-01.wav",
+  "category": "sfx",
+  "mood": "tick",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "tick",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "pop-01",
+  "file": "sfx/pop-01.wav",
+  "category": "sfx",
+  "mood": "pop",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "pop",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "lowpop-01",
+  "file": "sfx/lowpop-01.wav",
+  "category": "sfx",
+  "mood": "pop",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "pop",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "chime-01",
+  "file": "sfx/chime-01.wav",
+  "category": "sfx",
+  "mood": "chime",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "chime",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "knock-01",
+  "file": "sfx/knock-01.wav",
+  "category": "sfx",
+  "mood": "knock",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "knock",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "typing-01",
+  "file": "sfx/typing-01.wav",
+  "category": "sfx",
+  "mood": "typing",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "typing",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "unroll-01",
+  "file": "sfx/unroll-01.wav",
+  "category": "sfx",
+  "mood": "paper",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "paper",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "snip-01",
+  "file": "sfx/snip-01.wav",
+  "category": "sfx",
+  "mood": "snip",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "snip",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "tickrise-01",
+  "file": "sfx/tickrise-01.wav",
+  "category": "sfx",
+  "mood": "tick",
+  "seconds": null,
+  "lufs": null,
+  "licence": "synthesised locally, free to use",
+  "tags": [
+   "tick",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "whoosh-02",
+  "file": "sfx/whoosh-02.wav",
+  "category": "sfx",
+  "mood": "whoosh",
+  "seconds": 0.6,
+  "lufs": null,
+  "licence": "synthesised by library/sound/make-sfx.py, free to use",
+  "tags": [
+   "whoosh",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "riser-02",
+  "file": "sfx/riser-02.wav",
+  "category": "sfx",
+  "mood": "riser",
+  "seconds": 1.2,
+  "lufs": null,
+  "licence": "synthesised by library/sound/make-sfx.py, free to use",
+  "tags": [
+   "riser",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ },
+ {
+  "id": "clatter-02",
+  "file": "sfx/clatter-02.wav",
+  "category": "sfx",
+  "mood": "clatter",
+  "seconds": 0.9,
+  "lufs": null,
+  "licence": "synthesised by library/sound/make-sfx.py, free to use",
+  "tags": [
+   "clatter",
+   "basic"
+  ],
+  "peak_dbfs": -6.0
+ }
+]

@@ -1,0 +1,98 @@
+{
+ "id": "hf-weight-wave",
+ "name": "Weight Wave",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A crest of thickness travels along a headline: each character swells from light to black and leans forward as the wave passes, driven by the wght and slnt variable-font axes rather than by transforms.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "typography",
+  "kinetic-type",
+  "title",
+  "variable-font",
+  "text"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "PRESSURE MOVES THROUGH TYPE",
+   "description": "Headline"
+  },
+  {
+   "name": "color",
+   "type": "color",
+   "default": "#f5f5f7",
+   "description": "Text color"
+  },
+  {
+   "name": "background",
+   "type": "color",
+   "default": "#0b0b0d",
+   "description": "Background"
+  },
+  {
+   "name": "weightFrom",
+   "type": "number",
+   "default": 400,
+   "min": 300,
+   "max": 1000,
+   "description": "Weight (rest)"
+  },
+  {
+   "name": "weightTo",
+   "type": "number",
+   "default": 1000,
+   "min": 300,
+   "max": 1000,
+   "description": "Weight (crest)"
+  },
+  {
+   "name": "crestWidth",
+   "type": "number",
+   "default": 4,
+   "min": 1,
+   "max": 24,
+   "description": "Crest width"
+  },
+  {
+   "name": "sweepSpeed",
+   "type": "number",
+   "default": 0.5,
+   "min": 0.05,
+   "max": 3,
+   "description": "Sweep speed"
+  },
+  {
+   "name": "slant",
+   "type": "number",
+   "default": -12,
+   "min": -15,
+   "max": 0,
+   "description": "Slant at crest"
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "ltr",
+   "options": [
+    "ltr",
+    "rtl"
+   ],
+   "description": "Direction"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: weight-wave",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "OFL-1.1"
+ },
+ "poster": 2
+}

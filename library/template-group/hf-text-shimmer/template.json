@@ -1,0 +1,58 @@
+{
+ "id": "hf-text-shimmer",
+ "name": "Text Shimmer",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A static headline receives one clean specular gradient sweep through its glyphs, then returns to its ordinary text color.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "shimmer",
+  "specular",
+  "emphasis"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Effortless",
+   "description": "Text receiving the single shimmer pass."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Hue of the specular shimmer band."
+  },
+  {
+   "name": "sweep_at",
+   "type": "number",
+   "default": 1.2,
+   "min": 0.2,
+   "max": 2,
+   "description": "Requested start time for the shimmer sweep."
+  }
+ ],
+ "entry": "design.html",
+ "component": "text-shimmer.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: text-shimmer",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

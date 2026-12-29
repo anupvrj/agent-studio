@@ -1,0 +1,88 @@
+{
+ "id": "hf-grid-card-assemble",
+ "name": "Grid Card Assemble",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "N capability cards (thin-line icon that draws on, mono label, optional muted body) stagger-assemble into a grid or vertical list with a fade plus short slide into slot, then hold perfectly still.",
+ "best_for": [
+  "reveal",
+  "tour"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "layout",
+  "grid",
+  "list",
+  "stagger",
+  "assemble",
+  "feature-tour"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "items",
+   "type": "string",
+   "default": "Capture,Compose,Render,Publish",
+   "description": "Comma-separated cards (3 to 12). \"Label: body\" adds a one-line muted body under the label."
+  },
+  {
+   "name": "layout",
+   "type": "enum",
+   "default": "grid",
+   "options": [
+    "grid",
+    "list"
+   ],
+   "description": "Grid wraps by columns; list stacks vertically."
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "default": 0,
+   "min": 0,
+   "max": 4,
+   "description": "Grid column count (grid layout only). 0 picks automatically: one row up to 3 items, then ceil(sqrt(N))."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated per-item entrance times in seconds. Blank entries use the default cascade."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used by the card icons."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "How the assembled layout leaves the frame. Default none: the hold ends the film."
+  }
+ ],
+ "entry": "design.html",
+ "component": "grid-card-assemble.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: grid-card-assemble",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

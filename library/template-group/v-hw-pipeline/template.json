@@ -1,0 +1,30 @@
+{
+ "id": "v-hw-pipeline",
+ "name": "Hand-Drawn Flowchart (vertical)",
+ "source": "vertical",
+ "category": "chart",
+ "description": "Wobbled boxes with handwritten labels joined by curved connectors, drawing on in sequence from a node list",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 7,
+ "tags": [
+  "handwritten",
+  "diagram",
+  "data-viz",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-hw-pipeline",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-hw-pipeline",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

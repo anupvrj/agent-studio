@@ -1,0 +1,78 @@
+{
+ "id": "hf-variable-font-flex",
+ "name": "Variable Font Flex",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A word lands while its variable-font weight and width axes flex from hairline-condensed to black-wide with per-character stagger; font-size eases inversely so the letterforms gain mass while the box holds.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "experiment",
+  "type",
+  "variable-font",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "FLEX",
+   "description": "The word whose variable-font axes flex."
+  },
+  {
+   "name": "axis",
+   "type": "enum",
+   "default": "both",
+   "options": [
+    "weight",
+    "width",
+    "both"
+   ],
+   "description": "Which variable-font axes animate: weight, width, or both."
+  },
+  {
+   "name": "stagger",
+   "type": "number",
+   "default": 0.06,
+   "description": "Seconds between per-character flex starts, clamped 0 to 0.25."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Word color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the carved word holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "variable-font-flex.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: variable-font-flex",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hf-mk-placeholder-grid",
+ "name": "Rounded Media Grid",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "N-up rounded-corner media grid (2-up, 3-up, 4-up, 3x2, hero plus two): per-cell inside-scale framing, staggered box-in entrance, slow settle",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "placeholder",
+  "media",
+  "grid",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-placeholder-grid",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

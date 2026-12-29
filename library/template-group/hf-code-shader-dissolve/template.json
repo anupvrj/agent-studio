@@ -1,0 +1,29 @@
+{
+ "id": "hf-code-shader-dissolve",
+ "name": "Code Shader Dissolve",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "The code compiles into existence: a GPU fragment shader resolves it out of seeded noise with a chromatic dissolve front and edge glow, then holds crisp.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "code",
+  "code-animation",
+  "shader",
+  "webgl",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-shader-dissolve",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

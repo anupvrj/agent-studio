@@ -1,0 +1,63 @@
+{
+ "id": "hf-headline-slam",
+ "name": "Headline Slam",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A heavyweight headline scales down into frame, lands with a deterministic three-frame shake, holds with subtle drift, and whips upward on exit.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "headline",
+  "slam",
+  "impact",
+  "exit"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Ship it today",
+   "description": "Text displayed as the headline."
+  },
+  {
+   "name": "accent_word_index",
+   "type": "number",
+   "default": 1,
+   "description": "Zero-based word index to color. Out of range leaves the headline unaccented."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color applied to the selected word."
+  },
+  {
+   "name": "shadow",
+   "type": "boolean",
+   "default": true,
+   "description": "Drop shadow cast under the headline. On by default; set false for a flat matte look."
+  }
+ ],
+ "entry": "design.html",
+ "component": "headline-slam.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: headline-slam",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

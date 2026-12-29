@@ -1,0 +1,85 @@
+{
+ "id": "hf-oscilloscope-trace",
+ "name": "Oscilloscope Trace",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "CRT oscilloscope beam sweeping a waveform across a 10x8 graticule, with closed-form phosphor persistence: the tail decays as exp(-age/tau) and brightens where the beam slows",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "instrument",
+  "data",
+  "showcase",
+  "retro"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "waveform",
+   "type": "enum",
+   "default": "sine",
+   "options": [
+    "sine",
+    "square",
+    "triangle",
+    "data"
+   ],
+   "description": "Waveform"
+  },
+  {
+   "name": "frequency",
+   "type": "number",
+   "default": 12,
+   "min": 0.1,
+   "max": 200,
+   "description": "Signal frequency"
+  },
+  {
+   "name": "amplitude",
+   "type": "number",
+   "default": 3,
+   "min": 0.1,
+   "max": 4,
+   "description": "Amplitude"
+  },
+  {
+   "name": "persistenceMs",
+   "type": "number",
+   "default": 100,
+   "min": 1,
+   "max": 1000,
+   "description": "Phosphor persistence (tau)"
+  },
+  {
+   "name": "phosphorColor",
+   "type": "color",
+   "default": "#5dff8f",
+   "description": "Phosphor colour"
+  },
+  {
+   "name": "sweepRate",
+   "type": "number",
+   "default": 5,
+   "min": 0.25,
+   "max": 60,
+   "description": "Sweep rate"
+  },
+  {
+   "name": "dataSeries",
+   "type": "string",
+   "default": "",
+   "description": "Data series (waveform=data)"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: oscilloscope-trace",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

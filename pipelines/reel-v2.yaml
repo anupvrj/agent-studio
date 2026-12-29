@@ -1,0 +1,234 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+# Reel v2: tool steps do the mechanical work (no Claude session), agents only where taste or language matters.
+id: reel-v2
+name: Reel v2 (fast)
+description: "Faster, cheaper reel pipeline: tools decode the reference, voice it in one ElevenLabs call and retime scenes; one analyst, one director (look + storyboard in one pass, templates first), custom scenes built in parallel, then the edit is compiled from library/templates with no AI. Same gates: script before voice, look before the build."
+input:
+  label: Topic, text or link
+  placeholder: "e.g. 30 s reel: the 5 Claude skills that make it a senior engineer"
+rules:
+  - global/*
+concurrency: 4
+stages:
+  - id: breakdown
+    tool: steps/decode.py
+    agent: reference-breakdown-agent
+    outputs:
+      - name: breakdown
+        file: breakdown.md
+        description: Measured breakdown (shots, pace, frames)
+      - name: shots
+        file: shots.json
+        description: Shots with frames
+  - id: research
+    agent: research-agent
+    outputs:
+      - name: research
+        file: research.md
+        description: Summary, facts, angles
+      - name: facts
+        file: facts.json
+        description: Claims with sources and status
+  - id: style
+    agent: reference-analyst-agent
+    needs: [breakdown]
+    inputs: [breakdown.breakdown, breakdown.shots]
+    outputs:
+      - name: hooks
+        file: hooks.md
+        description: Hook frame by frame, point list, retention devices
+      - name: guide
+        file: style-guide.md
+        description: Visual language of the reference
+      - name: style
+        file: style.json
+        description: Palette, fonts, motion, transitions, reusable shots
+  - id: script
+    agent: script-writer-agent
+    needs: [research, style]
+    inputs: [research.research, research.facts, style.hooks]
+    outputs:
+      - name: script
+        file: script.md
+        description: ""
+      - name: beats
+        file: beats.json
+        description: One entry per beat
+    instructions: Use reference/hooks.md for the hook pattern and the list of points. Viral-first - the hook must land in the first 1.5 s.
+  - id: voice
+    tool: steps/voice.mjs
+    agent: voice-over-agent
+    gate: approval
+    needs: [script]
+    inputs: [script.beats]
+    outputs:
+      - name: vo
+        file: vo.wav
+        description: ""
+      - name: mp3
+        file: vo.mp3
+        description: ""
+      - name: words
+        file: words.json
+        description: Word timings at the final speed
+    instructions: the user approves the script before any credits are spent. Deliver at about 1.15x the user's natural pace (voice-over-elevenlabs, step 5b).
+  - id: look
+    agent: screen-writer-agent
+    needs: [script, style, research, voice]
+    inputs: [script.beats, script.script, research.facts, style.guide, style.style, voice.words]
+    outputs:
+      - name: sheet
+        file: look-sheet.png
+        description: Sample frames side by side
+      - name: look
+        file: look.md
+        description: Palette with reasons, fonts, components, motion
+      - name: spec
+        file: look.json
+        description: For the edit stage
+      - name: storyboard
+        file: storyboard.json
+        description: Scenes with beat ids, timed from words.json
+      - name: board
+        file: storyboard.png
+        description: ""
+      - name: licenses
+        file: LICENSES.md
+        description: ""
+    instructions: "Director job, ONE session: first the look job (look-preview skill: sample frames, look.md, look.json, look-sheet.png), then straight on to the storyboard job (storyboard.json, storyboard.png, LICENSES.md). Do not stop in between. TEMPLATES FIRST: load the template-catalog skill, read library/templates/index.json and pick a library template for every beat; write each scene as {id, beat, cue_word, template, props, start, end} with transition_in/transition_out where wanted. Use template \"custom\" with a one-paragraph \"brief\" only when no template can show the beat (about 1 scene in 5 at most; each one costs an Opus session in the custom stage). In look.json set \"theme\" (a library/themes id) and \"captions\": {\"template\": ..., \"props\": ...}; the look frames should show those templates with this reel's props. The voice is final: time scenes from words.json and set the *_at props to cue-word times. Open with a hook scene that lands in 1.5 s and break the pattern every 2-3 s. Reuse the reference's own clips and screenshots (style.json reuse_shots) as template image props instead of redrawing them."
+  - id: retime
+    tool: steps/retime.mjs
+    agent: screen-writer-agent
+    gate: approval
+    needs: [look, voice]
+    inputs: [look.storyboard, voice.words]
+    outputs:
+      - name: storyboard
+        file: storyboard.json
+        description: Snapped to word times
+    instructions: "Retime job: snap every scene and caption to the word timings."
+  - id: assets
+    agent: asset-hunter-agent
+    needs: [retime]
+    inputs: [retime.storyboard]
+    outputs:
+      - name: manifest
+        file: manifest.json
+        description: Copy of assets/manifest.json
+    instructions: Fetch or build everything the storyboard needs that raw-footage/ and reference/ do not have.
+  - id: sound
+    agent: bgm-sfx-agent
+    needs: [retime, voice]
+    inputs: [retime.storyboard, voice.words]
+    outputs:
+      - name: cues
+        file: cues.json
+        description: ""
+      - name: music
+        file: music_plan.json
+        description: ""
+  - id: mix
+    agent: voice-mixer-agent
+    needs: [sound, voice]
+    inputs: [voice.vo, sound.cues, sound.music]
+    outputs:
+      - name: mix
+        file: mix_preview.wav
+        description: ""
+      - name: loudness
+        file: loudness.json
+        description: ""
+    instructions: Write stems to stems/ in your folder.
+  - id: custom
+    agent: scene-builder-agent
+    needs: [retime, look, assets, voice]
+    inputs: [look.storyboard, retime.storyboard, look.spec, voice.words]
+    forEach:
+      from: look.storyboard
+      path: scenes
+      where:
+        template: custom
+    maxParallel: 4
+    outputs:
+      - name: items
+        file: items.json
+        description: One custom scene HTML per item (items/NN/<scene id>.html)
+    instructions: "Build only your one custom scene from its brief, in the library template format, and test it with steps/compile.mjs as your agent file says. Time it from the retimed storyboard (retime.storyboard), not the look storyboard."
+  - id: edit
+    tool: steps/compile.mjs
+    agent: video-editor-agent
+    gate: approval
+    fallbackAgent: video-editor-agent
+    needs: [mix, retime, assets, look, voice, sound, custom]
+    inputs: [retime.storyboard, voice.words, mix.mix, sound.cues, look.spec]
+    outputs:
+      - name: index
+        file: index.html
+        description: HyperFrames project
+      - name: readme
+        file: README.md
+        description: ""
+    instructions: "The compiler (steps/compile.mjs, no AI) builds this stage from the templates. You only run when it could not: read the tool log line that sent you here. If index.html and check.json are already in your folder, the compiler built the project and the HyperFrames check found errors: fix those in place (keep every .layer wrapper) and re-run the check. If a scene could not be compiled (unknown template, missing custom scene or asset), build the edit yourself: use the stems/ folder of the mix stage, the scene sources and look.json of the look stage, storyboard.json from the retime stage, the custom stage's items/*/<scene>.html, and library/templates for every scene that names a template. Follow pro-reel-visuals."
+  - id: validate
+    agent: video-validator-agent
+    maxMinutes: 3
+    needs: [edit, retime, voice, sound, mix]
+    inputs: [edit.index, retime.storyboard, voice.words, sound.cues, mix.loudness]
+    outputs:
+      - name: report
+        file: report.md
+        description: ""
+      - name: validation
+        file: validation.json
+        description: ""
+  - id: thumbnails
+    agent: thumbnail-agent
+    needs: [look, script]
+    inputs: [look.sheet, script.script]
+    outputs:
+      - name: thumbnails
+        file: contact_sheet.png
+        description: Thumbnail concepts
+      - name: thumb-copy
+        file: copy.md
+        description: Title options and copy
+    instructions: Runs while the video is built. Offer 3-4 natural title options first, then 3 Instagram thumbnails, from the look frames.
+  - id: render
+    tool: steps/render.mjs
+    agent: video-renderer-agent
+    needs: [validate, edit, voice]
+    inputs: [validate.validation, edit.index, voice.mp3]
+    outputs:
+      - name: cover
+        file: cover.jpg
+        description: ""
+  - id: publish
+    agent: publisher-agent
+    gate: approval
+    needs: [thumbnails, render, script, research]
+    inputs: [render.cover, script.script, research.facts]
+    outputs:
+      - name: caption
+        file: caption.md
+        description: ""
+      - name: zoho
+        file: zoho.json
+        description: Draft only
+    instructions: Drafts only. Never post.
+layout:
+  breakdown: {x: 80, y: 80}
+  research: {x: 380, y: 80}
+  style: {x: 80, y: 250}
+  script: {x: 380, y: 250}
+  voice: {x: 680, y: 250}
+  look: {x: 980, y: 250}
+  retime: {x: 80, y: 420}
+  assets: {x: 380, y: 420}
+  sound: {x: 680, y: 420}
+  mix: {x: 980, y: 420}
+  custom: {x: 1280, y: 420}
+  edit: {x: 80, y: 590}
+  thumbnails: {x: 380, y: 590}
+  validate: {x: 680, y: 590}
+  render: {x: 980, y: 590}
+  publish: {x: 680, y: 760}

@@ -1,0 +1,56 @@
+{
+ "id": "hf-offset-path-traveler",
+ "name": "Offset Path Traveler",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A slotted traveler follows an authored path with tangent rotation, curved entry, and curved exit.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "path",
+  "traveler",
+  "auto-rotate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "path",
+   "type": "string",
+   "default": "M -90 390 C 150 490 190 70 430 185 C 650 300 720 105 850 145 C 970 180 1030 85 1090 35",
+   "description": "SVG path data authored in a 1000 by 500 route viewBox."
+  },
+  {
+   "name": "traveler_label",
+   "type": "string",
+   "default": "Live preview",
+   "description": "Text displayed inside the default traveler chip."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the traveler and route."
+  }
+ ],
+ "entry": "design.html",
+ "component": "offset-path-traveler.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: offset-path-traveler",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

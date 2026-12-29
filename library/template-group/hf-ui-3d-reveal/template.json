@@ -1,0 +1,27 @@
+{
+ "id": "hf-ui-3d-reveal",
+ "name": "3D UI Reveal",
+ "source": "hyperframes",
+ "category": "3d",
+ "description": "Perspective 3D reveal animation for UI elements",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 13,
+ "tags": [
+  "showcase",
+  "3d",
+  "reveal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ui-3d-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

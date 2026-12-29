@@ -1,0 +1,61 @@
+{
+ "id": "hf-beat-pulse-background",
+ "name": "Beat Pulse Background",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "An accent-derived backdrop pulses its glow intensity and saturation on a deterministic, supplied beat grid.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "background",
+  "beat",
+  "pulse",
+  "rhythmic",
+  "reactive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "beats",
+   "type": "string",
+   "default": "0.5,1.0,1.5,2.0,2.5,3.0,3.5",
+   "description": "Comma-separated beat times in seconds. Invalid entries are ignored and numeric values are clamped to the composition duration."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used by the pulsing glow."
+  },
+  {
+   "name": "intensity",
+   "type": "enum",
+   "default": "subtle",
+   "options": [
+    "subtle",
+    "club"
+   ],
+   "description": "Strength of the glow and saturation pulse."
+  }
+ ],
+ "entry": "design.html",
+ "component": "beat-pulse-background.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: beat-pulse-background",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,21 @@
+{
+ "lt-accent-underline": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-bold-block": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-clean-bar": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-color-block": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-dark-card": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-kicker-name": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-mask-reveal": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-neon-border": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-side-rule": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-soft-pill": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lt-stack-bars": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "lower-third-bild": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "macos-notification": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "news-ticker": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "yt-lower-third": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "hw-write-title": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "hw-text-cloud": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "yt-comment-card": "html,body{background:linear-gradient(#56616f,#1e242d)!important}",
+ "rgb-glitch-text": ":root{--hf-glitch-ink:#f5f5f5}.demo-frame{zoom:1!important}.hf-catalog-rgb-glitch-text strong{color:#f5f5f5!important}"
+}

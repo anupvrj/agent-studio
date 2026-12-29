@@ -1,0 +1,56 @@
+{
+ "id": "hf-gesture-tap",
+ "name": "Gesture Tap",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A contact circle taps a mobile pill button, releases it into a new labeled accent state, and lifts away.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "gesture",
+  "tap",
+  "interaction",
+  "ui-props"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tap_label",
+   "type": "string",
+   "default": "Follow",
+   "description": "Button label shown before the tap response."
+  },
+  {
+   "name": "response_label",
+   "type": "string",
+   "default": "Following",
+   "description": "Button label shown when the tap releases."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used for the completed button state and response pulse."
+  }
+ ],
+ "entry": "design.html",
+ "component": "gesture-tap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: gesture-tap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

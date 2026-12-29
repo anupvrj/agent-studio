@@ -1,0 +1,79 @@
+{
+ "id": "hf-chat-thread",
+ "name": "Chat Thread",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "The measured conversation as one mountable scene at full fidelity: status bar, back badge, avatar and name pill, bubbles with real iMessage tails, a Delivered receipt, large emoji rows, a media placeholder, a link card, and typing dots holding the beat. Every message picks its type by prefix - recv:/sent: text, emoji: a large row, img media, card:Title~domain a link card - and heights are measured at mount so any thread fits",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "motion-primitive",
+  "chat",
+  "mock-ui",
+  "conversation",
+  "vertical"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "contact",
+   "type": "string",
+   "default": "Rachel",
+   "description": "Name in the thread header; the avatar shows its first letter."
+  },
+  {
+   "name": "unread",
+   "type": "number",
+   "default": 12,
+   "min": 0,
+   "max": 99,
+   "description": "Count in the back-button badge. 0 hides it."
+  },
+  {
+   "name": "messages",
+   "type": "string",
+   "default": "recv:what r u using for the launch video??|sent:wait look 👀|card:HyperFrames — Write HTML, render pixel-perfect video~hyperframes.heygen.com|recv:OMG IT&#39;S HTML|emoji:🤯🤯🤯|sent:renders in 4K. no editor",
+   "description": "Pipe-separated thread. Each entry picks its type by prefix: recv: or sent: for a text bubble, emoji: for a large emoji row, img for a media placeholder, card:Title~domain for a link card. Example: recv:hey|sent:look 👀|card:HyperFrames~hyperframes.heygen.com|emoji:🤯🤯🤯"
+  },
+  {
+   "name": "beat",
+   "type": "number",
+   "default": 1.7,
+   "min": 0.8,
+   "max": 3,
+   "description": "Seconds between message arrivals."
+  },
+  {
+   "name": "dots",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Show the three-dot indicator before received messages."
+  },
+  {
+   "name": "receipt",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Show Delivered under the last sent bubble, as iMessage does."
+  }
+ ],
+ "entry": "design.html",
+ "component": "chat-thread.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: chat-thread",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

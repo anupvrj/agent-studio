@@ -1,0 +1,82 @@
+{
+ "id": "hf-spiral-galaxy",
+ "name": "Spiral Galaxy",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A spiral galaxy seen from outside, turning with real differential rotation: inner stars orbit faster than outer ones, so the arms wind up over the shot instead of spinning rigidly. 20,000 additive GPU sprites, seeded once and solved directly from time, so any frame can be rendered on its own.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "hero",
+  "space",
+  "particles",
+  "webgl",
+  "background"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "stars",
+   "type": "number",
+   "default": 20000,
+   "min": 2000,
+   "max": 40000,
+   "description": "Star count"
+  },
+  {
+   "name": "arms",
+   "type": "number",
+   "default": 3,
+   "min": 2,
+   "max": 8,
+   "description": "Arm count"
+  },
+  {
+   "name": "rate",
+   "type": "number",
+   "default": 0.25,
+   "min": 0,
+   "max": 1.5,
+   "description": "Rotation rate"
+  },
+  {
+   "name": "glow",
+   "type": "number",
+   "default": 1.9,
+   "min": 0.2,
+   "max": 4,
+   "description": "Core brightness"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 10,
+   "min": 2,
+   "max": 40,
+   "description": "Star size"
+  },
+  {
+   "name": "core",
+   "type": "color",
+   "default": "#ffa575",
+   "description": "Core colour"
+  },
+  {
+   "name": "rim",
+   "type": "color",
+   "default": "#311599",
+   "description": "Rim colour"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: spiral-galaxy",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

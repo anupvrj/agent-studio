@@ -1,0 +1,21 @@
+{
+ "id": "repo-wall", "name": "Repo / website wall (hook)", "category": "hook",
+ "description": "Dark stage. Everything is on screen at frame 1: a curved 3D wall of five real pages (repos, sites) behind a big headline + serif key line and a large hero logo tile. The camera pushes in (1 to 1.09); the key line and logo pulse on the cue word. The fifth page can be a blurred, ringed teaser. Pair with transition_out zoom-through.",
+ "best_for": ["opening hook over real proof (repos, tools, sites)", "recap at the end with the same wall", "'X = Y' claim with a brand logo"],
+ "duration": {"min": 1.5, "max": 4.5, "default": 3.1},
+ "key_moment": 1.6, "theme": "default", "clip_class": "stage",
+ "props": {
+  "headline": {"type": "text", "max_chars": 9, "default": "Claude ="},
+  "headline_key": {"type": "text", "max_chars": 13, "default": "top engineers"},
+  "pages": {"type": "list", "max_items": 5, "item": {"type": "image"}, "description": "5 tall page captures (dark-mode GitHub pages work best, ~820 px wide); cycled if fewer",
+   "default": ["assets/repo-agent-skills-dark.png", "assets/repo-docs-kit-dark.png", "assets/repo-code-map-dark.png", "assets/repo-ui-kit-dark.png", "assets/repo-safe-check-dark.png"]},
+  "teaser_last": {"type": "boolean", "default": true},
+  "hero_logo": {"type": "image", "default": "assets/claude.svg"},
+  "hero_bg": {"type": "color", "default": "linear-gradient(160deg,#E88B69,#D97757 45%,#B9583A)"},
+  "hero_bg_glow": {"type": "color", "default": "#D97757"},
+  "pulse_at": {"type": "number", "default": 1.44}
+ },
+ "layers": ["background", "page-wall", "vignette", "headline", "headline-key", "hero-logo"],
+ "transitions": {"in": ["hard-cut"], "out": ["zoom-through", "hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s01", "note": "repo-wall (also s31 recap)"}
+}

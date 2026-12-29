@@ -1,0 +1,50 @@
+{
+ "id": "caption-karaoke-bar",
+ "name": "Karaoke line + key bar (default)",
+ "source": "our-library",
+ "category": "caption",
+ "description": "One centred line just below the middle (y 1240-1360). Words start grey and turn ink the moment they are spoken; the chunk's key word turns accent and an accent bar sweeps under it. 'boxed' puts the line on a white card for busy backgrounds. Dark scenes (caption_tone dark) switch to white text.",
+ "best_for": [
+  "the default for explainer reels",
+  "clean backgrounds and UI scenes",
+  "boxed: over photos or screenshots"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 1.2,
+ "duration_range": {
+  "min": 0.3,
+  "max": 3,
+  "default": 1.2
+ },
+ "theme": "default",
+ "tags": [
+  "caption"
+ ],
+ "params": [
+  {
+   "name": "style",
+   "type": "text",
+   "default": "plain"
+  },
+  {
+   "name": "top",
+   "type": "number",
+   "default": 1240,
+   "description": "line box top; keep below 1500 - 120"
+  }
+ ],
+ "layers": [
+  "caption line (one clip per chunk)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "caption-karaoke-bar",
+ "origin": "library/templates/caption-karaoke-bar",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "captions"
+ },
+ "poster": 6
+}

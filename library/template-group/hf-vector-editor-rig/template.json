@@ -1,0 +1,53 @@
+{
+ "id": "hf-vector-editor-rig",
+ "name": "Vector Editor Rig",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A dark design-tool app chrome with a live vector pen path, sequential anchor points, bezier handles, a selection frame, and theme-driven blue accents.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "prop",
+  "ui-props",
+  "demonstrate",
+  "vector",
+  "design-tool",
+  "pen-tool",
+  "bezier",
+  "app-chrome"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tool",
+   "type": "enum",
+   "default": "pen",
+   "options": [
+    "pen",
+    "shape",
+    "type"
+   ],
+   "description": "Tool highlighted in the editor toolbar."
+  },
+  {
+   "name": "pathLabel",
+   "type": "string",
+   "default": "Logo",
+   "description": "Name shown for the active vector path."
+  }
+ ],
+ "entry": "design.html",
+ "component": "vector-editor-rig.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vector-editor-rig",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

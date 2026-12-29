@@ -1,0 +1,70 @@
+{
+ "id": "hf-tabs-slide-indicator",
+ "name": "Tabs Slide Indicator",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A pill indicator transition that slides between active tabs",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive",
+  "transitions-dev-port",
+  "tabs",
+  "indicator"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Fill of the sliding pill. ink is literal; the rest ride the composition theme tokens."
+  },
+  {
+   "name": "width",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "compact",
+    "standard",
+    "wide"
+   ],
+   "description": "Width of one tab. The slide the timeline drives is scaled to match, so the pill still lands on the next tab."
+  },
+  {
+   "name": "shape",
+   "type": "enum",
+   "default": "pill",
+   "options": [
+    "pill",
+    "rounded",
+    "square"
+   ],
+   "description": "Corner radius of the track and the pill."
+  },
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "Plan,Debug,Ask",
+   "description": "The tab names, separated by commas. Two or more names rebuild the row."
+  }
+ ],
+ "entry": "design.html",
+ "component": "tabs-slide-indicator.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: tabs-slide-indicator",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

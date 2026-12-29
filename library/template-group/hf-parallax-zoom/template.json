@@ -1,0 +1,30 @@
+{
+ "id": "hf-parallax-zoom",
+ "name": "Parallax Zoom",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Center card scales up to fill the frame while siblings parallax outward — inspired by the eBay Playbook hero transition",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "transition",
+  "zoom",
+  "parallax",
+  "grid",
+  "hero"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "parallax-zoom.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: parallax-zoom",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

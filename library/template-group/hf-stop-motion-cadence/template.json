@@ -1,0 +1,78 @@
+{
+ "id": "hf-stop-motion-cadence",
+ "name": "Stop Motion Cadence",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "The stepped-time law as a demo primitive: one driver quantizes timeline time to floor(t * fps) / fps and feeds ALL motion; four token paper-cut shapes throw-and-land with squash on hits, 2-frame boil jitter seeded per step, and sparkle accents living exactly 2 to 3 frames.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "time-law",
+  "stop-motion",
+  "stepped",
+  "boil",
+  "deterministic",
+  "experiment"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "fps",
+   "type": "enum",
+   "default": "10",
+   "options": [
+    "8",
+    "10",
+    "12"
+   ],
+   "description": "Stepped-time cadence in frames per second."
+  },
+  {
+   "name": "boil",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "2-frame edge jitter, seeded per step. Off holds dead still."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Lead shape color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the settled collage holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "stop-motion-cadence.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: stop-motion-cadence",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

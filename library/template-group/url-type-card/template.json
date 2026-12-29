@@ -1,0 +1,93 @@
+{
+ "id": "url-type-card",
+ "name": "URL card typing",
+ "source": "our-library",
+ "category": "browser",
+ "description": "White grid paper. A Safari-style URL card; letters are typed one by one in front of the caret while the rest of the URL shifts right, then the typed part is selected (black highlight) and the caret blinks. Optional black hook pill at the top and a screenshot card below.",
+ "best_for": [
+  "a URL trick ('add X before the link')",
+  "typing a site or command",
+  "hook that starts with an action on screen"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.2,
+ "duration_range": {
+  "min": 1.5,
+  "max": 4,
+  "default": 2.2
+ },
+ "theme": "anti-jobs",
+ "tags": [
+  "browser"
+ ],
+ "params": [
+  {
+   "name": "chars",
+   "type": "list",
+   "max_items": 18,
+   "default": [
+    "a",
+    "n",
+    "t",
+    "i",
+    ".",
+    "j",
+    "o",
+    "b",
+    "s",
+    "/"
+   ],
+   "description": "the typed text, one character per item"
+  },
+  {
+   "name": "rest",
+   "type": "text",
+   "max_chars": 40,
+   "default": "https://www.linkedin.com/jobs"
+  },
+  {
+   "name": "hook_pill",
+   "type": "text",
+   "max_chars": 40,
+   "default": "Skip Easy Apply · email who hires"
+  },
+  {
+   "name": "page",
+   "type": "image",
+   "default": ""
+  },
+  {
+   "name": "page_h",
+   "type": "number",
+   "default": 640
+  },
+  {
+   "name": "type_at",
+   "type": "number",
+   "default": 0
+  },
+  {
+   "name": "type_every",
+   "type": "number",
+   "default": 0.133
+  }
+ ],
+ "layers": [
+  "background",
+  "hook-pill",
+  "url-card",
+  "page-card"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "url-type-card",
+ "origin": "library/templates/url-type-card",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s01",
+  "note": "url-card + hook-pill; character widths are measured by the browser instead of precomputed"
+ },
+ "poster": 4
+}

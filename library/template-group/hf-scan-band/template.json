@@ -1,0 +1,48 @@
+{
+ "id": "hf-scan-band",
+ "name": "Scan Band",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A diagonal distortion band sweeps once across a clean wordmark, revealing clipped red and cyan offsets only inside the moving band.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "scan",
+  "chromatic",
+  "distortion",
+  "wordmark"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "wordmark",
+   "type": "string",
+   "default": "HYPERFRAMES",
+   "description": "Text displayed by the scan effect."
+  },
+  {
+   "name": "band_angle",
+   "type": "number",
+   "default": 12,
+   "min": -30,
+   "max": 30,
+   "description": "Diagonal angle of the distortion band in degrees."
+  }
+ ],
+ "entry": "design.html",
+ "component": "scan-band.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: scan-band",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

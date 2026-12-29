@@ -1,0 +1,26 @@
+{
+ "id": "hf-x-follow-card",
+ "name": "X Follow Card",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A social follow card with avatar, handle, and follower motion.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "social-overlay"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "x-follow-card.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: x-follow-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

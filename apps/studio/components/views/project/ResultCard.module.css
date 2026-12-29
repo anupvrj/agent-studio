@@ -1,0 +1,5 @@
+.icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 9px; background: var(--blue-soft); color: var(--blue); }
+.card { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 16px 10px 10px; border: 1px solid var(--line-strong); border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; }
+.card:hover { text-decoration: none; border-color: var(--blue); } .open { border-color: var(--blue); background: var(--blue-soft); } .open .icon { background: #fff; }
+.words { flex: 1; min-width: 0; display: grid; } .words b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; font-size: 14px; line-height: 20px; } .words span { font-size: 13px; line-height: 18px; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.go { flex: none; color: var(--blue); font-weight: 600; font-size: 14px; }

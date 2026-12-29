@@ -1,0 +1,5 @@
+<!-- transition-zoom-through: The outgoing scene rushes toward the camera with a blur; the next scene lands from 1.35x with a blur that clears (expo out). The house cut of the Claude skills reel. Runs on the scene's #SID-fx wrapper; "in" plays at the scene start, "out" at its end. -->
+<script>
+{{#in}}tl.fromTo("#{{sid}}-fx",{scale:1.35,opacity:0.2,filter:"blur(14px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.3,ease:"expo.out",immediateRender:true},T(0));{{/in}}
+{{#out}}tl.to("#{{sid}}-fx",{scale:2.6,filter:"blur(12px)",duration:0.22,ease:"power4.in"},T(D - 0.22));{{/out}}
+</script>

@@ -1,0 +1,30 @@
+{
+ "id": "hf-code-snippet-apple-terminal-pro",
+ "name": "Code Snippet - Apple Terminal Pro",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "Apple Terminal Pro profile: black background with grey text and lime green cursor, per-character typing animation of a shell session.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "code",
+  "developer",
+  "showcase",
+  "terminal",
+  "apple",
+  "apple-terminal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-snippet-apple-terminal-pro",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

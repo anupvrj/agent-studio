@@ -1,0 +1,21 @@
+{
+ "id": "macro-word-squiggle", "name": "Macro word with a red squiggle", "category": "kinetic-text",
+ "description": "Paper texture fills the frame. A small grey lead-in line, then one huge word in a document font scales in; on the cue word the wrong (or key) letters turn accent and a wavy spell-check underline draws under it.",
+ "best_for": ["calling out a typo or a mistake", "one word that matters, shown up close", "'look at this word' moments"],
+ "duration": {"min": 1.5, "max": 4, "default": 2.2},
+ "key_moment": 1.9, "theme": "warm-paper",
+ "props": {
+  "paper": {"type": "image", "default": "assets/paper.jpg"},
+  "font": {"type": "text", "default": "Carlito", "description": "Carlito looks like a Word document; Inter for UI"},
+  "lead": {"type": "text", "max_chars": 14, "default": "Attention to"},
+  "word_before": {"type": "text", "max_chars": 6, "default": "det"},
+  "word_hit": {"type": "text", "max_chars": 4, "default": "ia", "description": "the letters that turn accent"},
+  "word_after": {"type": "text", "max_chars": 6, "default": "l"},
+  "word_px": {"type": "number", "default": 392, "description": "392 fits 6 letters; ~300 for 8"},
+  "hit_at": {"type": "number", "default": 1.07},
+  "tag": {"type": "text", "max_chars": 22, "default": "Your resume (sample)"}
+ },
+ "layers": ["paper", "lead-in", "word", "squiggle", "tag"],
+ "transitions": {"in": ["hard-cut", "zoom-through"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s17", "note": "paper texture from Pexels 4207707 (kaboompics)"}
+}

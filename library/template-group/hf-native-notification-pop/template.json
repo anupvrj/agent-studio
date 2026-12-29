@@ -1,0 +1,91 @@
+{
+ "id": "hf-native-notification-pop",
+ "name": "Native Notification Pop",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "One system-faithful notification banner (iOS or macOS) drops in over any scene on an accurate interruptible spring: fast arrival, soft overshoot, settled mass, backdrop blur, app dot, title, one body line. Holds; tucks away only via exit.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "overlay",
+  "notification",
+  "spring"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "title",
+   "type": "string",
+   "default": "Render complete",
+   "description": "The notification title line."
+  },
+  {
+   "name": "body",
+   "type": "string",
+   "default": "launch-cut.mp4 is ready to preview",
+   "description": "One body line. Long lines truncate with an ellipsis."
+  },
+  {
+   "name": "app_label",
+   "type": "string",
+   "default": "HyperFrames",
+   "description": "Small-caps app name row beside the app dot."
+  },
+  {
+   "name": "os",
+   "type": "enum",
+   "default": "ios",
+   "options": [
+    "ios",
+    "macos"
+   ],
+   "description": "Banner geometry and placement: wide centered iOS or compact top-right macOS."
+  },
+  {
+   "name": "at",
+   "type": "number",
+   "default": 0.3,
+   "min": 0,
+   "max": 8,
+   "description": "Seconds after mount start when the banner drops in."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "App dot color."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "None holds the banner; up tucks it back off the top; fade fades it in place."
+  }
+ ],
+ "entry": "design.html",
+ "component": "native-notification-pop.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: native-notification-pop",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

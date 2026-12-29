@@ -1,0 +1,72 @@
+{
+ "id": "hf-stitched-text-draw",
+ "name": "Stitched Text Draw",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Text drawn as thread stitches: a single-stroke display alphabet draws via attribute-driven dashoffset with stitch-tuned dash patterns, seeded angle jitter, needle-hole dots, a leading needle, and a thread-tail overshoot per letter.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "experiment",
+  "type",
+  "craft",
+  "stitch",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "STITCH",
+   "description": "Uppercased A-Z 0-9 and space, clamped to 12 characters."
+  },
+  {
+   "name": "stitch",
+   "type": "enum",
+   "default": "fine",
+   "options": [
+    "fine",
+    "coarse"
+   ],
+   "description": "Dash/gap scale, thread width, and jitter amplitude."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Thread color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the stitched word holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "stitched-text-draw.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: stitched-text-draw",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

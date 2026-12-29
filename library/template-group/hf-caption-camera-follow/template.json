@@ -1,0 +1,67 @@
+{
+ "id": "hf-caption-camera-follow",
+ "name": "Camera Follow Captions",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "One sentence written across a world far larger than the frame. Each word is sized against everything already written, so the block grows geometrically and the camera pulls back at a steady rate to keep landing the new word at the same size. Old words stay lit and simply become small.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 9,
+ "tags": [
+  "captions",
+  "caption-style",
+  "camera",
+  "typography",
+  "motion-primitive",
+  "portrait"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "gold",
+   "options": [
+    "gold",
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Colour of the highlighted words. gold is the original."
+  },
+  {
+   "name": "framing",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "tight",
+    "standard",
+    "wide"
+   ],
+   "description": "Air the camera leaves around the written block, so the words land larger or smaller in frame."
+  },
+  {
+   "name": "smear",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "off",
+    "subtle",
+    "standard",
+    "heavy"
+   ],
+   "description": "Scales the radial motion blur each camera move carries, from none to a heavy streak."
+  }
+ ],
+ "entry": "design.html",
+ "component": "caption-camera-follow.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caption-camera-follow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

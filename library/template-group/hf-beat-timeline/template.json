@@ -1,0 +1,55 @@
+{
+ "id": "hf-beat-timeline",
+ "name": "Beat Timeline",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A paused master-timeline orchestration spine that pins titled beat rows to evenly spaced named labels. Each row enters on its label, holds with the sequence, then exits with the group.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5.5,
+ "tags": [
+  "orchestration",
+  "transitions",
+  "sequencing",
+  "bridge",
+  "timeline"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "beatCount",
+   "type": "number",
+   "default": 4,
+   "min": 2,
+   "max": 6,
+   "description": "Number of beat rows in the sequence."
+  },
+  {
+   "name": "interval",
+   "type": "number",
+   "default": 0.6,
+   "min": 0.2,
+   "max": 2,
+   "description": "Base time between consecutive beat markers."
+  },
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "One,Two,Three,Four",
+   "description": "Comma-separated beat titles, one per beat. Extra entries are ignored and missing entries fall back to Beat N."
+  }
+ ],
+ "entry": "design.html",
+ "component": "beat-timeline.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: beat-timeline",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

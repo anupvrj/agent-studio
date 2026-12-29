@@ -1,0 +1,28 @@
+{
+ "id": "hf-yt-screen-warp",
+ "name": "On-Screen Display Effect",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Grid, scanline, vignette, and sheen overlay plus a 3D-warp wrapper class that makes footage read as if playing on a physical display",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "effect",
+  "overlay",
+  "texture"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "yt-screen-warp.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: yt-screen-warp",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,27 @@
+{
+ "id": "hf-vfx-liquid-glass",
+ "name": "Liquid Glass",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "VFX composition block",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 20,
+ "tags": [
+  "html-in-canvas",
+  "webgl"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vfx-liquid-glass",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "notes": "In our renders the screen or glass content stays black (html-in-canvas), so check a frame before you use it.",
+ "poster": 4
+}

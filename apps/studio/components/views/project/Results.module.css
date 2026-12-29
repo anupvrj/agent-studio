@@ -1,0 +1,6 @@
+.results { height: 100%; overflow: auto; }
+.results header { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; height: 62px; padding: 0 16px 0 24px; border-bottom: 1px solid var(--line); background: #fff; }
+.results ul { padding: 20px 24px; } .results li + li { border-top: 1px solid var(--line-soft); }
+.results a { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 4px 10px 0; color: var(--ink); text-decoration: none; border-radius: var(--r); } .results a:hover { background: var(--side); }
+.results b { flex: 1; min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .results a > span:not(:first-child) { font-size: 13px; color: var(--text-2); } .results a > svg { color: var(--text-2); flex: none; }
+.none { padding: 24px; color: var(--text-2); }

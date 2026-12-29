@@ -1,0 +1,32 @@
+{
+ "id": "hf-echo-smear",
+ "name": "Echo Smear",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "Distance-adaptive streak — records each element's real trajectory (position, rotation, scale, opacity), then trails time-offset copies behind it in proportion to its speed, combined by brightest pixel, so fast moves smear and slow ones stay sharp; spinning edges stay smooth",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "effect",
+  "smear",
+  "echo",
+  "motion-blur",
+  "velocity",
+  "after-effects",
+  "animation"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "echo-smear.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: echo-smear",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

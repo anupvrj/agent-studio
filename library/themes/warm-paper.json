@@ -1,0 +1,24 @@
+{
+ "id": "warm-paper",
+ "name": "Warm paper (resume reel)",
+ "source": "a reel made with the Studio",
+ "description": "Cream paper, terracotta accent, real photos in rounded panels, white pill captions with an accent underline, Inter 800.",
+ "vars": {
+  "--c-bg": "#F9F6EB",
+  "--c-card": "#FFFFFF",
+  "--c-ink": "#1C1C1C",
+  "--c-muted": "#66625A",
+  "--c-accent": "#D9663F",
+  "--c-accent-dark": "#F7B79B",
+  "--c-dark": "#1A1714",
+  "--c-glow": "#5A2A18",
+  "--c-good": "#2E9E6A",
+  "--c-bad": "#B5451F",
+  "--c-mark": "#F7B79B",
+  "--font-head": "Inter",
+  "--font-body": "Inter",
+  "--font-serif": "\"Instrument Serif\"",
+  "--font-mono": "\"JetBrains Mono\"",
+  "--c-accent-text": "#B5451F"
+ }
+}

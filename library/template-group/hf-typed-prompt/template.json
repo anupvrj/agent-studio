@@ -1,0 +1,99 @@
+{
+ "id": "hf-typed-prompt",
+ "name": "Typed Prompt",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A prompt line types itself in chunked human cadence behind a deterministic blinking caret, with optional backspace-and-retype correction of the final word.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "typing",
+  "prompt",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Generate a product launch video",
+   "description": "The prompt that gets typed."
+  },
+  {
+   "name": "prompt_glyph",
+   "type": "string",
+   "default": ">",
+   "description": "Leading glyph before the typed line. Empty string hides it."
+  },
+  {
+   "name": "cadence",
+   "type": "enum",
+   "default": "human",
+   "options": [
+    "uniform",
+    "human"
+   ],
+   "description": "Keystroke rhythm: uniform fixed steps or seeded human chunks."
+  },
+  {
+   "name": "caret",
+   "type": "enum",
+   "default": "blink",
+   "options": [
+    "blink",
+    "solid"
+   ],
+   "description": "Blink runs integer sine cycles during typing then goes solid."
+  },
+  {
+   "name": "correction",
+   "type": "string",
+   "default": "",
+   "description": "Mistyped word typed in place of the final word, then backspaced and corrected. Empty disables."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds relative to mount start; cue N anchors the start of word N. Empty uses the authored rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color of the prompt glyph and caret."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. Frame roots own transitions; none holds the end frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "typed-prompt.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: typed-prompt",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

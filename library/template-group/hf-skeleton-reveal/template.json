@@ -1,0 +1,53 @@
+{
+ "id": "hf-skeleton-reveal",
+ "name": "Skeleton Reveal",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A skeleton loader transition that pulses, then cross-fades into content",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "skeleton",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "name",
+   "type": "string",
+   "default": "Jane Cooper",
+   "description": "Primary line revealed once the skeleton fades out."
+  },
+  {
+   "name": "detail",
+   "type": "string",
+   "default": "jane@example.com",
+   "description": "Secondary line under the name, such as an email or a role."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Card palette. Light is the paper card, dark is a near-black card with the matching skeleton bars and text."
+  }
+ ],
+ "entry": "design.html",
+ "component": "skeleton-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: skeleton-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

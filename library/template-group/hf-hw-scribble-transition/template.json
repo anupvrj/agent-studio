@@ -1,0 +1,27 @@
+{
+ "id": "hf-hw-scribble-transition",
+ "name": "Scribble Transition",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Overlay transition: scribble bands accumulate to cover the frame with a solid backstop, the host cuts beneath, and the scribble clears",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.2,
+ "tags": [
+  "handwritten",
+  "transition",
+  "wipe"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-scribble-transition",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

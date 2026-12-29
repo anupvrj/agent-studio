@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+
+:root{--c-bg:#F9F6EB;--c-card:#FFFFFF;--c-ink:#1C1C1C;--c-muted:#66625A;--c-accent:#D9663F;--c-accent-dark:#F7B79B;--c-dark:#1A1714;--c-glow:#5A2A18;--c-good:#2E9E6A;--c-bad:#B5451F;--c-mark:#F7B79B;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono";--c-accent-text:#B5451F}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--bg:var(--c-bg);--ink:var(--c-ink);--accent:var(--c-accent);--accent-text:var(--c-accent-text,color-mix(in srgb,var(--c-accent) 80%,#000));--marker:var(--c-mark);--marker-grey:color-mix(in srgb,var(--c-muted) 35%,var(--c-bg));--grey:var(--c-muted);--terra:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 88%,#fff),color-mix(in srgb,var(--c-accent) 92%,#000));--stone:linear-gradient(color-mix(in srgb,var(--c-muted) 25%,var(--c-bg)),color-mix(in srgb,var(--c-muted) 42%,var(--c-bg)));background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+#s01 .cam,#s01 .in{position:absolute;left:0;top:0;width:100%;height:100%}
+#s01 .a{color:var(--accent-text)}
+#s01 .title{text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+#s01 .panel{border-radius:56px;overflow:hidden}
+#s01 .paper-window{border-radius:56px;overflow:hidden;box-shadow:0 34px 80px rgba(60,45,30,.24)}
+#s01 .window-shade{position:absolute;inset:0;border-radius:56px;box-shadow:inset 0 0 90px rgba(60,45,30,.15)}
+#s01 .card{background:var(--c-card);border-radius:40px;box-shadow:0 30px 70px rgba(60,45,30,.2),0 3px 10px rgba(60,45,30,.08)}
+#s01 .lab{font:800 42px/1 var(--font-head);letter-spacing:-.01em;white-space:nowrap}
+#s01 .lab span{font-weight:600}
+#s01 .tag{display:inline-block;background:var(--c-card);border-radius:34px;padding:20px 30px;box-shadow:0 14px 34px rgba(60,45,30,.22)}
+#s01 .stamp{padding:20px 40px;border:8px solid var(--ink);border-radius:18px;background:#FFFFFFEE;font:800 112px/1.02 var(--font-head);letter-spacing:-.03em;text-align:center;box-shadow:0 20px 50px rgba(60,45,30,.25);white-space:nowrap}
+#s01 .hl{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 60%/100% 82%;padding:0 3px;margin:0 -3px;border-radius:4px}
+#s01 .draw{fill:none;stroke:var(--accent-text);stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:110}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="3">
+<!-- s01 | template person-panel-hook |  -->
+<div id="s01" class="clip shot tpl-person-panel-hook" data-name="s01 person-panel-hook" data-track-kind="graphics" data-start="0" data-duration="3" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer" data-name="camera" style="left:0;top:0;width:1080px;height:1920px"><div class="cam" id="s01-cam">
+<div class="layer" data-name="headline" style="left:60px;top:232px;width:960px;height:346px"><div class="in title" id="s01-title" style="font-size:112px;line-height:1.03"><div>Why your friend</div><div>got the interview</div><div><span class="a">call, not you</span></div></div></div>
+<div class="layer" data-name="winner-panel" style="left:372px;top:618px;width:668px;height:860px"><div class="in panel" id="s01-win" style="background:var(--terra);box-shadow:0 40px 80px rgba(120,50,20,.28)"><img id="s01-win-img" src="assets/img/friend-cutout.png" alt="" style="position:absolute;left:-268px;top:0;width:1290px;filter:saturate(.95) contrast(1.03);transform-origin:55% 100%"></div></div>
+<div class="layer" data-name="other-panel" style="left:40px;top:1010px;width:400px;height:610px"><div class="in panel" id="s01-oth" style="background:var(--stone);box-shadow:0 34px 70px rgba(60,45,30,.3)"></div></div>
+<div class="layer" data-name="other-cutout" style="left:40px;top:780px;width:400px;height:840px"><div class="in" id="s01-oth-cut" style="overflow:hidden;border-radius:0 0 56px 56px"><img id="s01-oth-img" src="assets/img/you-cutout.png" alt="" style="position:absolute;width:930px;left:-233px;top:-242px;filter:grayscale(.85) brightness(1.1) contrast(.98);transform-origin:50% 100%"></div></div>
+<div class="layer" data-name="call-card" style="left:492px;top:1296px;width:516px;height:146px"><div class="in" id="s01-call"><div class="card" style="width:516px;height:146px;display:flex;align-items:center;justify-content:space-between;padding:0 24px 0 36px"><div><div style="font:800 46px/1 var(--font-head);letter-spacing:-.02em;white-space:nowrap">Interview call</div><div style="font:600 40px/1 var(--font-head);color:var(--grey);margin-top:14px;white-space:nowrap">Your friend</div></div><div style="position:relative;width:98px;height:98px;border-radius:50%;background:var(--accent-text);padding:25px;box-shadow:0 0 0 10px color-mix(in srgb,var(--accent-text) 17%,transparent)"><i id="s01-ring" style="position:absolute;inset:0;border:6px solid var(--accent-text);border-radius:50%;opacity:0"></i><svg viewBox="0 0 24 24" fill="#fff"><path d="M6 3C4 3 3 4 3 6c0 8 7 15 15 15 2 0 3-1 3-3v-2l-4.600-2-2 2.400C11.500 15 9 12.500 7.600 9.600L10 7.600 8 3Z"/></svg></div></div></div></div>
+<div class="layer" data-name="other-label" style="left:76px;top:1404px;width:220px;height:82px"><div class="in" id="s01-olab"><div class="tag"><div class="lab" style="color:var(--grey)">You</div></div></div></div>
+<div class="layer" data-name="stamp" style="left:56px;top:1262px;width:300px;height:104px;transform:rotate(-8deg)"><div class="in" id="s01-stamp"><div class="stamp" style="display:inline-block;font-size:58px;line-height:1.1;border-width:6px;padding:14px 26px;color:var(--grey);border-color:var(--grey)">No calls</div></div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template person-panel-hook
+{ const S = 0, D = 3, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo("#s01-cam",{scale:1},{scale:1.03,transformOrigin:"50% 45%",duration:D,ease:"none"},T(0));
+tl.fromTo("#s01-title",{y:40,opacity:0},{y:0,opacity:1,duration:0.4,ease:"expo.out",immediateRender:true},T(0));
+tl.fromTo("#s01-win",{y:80,opacity:0},{y:0,opacity:1,duration:0.45,ease:"expo.out",immediateRender:true},T(0.1));
+tl.fromTo(["#s01-oth","#s01-oth-cut","#s01-olab"],{y:80,opacity:0},{y:0,opacity:1,duration:0.45,ease:"expo.out",immediateRender:true},T(0.18));
+tl.fromTo("#s01-call",{y:30,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(0.3));
+tl.fromTo("#s01-win-img",{scale:1},{scale:1.02,duration:D,ease:"none"},T(0));
+tl.fromTo("#s01-oth-img",{scale:1},{scale:1.02,duration:D,ease:"none"},T(0));
+for (let k = 0; k * 0.57 + 0.3 < D - 0.3; k++) tl.fromTo("#s01-ring",{scale:1,opacity:0.7},{scale:1.55,opacity:0,duration:0.5,ease:"power2.out",immediateRender:k===0},T(0.3 + k*0.57));
+const SA = Math.min(D - 0.5, 1.8);
+tl.fromTo("#s01-stamp",{scale:2.2,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in",immediateRender:true},T(SA));
+tl.to("#s01-stamp",{x:6,duration:0.05,ease:"sine.inOut",repeat:3,yoyo:true},T(SA + 0.25));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

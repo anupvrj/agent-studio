@@ -1,0 +1,5 @@
+<!-- transition-blur-swap: A soft cross-blur: the outgoing scene fades out through a blur and the next one fades in from a blur, with a slight scale. The calm cut of the LinkedIn reel. Runs on the scene's #SID-fx wrapper; "in" plays at the scene start, "out" at its end. -->
+<script>
+{{#in}}tl.fromTo("#{{sid}}-fx",{opacity:0,scale:1.04,filter:"blur(8px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.3,ease:"power2.out",immediateRender:true},T(0));{{/in}}
+{{#out}}tl.to("#{{sid}}-fx",{opacity:0,filter:"blur(8px)",duration:0.2,ease:"power2.in"},T(D - 0.2));{{/out}}
+</script>

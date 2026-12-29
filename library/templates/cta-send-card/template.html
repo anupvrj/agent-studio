@@ -1,0 +1,54 @@
+<!-- cta-send-card: end card. "Send this to / a friend" headline, the reel's own first frame as a tilted phone card with two
+     ghost copies, a send button pops, a follow pill rises and pulses, then everything fades and the card zooms flat to
+     fill the frame so the video loops into its first frame. Source: Claude skills reel s32 "send-card". -->
+<style>
+/* Repo Dive kit (Claude skills reel. Paste into a template's <style>; the compiler scopes it to the clip. */
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.reel{position:absolute;width:420px;height:747px;border-radius:44px;background-position:center;background-size:cover}
+.send{border-radius:50%;background:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 75%,#fff),var(--c-accent) 60%,color-mix(in srgb,var(--c-accent) 75%,#000));box-shadow:0 5px 0 rgba(255,255,255,.35) inset,0 30px 70px color-mix(in srgb,var(--c-accent) 55%,transparent);display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.follow{border-radius:73px;background:var(--c-ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:700;letter-spacing:-.03em;box-shadow:0 26px 60px rgba(28,28,34,.3);width:100%;height:100%;white-space:nowrap}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(900px 900px at 60% 52%,color-mix(in srgb,var(--c-accent) 26%,var(--c-bg)),transparent 72%)"></div>
+<div class="layer" data-name="headline" style="left:60px;top:232px"><div class="in head" id="{{sid}}-headline" style="font-size:150px">{{headline}}</div></div>
+<div class="layer" data-name="headline-key" style="left:56px;top:366px"><div class="serif in" id="{{sid}}-key" style="font-size:226px">{{headline_key}}</div></div>
+<div class="layer" data-name="reel-space" style="left:0;top:560px;width:1080px;height:800px;perspective:1500px">
+ <div class="layer" data-name="ghost-2" style="left:120px;top:60px;width:420px;height:747px"><div class="in" id="{{sid}}-ghost-2" style="width:100%;height:100%;perspective:1500px;perspective-origin:420px 340px;opacity:.16"><div class="reel" style="background-image:url({{frame}});filter:blur(10px);transform:rotateY(26deg) rotateZ(-14deg) scale(.82)"></div></div></div>
+ <div class="layer" data-name="ghost-1" style="left:220px;top:30px;width:420px;height:747px"><div class="in" id="{{sid}}-ghost-1" style="width:100%;height:100%;perspective:1500px;perspective-origin:320px 370px;opacity:.38"><div class="reel" style="background-image:url({{frame}});filter:blur(5px);transform:rotateY(22deg) rotateZ(-9deg) scale(.91)"></div></div></div>
+ <div class="layer" data-name="reel-card" style="left:345px;top:0;width:420px;height:747px;perspective:1500px;perspective-origin:195px 400px"><div class="reel in" id="{{sid}}-card" style="background-image:url({{frame}});box-shadow:0 0 0 8px #fff,50px 70px 120px rgba(28,28,60,.42)"></div></div>
+</div>
+<div class="layer" data-name="send-button" style="left:726px;top:1030px;width:224px;height:224px"><div class="in send" id="{{sid}}-send"><svg width="124" height="124" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M21.5 2.5 10.5 13.5M21.5 2.5l-7 19-4-8-8-4z"></path></svg></div></div>
+<div class="layer" data-name="follow-pill" style="left:120px;top:1342px;width:840px;height:146px"><div class="in follow" id="{{sid}}-follow">{{follow}}</div></div>
+</div></div>
+<script>
+gsap.set("#{{sid}}-card", {rotationY:-16.373, rotationX:3.552, rotation:5.192});
+const OUT = D - 0.533, LOOP = {{loop}};
+tl.fromTo("#{{sid}}-headline", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(0.05));
+tl.fromTo("#{{sid}}-headline", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(0.05));
+tl.fromTo("#{{sid}}-key", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(0.445));
+tl.fromTo("#{{sid}}-key", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(0.445));
+tl.fromTo("#{{sid}}-card", {x:-1100}, {x:0,duration:0.5,ease:"expo.out",immediateRender:true}, T(0.1));
+tl.fromTo("#{{sid}}-ghost-1", {opacity:0}, {opacity:0.38,duration:0.25,ease:"none",immediateRender:true}, T(0.367));
+tl.fromTo("#{{sid}}-ghost-2", {opacity:0}, {opacity:0.16,duration:0.25,ease:"none",immediateRender:true}, T(0.467));
+tl.fromTo("#{{sid}}-send", {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(0.567));
+tl.fromTo("#{{sid}}-send", {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(0.567));
+tl.fromTo("#{{sid}}-follow", {y:1300}, {y:0,duration:0.45,ease:"expo.out",immediateRender:true}, T(Math.min(OUT - 1.5, {{follow_at}})));
+tl.to("#{{sid}}-follow", {scale:1.07, duration:.18, ease:"power2.out"}, T(Math.min(OUT - 0.6, {{follow_at}} + 1.24)));
+tl.to("#{{sid}}-follow", {scale:1, duration:.32, ease:"power2.inOut"}, T(Math.min(OUT - 0.42, {{follow_at}} + 1.42)));
+if (LOOP) {
+  ["#{{sid}}-headline", "#{{sid}}-key", "#{{sid}}-send", "#{{sid}}-ghost-1", "#{{sid}}-ghost-2"].forEach((s) => tl.to(s, {opacity:0,duration:0.15,ease:"none"}, T(OUT)));
+  tl.fromTo("#{{sid}}-follow", {opacity:1}, {opacity:0,duration:0.15,ease:"none",immediateRender:true}, T(OUT));
+  tl.to("#{{sid}}-card", {x:-15, y:26, scale:2.575, rotation:0, rotationX:0, rotationY:0, borderRadius:"0px", boxShadow:"0 0 0 0px #fff, 0px 0px 0px rgba(28,28,60,0)", duration:0.5, ease:"power2.inOut"}, T(OUT));
+}
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.008, duration:D, ease:"none"}, T(0));
+</script>

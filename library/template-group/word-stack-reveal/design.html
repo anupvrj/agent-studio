@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#s01.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+#s01 .cam{transform-origin:50% 13%}
+#s01 .wash{inset:0}
+#s01 .head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#s01 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+#s01 .stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+#s01 .tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+#s01 .rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+#s01 .rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}
+#s01 .rail i.on{background:var(--accent)}
+#s01 .rail span{margin-right:14px}
+#s01 .bgpanel{left:-210px;top:430px;width:1500px;height:998px;background-color:#000;background-repeat:no-repeat;background-size:cover;border-radius:40px;filter:brightness(1.1) blur(6px);opacity:.55;transform:rotateY(-22deg) rotateZ(3deg)}
+#s01 .shade{inset:0;background:radial-gradient(760px 900px at 50% 42%,color-mix(in srgb,var(--c-dark) 15%,transparent),color-mix(in srgb,var(--c-dark) 60%,transparent) 100%),linear-gradient(var(--c-dark) 5%,transparent 20%,transparent 68%,color-mix(in srgb,var(--c-dark) 95%,transparent) 100%)}
+#s01 .proof{border-radius:26px;overflow:hidden;box-shadow:0 0 0 6px var(--rc),0 40px 90px rgba(0,0,0,.8);width:100%;height:100%;background-color:#000;background-repeat:no-repeat;filter:brightness(1.4);display:flex;align-items:center;padding:0 36px;font:600 46px/1.1 var(--font-body);color:#fff;white-space:nowrap}
+#s01 .proof.txt{filter:none;background:color-mix(in srgb,var(--rc) 22%,#0D1117)}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="4">
+<!-- s01 | template word-stack-reveal |  -->
+<div id="s01" class="clip shot tpl-word-stack-reveal stage" data-name="s01 word-stack-reveal" data-track-kind="graphics" data-start="0" data-duration="4" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer full" data-name="camera"><div class="cam" id="s01-cam">
+<div class="layer stagebg" data-name="background"></div>
+<div class="layer" data-name="panel-space" style="inset:0;perspective:1500px;perspective-origin:50% 45%"><div class="layer bgpanel" style="background-image:url(assets/img/terminal-safe-check.png)"></div></div>
+<div class="layer shade" data-name="shade"></div>
+<div class="layer" data-name="word-1" style="left:56px;top:306px"><div class="serif in" id="s01-word-1" style="font-size:160px;color:#fff">Find.</div></div>
+<div class="layer" data-name="proof-1" style="left:50px;top:460px;width:980px;height:119px"><div class="in proof" id="s01-proof-1" style="--rc:var(--c-bad);background-image:url(assets/img/page-safe-check.png);background-position:-582.1px -635.5px;background-size:2969.7px auto"></div></div>
+<div class="layer" data-name="word-2" style="left:56px;top:606px"><div class="serif in" id="s01-word-2" style="font-size:160px;color:#fff">Prove.</div></div>
+<div class="layer" data-name="proof-2" style="left:50px;top:760px;width:980px;height:119px"><div class="in proof" id="s01-proof-2" style="--rc:var(--c-mark);background-image:url(assets/img/terminal-safe-check.png);background-position:-784px -1009.7px;background-size:5939.4px auto"></div></div>
+<div class="layer" data-name="word-3" style="left:56px;top:906px"><div class="serif in" id="s01-word-3" style="font-size:160px;color:#fff">Fix.</div></div>
+<div class="layer" data-name="proof-3" style="left:50px;top:1060px;width:980px;height:119px"><div class="in proof txt" id="s01-proof-3" style="--rc:var(--c-good);">Suggests the fix, line by line</div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template word-stack-reveal
+{ const S = 0, D = 4, T = (t) => +(S + t).toFixed(3);
+
+const I = [{"word":"Find.","image":"assets/img/page-safe-check.png","position":"-582.1px -635.5px","size":"2969.7px auto","ring":"var(--c-bad)"},{"word":"Prove.","image":"assets/img/terminal-safe-check.png","position":"-784px -1009.7px","size":"5939.4px auto","ring":"var(--c-mark)"},{"word":"Fix.","proof_text":"Suggests the fix, line by line","ring":"var(--c-good)"}], step = Math.min(1.3, (D - 0.5) / I.length);
+I.forEach((it, k) => { const at = it.at ?? k * step, w = "#s01-word-" + (k + 1), p = "#s01-proof-" + (k + 1);
+  tl.fromTo(w, {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T(at));
+  tl.fromTo(w, {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(at));
+  tl.fromTo(p, {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(at + 0.12));
+  tl.fromTo(p, {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(at + 0.12)); });
+tl.fromTo("#s01-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

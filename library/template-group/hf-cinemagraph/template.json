@@ -1,0 +1,29 @@
+{
+ "id": "hf-cinemagraph",
+ "name": "Cinemagraph",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A still photograph with one living region: the frame is frozen while a single feathered window keeps moving - here, steam rising over a cup - drawn from the seek time alone with a period that divides the duration, so the render loops seamlessly. Swap the placeholder scene for a freeze-frame still masked over a looping video to cinemagraph real footage.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "effect",
+  "cinemagraph",
+  "photo",
+  "loop",
+  "freeze-frame"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cinemagraph",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

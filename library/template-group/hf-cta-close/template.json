@@ -1,0 +1,68 @@
+{
+ "id": "hf-cta-close",
+ "name": "CTA Close",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A display-scale action line lands per word and fills the frame with air, one generous CTA capsule pops beneath it with a single overshoot, and the finished close holds completely still.",
+ "best_for": [
+  "ask"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "ui-props",
+  "cta",
+  "end-card",
+  "close",
+  "ask"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "action_line",
+   "type": "string",
+   "default": "Make it happen",
+   "description": "Two to four word action that closes the film."
+  },
+  {
+   "name": "button_label",
+   "type": "string",
+   "default": "Start now",
+   "description": "Text displayed inside the single CTA capsule."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Contract color used by the CTA capsule."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the lockup holds until the frame cuts (this primitive closes films)."
+  }
+ ],
+ "entry": "design.html",
+ "component": "cta-close.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cta-close",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

@@ -1,0 +1,61 @@
+{
+ "id": "hf-ascii-trail-reveal",
+ "name": "ASCII Trail Reveal",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "An authored S-curve sweeps through a deterministic ASCII grid, flipping cells away to reveal a labeled panel.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "intro",
+  "reveal",
+  "ascii",
+  "trail",
+  "grid"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label",
+   "type": "string",
+   "default": "The reveal",
+   "description": "Text shown on the revealed panel."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the trail and revealed panel."
+  },
+  {
+   "name": "trail_width",
+   "type": "enum",
+   "default": "narrow",
+   "options": [
+    "narrow",
+    "wide"
+   ],
+   "description": "Width of the cell reveal tail around the authored path."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ascii-trail-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ascii-trail-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hf-tracing-beam",
+ "name": "Tracing Beam",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A glowing dash follows one SVG path through three UI elements, lifting and brightening each element in sequence.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "attention",
+  "beam",
+  "path",
+  "spotlight"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "Search,Preview,Export",
+   "description": "Three comma-separated labels shown in path order."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "cyan",
+   "options": [
+    "cyan",
+    "violet",
+    "amber"
+   ],
+   "description": "Beam and active-element color."
+  }
+ ],
+ "entry": "design.html",
+ "component": "tracing-beam.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: tracing-beam",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

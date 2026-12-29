@@ -1,0 +1,81 @@
+{
+ "id": "hf-chat-message",
+ "name": "Chat Message",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "One message arrives on the measured entry - scale 0.75, 0.12s, growing from its sender's corner. The type is an enum switched like marker-highlight's style: a received or sent bubble with a real tail, a large emoji row, an image, or a link card with title and domain. The atom that chat-thread builds conversations from",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "video-primitive",
+  "chat",
+  "mock-ui",
+  "message"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "type",
+   "type": "enum",
+   "default": "sent",
+   "options": [
+    "recv",
+    "sent",
+    "emoji",
+    "img",
+    "card"
+   ],
+   "description": "Which message form arrives."
+  },
+  {
+   "name": "text",
+   "type": "string",
+   "default": "wait look 👀",
+   "description": "Bubble text, or the emoji row for the Emoji type."
+  },
+  {
+   "name": "cardTitle",
+   "type": "string",
+   "default": "HyperFrames — Write HTML, render pixel-perfect video",
+   "description": "Link-card title (Link card type only)."
+  },
+  {
+   "name": "cardDomain",
+   "type": "string",
+   "default": "hyperframes.heygen.com",
+   "description": "Link-card domain line (Link card type only)."
+  },
+  {
+   "name": "tail",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "The bubble tail anchoring the message to its side."
+  },
+  {
+   "name": "delivered",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "The receipt under a sent message."
+  }
+ ],
+ "entry": "design.html",
+ "component": "chat-message.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: chat-message",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

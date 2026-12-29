@@ -1,0 +1,29 @@
+{
+ "id": "v-x-post",
+ "name": "X Post Card (vertical)",
+ "source": "vertical",
+ "category": "social-overlay",
+ "description": "Animated X/Twitter post card overlay with engagement metrics",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "social",
+  "overlay",
+  "twitter"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-x-post",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-x-post",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 4
+}

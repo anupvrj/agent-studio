@@ -1,0 +1,28 @@
+{
+ "id": "hf-onboarding-stepper-flow",
+ "name": "Onboarding Stepper Flow",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A composed onboarding flow with milestone rail, active step card, and next-action button",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "ui-flow",
+  "onboarding",
+  "stepper"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "onboarding-stepper-flow.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: onboarding-stepper-flow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

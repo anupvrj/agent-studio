@@ -1,0 +1,101 @@
+{
+ "id": "hf-tiktok-follow",
+ "name": "TikTok Follow (HyperFrames)",
+ "category": "social-overlay",
+ "description": "Animated TikTok follow overlay with profile card and follow button Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "follow prompt",
+  "creator handle card"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 4.5,
+  "default": 3
+ },
+ "key_moment": 2.4,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "tiktok-follow",
+  "width": 1080,
+  "height": 1920,
+  "duration": 4.5,
+  "fit": "full"
+ },
+ "props": {
+  "display_name": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "HeyGen"
+  },
+  "handle": {
+   "type": "text",
+   "max_chars": 15,
+   "default": "@heygen.com"
+  },
+  "follower_count": {
+   "type": "text",
+   "max_chars": 20,
+   "default": "1,999 followers"
+  },
+  "btn_follow": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Follow"
+  },
+  "text": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Following"
+  },
+  "image": {
+   "type": "image",
+   "default": "assets/avatar.jpg"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "display_name": "HeyGen",
+  "handle": "@heygen.com",
+  "follower_count": "1,999 followers",
+  "btn_follow": "Follow",
+  "text": "Following"
+ },
+ "images": {
+  "image": "assets/avatar.jpg"
+ },
+ "layers": [
+  "background",
+  "tiktok-follow (sub-composition: open compositions/<scene>-tiktok-follow.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "tiktok-follow",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "notes": "Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement."
+}

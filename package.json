@@ -1,0 +1,13 @@
+{
+  "name": "agent-studio-suite",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "setup": "node apps/studio/scripts/setup.mjs",
+    "start": "node apps/studio/scripts/studio.mjs start",
+    "restart": "node apps/studio/scripts/studio.mjs restart",
+    "stop": "node apps/studio/scripts/studio.mjs stop",
+    "undo": "node apps/studio/scripts/studio.mjs undo"
+  }
+}

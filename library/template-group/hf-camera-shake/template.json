@@ -1,0 +1,70 @@
+{
+ "id": "hf-camera-shake",
+ "name": "Camera Shake",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "Procedural handheld, telephoto and rig camera shake for any wrapper: nine measured profiles with per-lens projection, closed-form and seek-safe",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "camera",
+  "shake",
+  "handheld",
+  "effect",
+  "cinematic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "shakeProfile",
+   "type": "enum",
+   "default": "handheld-normal-mild",
+   "options": [
+    "handheld-normal-mild",
+    "handheld-normal-strong",
+    "handheld-normal-extreme",
+    "handheld-wideangle-mild",
+    "handheld-wideangle-strong",
+    "handheld-tele-mild",
+    "handheld-tele-strong",
+    "rig-6d-shake",
+    "rig-6d-wobble"
+   ],
+   "description": "Shake profile"
+  },
+  {
+   "name": "shakeIntensity",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 3,
+   "description": "Intensity multiplier"
+  },
+  {
+   "name": "shakeFrequency",
+   "type": "number",
+   "default": 1,
+   "min": 0.1,
+   "max": 4,
+   "description": "Frequency multiplier"
+  },
+  {
+   "name": "shakeRotation",
+   "type": "boolean",
+   "default": true,
+   "description": "Include rotation (roll + tilt/pan)"
+  }
+ ],
+ "entry": "design.html",
+ "component": "camera-shake.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: camera-shake",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

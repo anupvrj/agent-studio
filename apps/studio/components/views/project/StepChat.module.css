@@ -1,0 +1,18 @@
+/* What stands in the messages of the project chat. The card over the box has its own file. */
+.moreText { margin-top: 2px; padding: 2px 0; border: 0; background: none; color: var(--blue); font-size: 13px; line-height: 20px; font-weight: 600; cursor: pointer; border-radius: 4px; } .moreText:hover { text-decoration: underline; }
+.rich { overflow-wrap: anywhere; } .rich p + p, .rich p + ul, .rich ul + p, .rich p + ol { margin-top: 8px; } .rich ul, .rich ol { padding-left: 18px; list-style: disc; } .rich ol { list-style: decimal; }
+.rich :is(h1, h2, h3, h4) { font-size: 14px; line-height: 20px; letter-spacing: 0; font-weight: 600; color: var(--ink); margin: 8px 0 2px; } .rich > :first-child { margin-top: 0; } .rich strong { font-weight: 600; color: var(--ink); } .rich code { font-family: var(--mono); font-size: 12.5px; } .rich pre, .rich table { overflow-x: auto; } .rich table { display: block; }
+.meter { display: block; height: 4px; margin: 8px 0 2px; border-radius: 2px; background: var(--track); overflow: hidden; } .meter i { display: block; height: 100%; background: var(--blue); transition: width 1s linear; }
+.said { display: block; margin-top: 6px; font-size: 13px; line-height: 18px; color: var(--text-3); overflow-wrap: anywhere; }
+.shown { display: grid; gap: 6px; margin-top: 10px; }
+.shown button { display: flex; align-items: flex-start; gap: 10px; min-height: 40px; padding: 10px 12px; text-align: left; border: 0; border-radius: var(--r); background: var(--side); color: var(--ink); cursor: pointer; } .shown button:hover { box-shadow: inset 0 0 0 1px var(--line-strong); }
+.shown svg { flex: none; margin-top: 2px; color: var(--text-2); } .shown b { font-weight: 600; overflow-wrap: anywhere; } .shown span span { display: block; font-size: 13px; line-height: 18px; color: var(--text-2); }
+.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-top: 10px; } .frames button { padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: var(--r); overflow: hidden; } .frames img { display: block; width: 100%; }
+.modelAsk { display: grid; gap: 18px; } .modelAsk p { margin: 0; color: var(--text); }
+.script { font-size: 13px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (pointer: coarse), (max-width: 760px) { .moreText, .stop button { min-height: 40px; } }
+
+/* What a message would do, in the question before it is done. */
+.planned { display: grid; gap: 4px; padding-top: 8px; }
+.planned + .planned { margin-top: 10px; }
+.planned b { font-weight: 600; color: var(--ink); }

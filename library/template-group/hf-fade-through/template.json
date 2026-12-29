@@ -1,0 +1,61 @@
+{
+ "id": "hf-fade-through",
+ "name": "Fade Through",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A calm transition primitive that fades one layer out, passes through a wash, and reveals the next layer",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "fade",
+  "crossfade",
+  "scene"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "wash",
+   "type": "enum",
+   "default": "paper",
+   "options": [
+    "paper",
+    "white",
+    "ink",
+    "accent"
+   ],
+   "description": "Colour of the mid-transition frame. Paper resolves through --hf-fade-through-wash, accent rides --accent."
+  },
+  {
+   "name": "strength",
+   "type": "number",
+   "default": 1,
+   "min": 0.1,
+   "max": 1,
+   "description": "How far the wash covers at its peak. 1 is a full flash, 0.3 a light veil."
+  },
+  {
+   "name": "shape",
+   "type": "enum",
+   "default": "flat",
+   "options": [
+    "flat",
+    "bloom"
+   ],
+   "description": "Flat fills the frame evenly, bloom concentrates the wash in the centre."
+  }
+ ],
+ "entry": "design.html",
+ "component": "fade-through.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: fade-through",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

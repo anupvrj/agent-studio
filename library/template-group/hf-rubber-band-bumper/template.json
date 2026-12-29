@@ -1,0 +1,54 @@
+{
+ "id": "hf-rubber-band-bumper",
+ "name": "Rubber Band Bumper",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "An outgoing panel pulls against increasing resistance, holds at tension, then snaps past an edge with overshoot as the incoming panel settles behind it.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.5,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "rubber-band",
+  "resistance",
+  "overshoot"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "left"
+   ],
+   "description": "Edge the outgoing panel releases through."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color applied to the tension bands and incoming panel."
+  }
+ ],
+ "entry": "design.html",
+ "component": "rubber-band-bumper.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: rubber-band-bumper",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

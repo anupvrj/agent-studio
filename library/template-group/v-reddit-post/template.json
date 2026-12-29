@@ -1,0 +1,29 @@
+{
+ "id": "v-reddit-post",
+ "name": "Reddit Post Card (vertical)",
+ "source": "vertical",
+ "category": "social-overlay",
+ "description": "Animated Reddit post card overlay with upvotes and comments",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "social",
+  "overlay",
+  "reddit"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-reddit-post",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-reddit-post",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hf-matrix-decode",
+ "name": "Matrix Decode",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Random scramble resolves left-to-right into the target text.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "HYPERFRAMES",
+   "description": "Word the scramble resolves into. One scrambling cell per character, up to 32."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Colour family of the cells and their glow."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 64,
+   "min": 24,
+   "max": 160,
+   "description": "Type size of the cells in pixels. Cell width follows it."
+  },
+  {
+   "name": "glow",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "none",
+    "standard",
+    "strong"
+   ],
+   "description": "Strength of the halo behind the cells, from none to a heavy bloom."
+  }
+ ],
+ "entry": "design.html",
+ "component": "matrix-decode.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: matrix-decode",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

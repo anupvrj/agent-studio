@@ -1,0 +1,29 @@
+{
+ "id": "hf-world-map",
+ "name": "World Map",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Animated world choropleth with country-by-country reveal, tooltip labels, and rotating globe inset — D3 Natural Earth projection",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 14,
+ "tags": [
+  "data",
+  "map",
+  "geography",
+  "world",
+  "choropleth"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: world-map",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

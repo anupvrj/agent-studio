@@ -1,0 +1,65 @@
+{
+ "id": "hf-variable-axis-type",
+ "name": "Variable Axis Type",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A locked one-line headline whose weight or width axis morphs into a decisive emphasis beat.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 1.6,
+ "tags": [
+  "typography",
+  "variable-font",
+  "kinetic-type",
+  "axis",
+  "emphasize"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "IMPACT",
+   "description": "Word or short headline to emphasize."
+  },
+  {
+   "name": "axis",
+   "type": "enum",
+   "default": "wght",
+   "options": [
+    "wght",
+    "wdth"
+   ],
+   "description": "Variable-font axis used for the emphasis morph."
+  },
+  {
+   "name": "fromValue",
+   "type": "number",
+   "default": 200,
+   "min": 25,
+   "max": 1000,
+   "description": "Starting coordinate on the selected font axis."
+  },
+  {
+   "name": "toValue",
+   "type": "number",
+   "default": 900,
+   "min": 25,
+   "max": 1000,
+   "description": "Ending coordinate on the selected font axis."
+  }
+ ],
+ "entry": "design.html",
+ "component": "variable-axis-type.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: variable-axis-type",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,61 @@
+{
+ "id": "hf-bottom-up-letters",
+ "name": "Bottom Up Letters",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Splits text into letters and reveals each glyph from below with deterministic staggered timing",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "text",
+  "letters",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "unit",
+   "type": "enum",
+   "default": "letter",
+   "options": [
+    "letter",
+    "word"
+   ],
+   "description": "What each animated span holds. Letter staggers glyph by glyph, word keeps whole words intact."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down"
+   ],
+   "description": "Where each span starts. Up starts below the baseline and rises, down starts above and drops."
+  },
+  {
+   "name": "travel",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "How far each span starts from its resting position, from 0.45em to 1.5em."
+  }
+ ],
+ "entry": "design.html",
+ "component": "bottom-up-letters.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: bottom-up-letters",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,95 @@
+{
+ "id": "hf-slack-notification-ad",
+ "name": "Slack Notification Ad (HyperFrames)",
+ "category": "mock-ui",
+ "description": "A portrait lock screen fills with escalating Slack video requests before HeyGen delivers the payoff Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a work message arriving",
+  "team / workplace stories"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 12,
+  "default": 7
+ },
+ "key_moment": 5.76,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "slack-notification-ad",
+  "width": 1080,
+  "height": 1920,
+  "duration": 12,
+  "fit": "full"
+ },
+ "props": {
+  "hf_sscr": {
+   "type": "text",
+   "max_chars": 25,
+   "default": "Thursday, August 14"
+  },
+  "hf_4x4o": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:41"
+  },
+  "hf_eb8w": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:42"
+  },
+  "hf_hfp6": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:45"
+  },
+  "hf_tj9u": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "9:51"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "hf_sscr": "\n              Thursday, August 14\n            ",
+  "hf_4x4o": "9:41",
+  "hf_eb8w": "9:42",
+  "hf_hfp6": "9:45",
+  "hf_tj9u": "9:51"
+ },
+ "images": {},
+ "layers": [
+  "background",
+  "slack-notification-ad (sub-composition: open compositions/<scene>-slack-notification-ad.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "slack-notification-ad",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "notes": "Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement."
+}

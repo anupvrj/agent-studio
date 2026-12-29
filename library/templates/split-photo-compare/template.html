@@ -1,0 +1,38 @@
+<!-- split-photo-compare: two tall rounded photo panels side by side (accent vs stone) with name tags; on the cue the right
+     panel turns accent and its person goes from grey to colour (the 'you can too' turn). Source: resume reel s20. -->
+<style>
+/* Warm paper kit (resume reel. The compiler scopes it to the clip. */
+#{{sid}}{--bg:var(--c-bg);--ink:var(--c-ink);--accent:var(--c-accent);--accent-text:var(--c-accent-text,color-mix(in srgb,var(--c-accent) 80%,#000));--marker:var(--c-mark);--marker-grey:color-mix(in srgb,var(--c-muted) 35%,var(--c-bg));--grey:var(--c-muted);--terra:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 88%,#fff),color-mix(in srgb,var(--c-accent) 92%,#000));--stone:linear-gradient(color-mix(in srgb,var(--c-muted) 25%,var(--c-bg)),color-mix(in srgb,var(--c-muted) 42%,var(--c-bg)));background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.a{color:var(--accent-text)}
+.title{text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+.panel{border-radius:56px;overflow:hidden}
+.paper-window{border-radius:56px;overflow:hidden;box-shadow:0 34px 80px rgba(60,45,30,.24)}
+.window-shade{position:absolute;inset:0;border-radius:56px;box-shadow:inset 0 0 90px rgba(60,45,30,.15)}
+.card{background:var(--c-card);border-radius:40px;box-shadow:0 30px 70px rgba(60,45,30,.2),0 3px 10px rgba(60,45,30,.08)}
+.lab{font:800 42px/1 var(--font-head);letter-spacing:-.01em;white-space:nowrap}.lab span{font-weight:600}
+.tag{display:inline-block;background:var(--c-card);border-radius:34px;padding:20px 30px;box-shadow:0 14px 34px rgba(60,45,30,.22)}
+.stamp{padding:20px 40px;border:8px solid var(--ink);border-radius:18px;background:#FFFFFFEE;font:800 112px/1.02 var(--font-head);letter-spacing:-.03em;text-align:center;box-shadow:0 20px 50px rgba(60,45,30,.25);white-space:nowrap}
+.hl{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 60%/100% 82%;padding:0 3px;margin:0 -3px;border-radius:4px}
+.draw{fill:none;stroke:var(--accent-text);stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:110}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer" data-name="left-panel" style="left:40px;top:360px;width:490px;height:900px"><div class="in panel" id="{{sid}}-lp" style="background:var(--terra);box-shadow:0 34px 70px rgba(90,50,20,.26)"><img id="{{sid}}-li" src="{{left_image}}" alt="" style="position:absolute;left:{{left_x}}px;top:{{left_y}}px;width:{{left_w}}px;filter:saturate(.95) contrast(1.03);transform-origin:62% 100%"></div></div>
+<div class="layer" data-name="right-panel" style="left:550px;top:360px;width:490px;height:900px"><div class="in panel" id="{{sid}}-rp" style="background:var(--stone);box-shadow:0 34px 70px rgba(90,50,20,.26)"><div id="{{sid}}-rt" style="position:absolute;inset:0;background:var(--terra);opacity:0"></div><img id="{{sid}}-ri" src="{{right_image}}" alt="" style="position:absolute;left:{{right_x}}px;top:{{right_y}}px;width:{{right_w}}px;filter:grayscale(.85) brightness(1.1) saturate(.95);transform-origin:45% 100%"></div></div>
+<div class="layer" data-name="left-tag" style="left:{{= 285 - left_label.length*12 - 30 }}px;top:1150px;height:82px"><div class="in" id="{{sid}}-lt" style="position:relative"><div class="tag"><div class="lab" style="color:var(--accent-text)">{{left_label}}</div></div></div></div>
+<div class="layer" data-name="right-tag" style="left:{{= 795 - right_label.length*12 - 30 }}px;top:1150px;height:82px"><div class="in" id="{{sid}}-rtag" style="position:relative"><div class="tag"><div class="lab" style="color:var(--grey)">{{right_label}}</div></div></div></div>
+</div></div>
+<script>
+const TA = Math.min(D - 0.6, {{turn_at}});
+tl.fromTo("#{{sid}}-cam",{scale:1},{scale:1.03,transformOrigin:"50% 45%",duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-lp",{y:60,opacity:0},{y:0,opacity:1,duration:0.4,ease:"expo.out",immediateRender:true},T(0));
+tl.fromTo("#{{sid}}-rp",{y:60,opacity:0},{y:0,opacity:1,duration:0.4,ease:"expo.out",immediateRender:true},T(0.07));
+tl.fromTo("#{{sid}}-li",{scale:1},{scale:1.02,duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-ri",{scale:1},{scale:1.02,duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-lt",{y:20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(0.25));
+tl.fromTo("#{{sid}}-rtag",{y:20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(0.32));
+if ({{turn}}) {
+  tl.to("#{{sid}}-rt",{opacity:1,duration:0.6,ease:"power2.inOut"},T(TA));
+  tl.to("#{{sid}}-ri",{filter:"grayscale(0) brightness(1) saturate(.95)",duration:0.6,ease:"power2.inOut"},T(TA));
+  tl.to("#{{sid}}-rtag .lab",{color:"var(--accent-text)",duration:0.4,ease:"power2.inOut"},T(TA)); }
+</script>

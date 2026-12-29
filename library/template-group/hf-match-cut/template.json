@@ -1,0 +1,56 @@
+{
+ "id": "hf-match-cut",
+ "name": "Match Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A circle accelerates into a hard single-frame scene swap, matches the incoming circle exactly, and continues into a smaller resting pose.",
+ "best_for": [
+  "connect"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "match-cut",
+  "hard-cut",
+  "continuity"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color shared by the matched circles."
+  },
+  {
+   "name": "label_a",
+   "type": "string",
+   "default": "Start",
+   "description": "Text inside the outgoing button."
+  },
+  {
+   "name": "label_b",
+   "type": "string",
+   "default": "Done",
+   "description": "Result text revealed after the cut."
+  }
+ ],
+ "entry": "design.html",
+ "component": "match-cut.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: match-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

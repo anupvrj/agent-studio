@@ -1,0 +1,33 @@
+{
+ "id": "v-orbit-card",
+ "name": "Orbit Card (vertical)",
+ "source": "vertical",
+ "category": "3d",
+ "description": "A single feature card orbits a dot sphere on approved Blender camera motion.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 10,
+ "tags": [
+  "3d-motion",
+  "cards",
+  "feature-reveal",
+  "dots",
+  "orbit",
+  "blender-motion",
+  "sphere"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-orbit-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-orbit-card",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 4
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hf-arc-motion-path",
+ "name": "Arc Motion Path",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A GSAP MotionPath primitive that flies a callout along a curved arc with autorotation.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "motionpath",
+  "gsap-plugin",
+  "hyperframes-native"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "arc-motion-path.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: arc-motion-path",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

@@ -1,0 +1,41 @@
+<!-- browser-count-card: a browser card with a tab title and a header photo; skeleton rows load, then a big number counts up
+     from 0 with its label, and a small tag lands. Source: resume reel s11/s13 "0 visitors -> 1,200 visitors". -->
+<style>
+/* Warm paper kit (resume reel. The compiler scopes it to the clip. */
+#{{sid}}{--bg:var(--c-bg);--ink:var(--c-ink);--accent:var(--c-accent);--accent-text:var(--c-accent-text,color-mix(in srgb,var(--c-accent) 80%,#000));--marker:var(--c-mark);--marker-grey:color-mix(in srgb,var(--c-muted) 35%,var(--c-bg));--grey:var(--c-muted);--terra:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 88%,#fff),color-mix(in srgb,var(--c-accent) 92%,#000));--stone:linear-gradient(color-mix(in srgb,var(--c-muted) 25%,var(--c-bg)),color-mix(in srgb,var(--c-muted) 42%,var(--c-bg)));background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.a{color:var(--accent-text)}
+.title{text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+.panel{border-radius:56px;overflow:hidden}
+.paper-window{border-radius:56px;overflow:hidden;box-shadow:0 34px 80px rgba(60,45,30,.24)}
+.window-shade{position:absolute;inset:0;border-radius:56px;box-shadow:inset 0 0 90px rgba(60,45,30,.15)}
+.card{background:var(--c-card);border-radius:40px;box-shadow:0 30px 70px rgba(60,45,30,.2),0 3px 10px rgba(60,45,30,.08)}
+.lab{font:800 42px/1 var(--font-head);letter-spacing:-.01em;white-space:nowrap}.lab span{font-weight:600}
+.tag{display:inline-block;background:var(--c-card);border-radius:34px;padding:20px 30px;box-shadow:0 14px 34px rgba(60,45,30,.22)}
+.stamp{padding:20px 40px;border:8px solid var(--ink);border-radius:18px;background:#FFFFFFEE;font:800 112px/1.02 var(--font-head);letter-spacing:-.03em;text-align:center;box-shadow:0 20px 50px rgba(60,45,30,.25);white-space:nowrap}
+.hl{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 60%/100% 82%;padding:0 3px;margin:0 -3px;border-radius:4px}
+.draw{fill:none;stroke:var(--accent-text);stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:110}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer" data-name="browser-card" style="left:70px;top:290px;width:940px;height:990px"><div class="in card" id="{{sid}}-card" style="border-radius:48px;overflow:hidden"><div style="height:96px;background:color-mix(in srgb,var(--c-bg) 70%,#e8e4d6);display:flex;align-items:center;gap:14px;padding:0 36px"><i style="width:22px;height:22px;border-radius:50%;background:#CFCBBE"></i><i style="width:22px;height:22px;border-radius:50%;background:#CFCBBE"></i><i style="width:22px;height:22px;border-radius:50%;background:#CFCBBE"></i><div style="margin-left:22px;flex:1;height:60px;border-radius:30px;background:#fff;font:600 40px/60px var(--font-body);color:var(--grey);padding:0 26px;white-space:nowrap;overflow:hidden">{{tab}}</div></div>
+<div style="position:absolute;left:0;top:96px;width:940px;height:430px;overflow:hidden"><img id="{{sid}}-photo" src="{{image}}" alt="" style="position:absolute;width:1000px;left:-30px;top:-120px;filter:{{#grey_photo}}grayscale(1) brightness(.8){{/grey_photo}}{{^grey_photo}}none{{/grey_photo}}"></div>
+<div id="{{sid}}-skel" style="position:absolute;left:160px;top:590px;width:620px;height:280px"><div class="skel" style="width:420px;height:130px;border-radius:18px;background:#E9E5D8;margin:0 auto 30px"></div><div class="skel" style="width:620px;height:44px;border-radius:18px;background:#E9E5D8;margin:0 auto 30px"></div><div class="skel" style="width:300px;height:44px;border-radius:18px;background:#E9E5D8;margin:0 auto 30px"></div></div>
+<div id="{{sid}}-num" style="position:absolute;left:0;top:560px;width:940px;height:290px;text-align:center;font:800 {{number_px}}px/1 var(--font-head);letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--accent-text)">{{value_text}}</div>
+<div id="{{sid}}-word" style="position:absolute;left:0;top:860px;width:940px;height:64px;text-align:center;font:800 64px/1 var(--font-head);letter-spacing:-.03em">{{label}}</div>
+</div></div>
+{{#tag}}<div class="layer" data-name="tag" style="left:790px;top:1224px;width:240px;height:82px;transform:rotate(-3deg)"><div class="in" id="{{sid}}-tag"><div class="tag"><div class="lab" style="color:var(--grey)">{{tag}}</div></div></div></div>{{/tag}}
+</div></div>
+<script>
+const CNT = Math.min(D - 0.6, {{count_at}});
+tl.fromTo("#{{sid}}-cam",{scale:1},{scale:1.03,transformOrigin:"50% 45%",duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-card",{y:12,scale:0.92,opacity:0},{y:0,scale:1,opacity:1,duration:0.5,ease:"expo.out",immediateRender:true},T(0));
+tl.fromTo("#{{sid}}-skel .skel",{scaleX:0},{scaleX:1,transformOrigin:"0% 50%",duration:0.4,ease:"power2.out",stagger:0.1,immediateRender:true},T(0.27));
+tl.to("#{{sid}}-skel .skel",{opacity:0.45,duration:0.3,ease:"sine.inOut",repeat:Math.max(0, Math.floor((CNT - 0.9) / 0.3) - 1),yoyo:true},T(0.87));
+tl.to("#{{sid}}-skel",{opacity:0,duration:0.13,ease:"power2.in"},T(CNT - 0.15));
+tl.fromTo("#{{sid}}-num",{opacity:0},{opacity:1,duration:0.2,ease:"power2.out",immediateRender:true},T(CNT));
+tl.fromTo(counter("#{{sid}}-num"),{v:{{from}}},{v:{{value}},duration:{{count_seconds}},ease:"expo.out",immediateRender:true},T(CNT));
+tl.fromTo("#{{sid}}-word",{opacity:0},{opacity:1,duration:0.3,ease:"power2.out",immediateRender:true},T(CNT + 0.2));
+tl.fromTo("#{{sid}}-photo",{filter:"grayscale(1) brightness(.8)"},{filter:"grayscale(0) brightness(1)",duration:0.6,ease:"power2.inOut",immediateRender:false},T(CNT));
+{{#tag}}tl.fromTo("#{{sid}}-tag",{opacity:0},{opacity:1,duration:0.3,ease:"power2.out",immediateRender:true},T(CNT));{{/tag}}
+tl.fromTo("#{{sid}}-num",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",repeat:1,yoyo:true,immediateRender:false},T(CNT + {{count_seconds}}));
+</script>

@@ -1,0 +1,61 @@
+{
+ "id": "hf-notification-pileup",
+ "name": "Notification Pileup",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "Mobile notification cards arrive faster and faster, each new alert pushing the existing stack downward into a dense, anxious tower.",
+ "best_for": [
+  "agitate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "notification",
+  "mobile",
+  "ui-props",
+  "overload",
+  "pileup",
+  "loop",
+  "agitate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "count",
+   "type": "number",
+   "default": 7,
+   "min": 4,
+   "max": 10,
+   "description": "Number of notification cards in the final pile."
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "default": 1,
+   "min": 0.5,
+   "max": 2,
+   "description": "Pacing multiplier for the accelerating notification arrivals."
+  },
+  {
+   "name": "showBadges",
+   "type": "enum",
+   "default": "yes",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "description": "Show or hide unread count badges on the notification cards."
+  }
+ ],
+ "entry": "design.html",
+ "component": "notification-pileup.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: notification-pileup",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

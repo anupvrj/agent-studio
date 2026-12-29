@@ -1,0 +1,27 @@
+{
+ "id": "hf-mk-progress-stat",
+ "name": "Count-Up Stat Card",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Big-numeral statistic with count-up, label, thin progress track filling to value/max, and caption; light and dark schemes",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "data-viz",
+  "stat",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-progress-stat",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

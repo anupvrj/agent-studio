@@ -1,0 +1,85 @@
+{
+ "id": "hf-halftone-dissolve",
+ "name": "Halftone Dissolve",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Scene A dissolves into scene B through a growing halftone dot field: accent ink dots pop onto a fixed grid smallest-first, each opens into a window onto B, until the windows merge and B fully replaces A.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "texture",
+  "halftone",
+  "dissolve"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "dot_size",
+   "type": "enum",
+   "default": "medium",
+   "options": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "description": "Grid pitch for the halftone field."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "ltr",
+   "options": [
+    "ltr",
+    "center",
+    "noise"
+   ],
+   "description": "Threshold ordering: ltr sweeps left to right, center grows from the middle, noise scatters."
+  },
+  {
+   "name": "dissolve_at",
+   "type": "number",
+   "default": 1.1,
+   "min": 0.2,
+   "max": 10,
+   "description": "Seconds from mount start when the dissolve begins."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Ink dot color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: scene B holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "halftone-dissolve.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: halftone-dissolve",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

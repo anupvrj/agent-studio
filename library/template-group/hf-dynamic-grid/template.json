@@ -1,0 +1,65 @@
+{
+ "id": "hf-dynamic-grid",
+ "name": "Dynamic Grid",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A responsive animated grid background driven by CSS variables for SaaS, code, and data scenes",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "video-primitive",
+  "motion-primitive",
+  "background",
+  "grid",
+  "ui"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "fine",
+    "standard",
+    "coarse"
+   ],
+   "description": "Cell size of the grid: fine reads as graph paper, coarse as a few large panels."
+  },
+  {
+   "name": "weight",
+   "type": "enum",
+   "default": "hairline",
+   "options": [
+    "hairline",
+    "standard",
+    "bold"
+   ],
+   "description": "Thickness of the grid lines, from a hairline rule to a bold structural grid."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "neutral",
+   "options": [
+    "neutral",
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Line colour: neutral is the translucent white the original ships with, and the accents ride --brand, --accent and --accent-2."
+  }
+ ],
+ "entry": "design.html",
+ "component": "dynamic-grid.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: dynamic-grid",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

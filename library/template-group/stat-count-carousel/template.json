@@ -1,0 +1,94 @@
+{
+ "id": "stat-count-carousel",
+ "name": "Stat count + card carousel",
+ "source": "our-library",
+ "category": "stat",
+ "description": "Light accent-tinted room. A huge accent number counts up from 0 (expo-out, 0.45 s), a name chip with an icon pops under it, then 6 real screenshot cards fly in from both sides onto a 3D arc.",
+ "best_for": [
+  "one big number with proof ('12,000+ components')",
+  "size of a library, users, stars",
+  "'over N...' lines"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.5,
+ "duration_range": {
+  "min": 1.8,
+  "max": 4,
+  "default": 2.5
+ },
+ "theme": "default",
+ "tags": [
+  "stat"
+ ],
+ "params": [
+  {
+   "name": "value",
+   "type": "number",
+   "default": 12000,
+   "description": "the number the counter ends on"
+  },
+  {
+   "name": "value_text",
+   "type": "text",
+   "max_chars": 7,
+   "default": "12,000",
+   "description": "the end value as written (separators kept)"
+  },
+  {
+   "name": "prefix",
+   "type": "text",
+   "max_chars": 2,
+   "default": ""
+  },
+  {
+   "name": "suffix",
+   "type": "text",
+   "max_chars": 3,
+   "default": "+"
+  },
+  {
+   "name": "count_seconds",
+   "type": "number",
+   "default": 0.45
+  },
+  {
+   "name": "label",
+   "type": "text",
+   "max_chars": 16,
+   "default": "UI Kit"
+  },
+  {
+   "name": "label_icon",
+   "type": "image",
+   "default": "assets/logo-ui-kit.png"
+  },
+  {
+   "name": "cards",
+   "type": "list",
+   "max_items": 6,
+   "default": [
+    "assets/page-ui-kit-long.png",
+    "assets/page-ui-kit.png"
+   ],
+   "description": "1-6 screenshots (urls); cycled to fill 6 slots"
+  }
+ ],
+ "layers": [
+  "background",
+  "card-1..card-6",
+  "number",
+  "name-chip"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "stat-count-carousel",
+ "origin": "library/templates/stat-count-carousel",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s20",
+  "note": "number-carousel"
+ },
+ "poster": 6
+}

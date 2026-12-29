@@ -1,0 +1,56 @@
+{
+ "id": "hf-cursor-drag-drop",
+ "name": "Drag and Drop Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A cursor grabs a task card, lifts and tilts it into its motion, carries it in lockstep to an empty column, drops it with a small settle, and the list closes the gap behind it.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.6,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "drag",
+  "drop",
+  "kanban",
+  "product-demo"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "card_label",
+   "type": "string",
+   "default": "Fix checkout validation",
+   "description": "Dragged card"
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#0a84ff",
+   "description": "Accent"
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Board tone"
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-drag-drop.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-drag-drop",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

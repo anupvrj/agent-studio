@@ -1,0 +1,143 @@
+{
+ "id": "hf-notification-cascade",
+ "name": "Notification Cascade (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "mock-ui",
+ "description": "Phone notifications land one after another and stack up the screen, each banner pushing the pile down as it arrives, before the whole stack lifts away into a closing card Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "many notifications piling up",
+  "overwhelm / social proof"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 8,
+ "duration_range": {
+  "min": 2,
+  "max": 14,
+  "default": 8
+ },
+ "theme": "default",
+ "tags": [
+  "mock-ui",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 26,
+   "default": "Notification Cascade"
+  },
+  {
+   "name": "text",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Show less"
+  },
+  {
+   "name": "nc_title",
+   "type": "text",
+   "max_chars": 13,
+   "default": "New render"
+  },
+  {
+   "name": "nc_subtitle",
+   "type": "text",
+   "max_chars": 29,
+   "default": "Launch video is ready."
+  },
+  {
+   "name": "nc_now",
+   "type": "text",
+   "max_chars": 12,
+   "default": "NOW"
+  },
+  {
+   "name": "nc_credit",
+   "type": "text",
+   "max_chars": 15,
+   "default": "HyperFrames"
+  },
+  {
+   "name": "nc_subtitle_2",
+   "type": "text",
+   "max_chars": 24,
+   "default": "All checks passed."
+  },
+  {
+   "name": "nc_subtitle_3",
+   "type": "text",
+   "max_chars": 29,
+   "default": "4K render done in 92s."
+  },
+  {
+   "name": "nc_subtitle_4",
+   "type": "text",
+   "max_chars": 33,
+   "default": "Published to the catalog."
+  },
+  {
+   "name": "nc_ec_top",
+   "type": "text",
+   "max_chars": 13,
+   "default": "SHIP VIDEO"
+  },
+  {
+   "name": "nc_ec_accent",
+   "type": "text",
+   "max_chars": 12,
+   "default": "FROM HTML"
+  },
+  {
+   "name": "nc_ec_footer",
+   "type": "text",
+   "max_chars": 29,
+   "default": "hyperframes.heygen.com"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/desk-backdrop.jpg"
+  },
+  {
+   "name": "image2",
+   "type": "image",
+   "default": "assets/hyperframes-logo-white.svg"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "notification-cascade (sub-composition: open compositions/<scene>-notification-cascade.html to edit its layers)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-notification-cascade",
+ "origin": "library/templates/hf-notification-cascade",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "notification-cascade",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 3
+}

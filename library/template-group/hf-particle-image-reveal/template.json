@@ -1,0 +1,77 @@
+{
+ "id": "hf-particle-image-reveal",
+ "name": "Particle Image Reveal",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "A seeded deterministic particle field converges and settles while a slotted image reveals beneath it, the trail thinning until the image holds clean.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "intros-reveals",
+  "particles",
+  "reveal",
+  "canvas",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "med",
+   "options": [
+    "low",
+    "med",
+    "high"
+   ],
+   "description": "Particle count for the converging field."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "ltr",
+   "options": [
+    "ltr",
+    "center"
+   ],
+   "description": "ltr sweeps the reveal left to right; center opens an iris from the middle outward."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Particle and monogram color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the revealed image holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "particle-image-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: particle-image-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

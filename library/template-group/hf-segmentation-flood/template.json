@@ -1,0 +1,79 @@
+{
+ "id": "hf-segmentation-flood",
+ "name": "Segmentation Flood",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Machine-vision read of a slotted subject: translucent accent segmentation masks flood on in quantized scanline steps, each region gets a thin bracket and mono label chip, a deterministic 2-frame HUD flicker rides the pass, then the labeled read settles clean.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "ai",
+  "hud",
+  "canvas",
+  "deterministic",
+  "experiment"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "regions",
+   "type": "string",
+   "default": "Figure, Signal, Ground",
+   "description": "Comma-separated region labels; 2 to 4 are used, one translucent mask + bracket + mono chip each."
+  },
+  {
+   "name": "flood_at",
+   "type": "number",
+   "default": 0.8,
+   "description": "Seconds from mount start when the segmentation pass begins. Clamped so the pass and any exit stay inside the clip."
+  },
+  {
+   "name": "flicker",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Deterministic 2-frame HUD luminance toggle riding the flood pass."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Mask, bracket, and chip color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the labeled read holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "segmentation-flood.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: segmentation-flood",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

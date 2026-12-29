@@ -1,0 +1,121 @@
+{
+ "id": "hf-flowchart-vertical",
+ "name": "Flowchart Vertical (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "diagram",
+ "description": "Portrait animated decision tree with SVG connectors, sticky-note nodes, cursor interaction, and typing correction Made for 1440x2560; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a vertical flowchart of steps",
+  "a decision path"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 7,
+ "duration_range": {
+  "min": 2,
+  "max": 12,
+  "default": 7
+ },
+ "theme": "default",
+ "tags": [
+  "diagram",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "title",
+   "type": "text",
+   "max_chars": 24,
+   "default": "Flowchart Vertical"
+  },
+  {
+   "name": "label_yes",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Yes"
+  },
+  {
+   "name": "label_not_sure",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Not sure"
+  },
+  {
+   "name": "node_root",
+   "type": "text",
+   "max_chars": 30,
+   "default": "Should I learn to code?"
+  },
+  {
+   "name": "python_text",
+   "type": "text",
+   "max_chars": 23,
+   "default": "Start with Pythom"
+  },
+  {
+   "name": "node_nocode",
+   "type": "text",
+   "max_chars": 23,
+   "default": "Try no-code first"
+  },
+  {
+   "name": "node_website",
+   "type": "text",
+   "max_chars": 32,
+   "default": "Build a personal website"
+  },
+  {
+   "name": "node_course",
+   "type": "text",
+   "max_chars": 32,
+   "default": "Take a free intro course"
+  },
+  {
+   "name": "cursor_tag",
+   "type": "text",
+   "max_chars": 12,
+   "default": "You"
+  },
+  {
+   "name": "emoji_thumb",
+   "type": "text",
+   "max_chars": 12,
+   "default": "👍"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "flowchart-vertical (sub-composition: open compositions/<scene>-flowchart-vertical.html to edit its layers)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-flowchart-vertical",
+ "origin": "library/templates/hf-flowchart-vertical",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "flowchart-vertical",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 2
+}

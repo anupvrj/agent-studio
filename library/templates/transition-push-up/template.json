@@ -1,0 +1,11 @@
+{
+ "id": "transition-push-up", "name": "Push up", "category": "transition",
+ "description": "The outgoing scene is pushed up and out of frame while the next one rises from below (the resume reel's panel exits, as a scene-wide move).",
+ "best_for": ["next step in a sequence", "scrolling to more of the same thing", "panels and cards"],
+ "duration": {"min": 0.15, "max": 0.5, "default": 0.3},
+ "key_moment": 1.58, "theme": "default",
+ "usage": "set a scene's transition_in and/or the previous scene's transition_out to \"push-up\" (both sides for the full effect)",
+ "props": {},
+ "layers": [],
+ "source": {"run": "a reel made with the Studio", "scene": "s01", "note": "panels drop out with y +1400 power2.in"}
+}

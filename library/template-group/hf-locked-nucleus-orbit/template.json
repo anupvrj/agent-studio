@@ -1,0 +1,59 @@
+{
+ "id": "hf-locked-nucleus-orbit",
+ "name": "Locked Nucleus Orbit",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "A fixed center nucleus anchors deterministic satellite orbits that settle into a composed lockup.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "intro",
+  "reveal",
+  "orbit",
+  "lockup",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label",
+   "type": "string",
+   "default": "core",
+   "description": "Text displayed inside the fixed center nucleus."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the nucleus, rings, and satellite markers."
+  },
+  {
+   "name": "satellites",
+   "type": "number",
+   "default": 4,
+   "min": 3,
+   "max": 6,
+   "description": "Number of orbiting copy chips."
+  }
+ ],
+ "entry": "design.html",
+ "component": "locked-nucleus-orbit.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: locked-nucleus-orbit",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

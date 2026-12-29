@@ -1,0 +1,76 @@
+{
+ "id": "hf-oversized-cursor",
+ "name": "Oversized Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "The look-here pointer for a video: the macOS arrow at 3.5x its normal size lands its tip on one control, clicks it on, settles just below it so the result stays in view, then exits off-screen",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.6,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "actor",
+  "pointer",
+  "interaction"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "cursor_variant",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Cursor fill"
+  },
+  {
+   "name": "target_x",
+   "type": "number",
+   "default": 55,
+   "min": 15,
+   "max": 85,
+   "description": "Target X"
+  },
+  {
+   "name": "target_y",
+   "type": "number",
+   "default": 55,
+   "min": 15,
+   "max": 85,
+   "description": "Target Y"
+  },
+  {
+   "name": "click_label",
+   "type": "string",
+   "default": "Generate",
+   "description": "Click label"
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional whole-stage departure. Default none: the ignited target stays until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "oversized-cursor.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: oversized-cursor",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

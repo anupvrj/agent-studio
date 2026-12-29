@@ -1,0 +1,55 @@
+{
+ "id": "hf-wordmark-tiles",
+ "name": "Wordmark Tiles",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A wordmark resolves from deterministic color noise into correctly cropped glyph tiles through a spatially modulated GSAP wave.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6.5,
+ "tags": [
+  "typography",
+  "wordmark",
+  "tiles",
+  "raster",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "LAUNCH",
+   "description": "Text resolved by the tile wave."
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "default": 12,
+   "min": 8,
+   "max": 14,
+   "description": "Number of columns in the wordmark tile grid."
+  },
+  {
+   "name": "waveStagger",
+   "type": "number",
+   "default": 40,
+   "min": 15,
+   "max": 50,
+   "description": "Delay between tile reveals in spatial wave order."
+  }
+ ],
+ "entry": "design.html",
+ "component": "wordmark-tiles.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: wordmark-tiles",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

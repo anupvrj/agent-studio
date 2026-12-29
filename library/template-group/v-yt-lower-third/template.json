@@ -1,0 +1,29 @@
+{
+ "id": "v-yt-lower-third",
+ "name": "YouTube Lower Third (vertical)",
+ "source": "vertical",
+ "category": "lower-third",
+ "description": "Animated YouTube subscribe lower third with avatar and channel info",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4.5,
+ "tags": [
+  "social",
+  "overlay",
+  "youtube"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-yt-lower-third",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-yt-lower-third",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 3
+}

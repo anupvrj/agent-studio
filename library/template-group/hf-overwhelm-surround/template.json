@@ -1,0 +1,55 @@
+{
+ "id": "hf-overwhelm-surround",
+ "name": "Overwhelm Surround",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "Tasks, tabs, pings, and notification bubbles accelerate inward around a calm central subject, turning overload into visible spatial pressure.",
+ "best_for": [
+  "agitate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "effects",
+  "agitate",
+  "overwhelm",
+  "pressure",
+  "notifications"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "count",
+   "type": "number",
+   "default": 16,
+   "min": 8,
+   "max": 24,
+   "description": "Number of tasks and notifications crowding the center."
+  },
+  {
+   "name": "centerLabel",
+   "type": "string",
+   "default": "You",
+   "description": "Text inside the calm central subject. Blank hides the text."
+  },
+  {
+   "name": "intensity",
+   "type": "number",
+   "default": 1,
+   "min": 0.5,
+   "max": 2,
+   "description": "How tightly and quickly the chips crowd the center."
+  }
+ ],
+ "entry": "design.html",
+ "component": "overwhelm-surround.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: overwhelm-surround",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

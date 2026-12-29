@@ -1,0 +1,83 @@
+{
+ "id": "hf-cursor-annotate",
+ "name": "Annotate Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A marker pen glides onto the frame and hand-draws a loose loop, an underline, or an arrow around a region, the ink laid exactly under its nib, then lifts and leaves.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.3,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "pen",
+  "annotation",
+  "draw-on",
+  "highlight"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "shape",
+   "type": "enum",
+   "default": "circle",
+   "options": [
+    "circle",
+    "underline",
+    "arrow"
+   ],
+   "description": "Mark"
+  },
+  {
+   "name": "color",
+   "type": "color",
+   "default": "#f43f5e",
+   "description": "Ink"
+  },
+  {
+   "name": "target_x",
+   "type": "number",
+   "default": 40,
+   "min": 0,
+   "max": 95,
+   "description": "Region left"
+  },
+  {
+   "name": "target_y",
+   "type": "number",
+   "default": 38,
+   "min": 0,
+   "max": 95,
+   "description": "Region top"
+  },
+  {
+   "name": "target_w",
+   "type": "number",
+   "default": 20,
+   "min": 2,
+   "max": 90,
+   "description": "Region width"
+  },
+  {
+   "name": "target_h",
+   "type": "number",
+   "default": 16,
+   "min": 2,
+   "max": 90,
+   "description": "Region height"
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-annotate.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-annotate",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

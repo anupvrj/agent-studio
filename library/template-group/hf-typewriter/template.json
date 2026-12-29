@@ -1,0 +1,57 @@
+{
+ "id": "hf-typewriter",
+ "name": "Typewriter",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Character-by-character text reveal with a deterministic blinking cursor.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "hyperframes add typewriter",
+   "description": "Line that types itself out character by character."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Colour of the text and the caret: ink for light frames, paper for dark ones, accent rides --brand."
+  },
+  {
+   "name": "caret",
+   "type": "enum",
+   "default": "line",
+   "options": [
+    "line",
+    "block",
+    "none"
+   ],
+   "description": "Caret shape: a thin rule, a terminal-style block, or no caret at all."
+  }
+ ],
+ "entry": "design.html",
+ "component": "typewriter.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: typewriter",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

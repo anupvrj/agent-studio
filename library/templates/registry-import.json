@@ -1,0 +1,2303 @@
+{
+ "updated": "2026-12-20",
+ "registry_version": "0.10.56",
+ "registry": {
+  "total": 452,
+  "blocks": 213,
+  "components": 239,
+  "blocks_9x16": 12
+ },
+ "imported": [
+  {
+   "id": "hf-instagram-follow",
+   "registry": "instagram-follow",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-tiktok-follow",
+   "registry": "tiktok-follow",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-spotify-card",
+   "registry": "spotify-card",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-ai-chat-reveal",
+   "registry": "ai-chat-reveal",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-chatgpt-exchange",
+   "registry": "chatgpt-exchange",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-claude-exchange",
+   "registry": "claude-exchange",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-message-thread-reveal",
+   "registry": "message-thread-reveal",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-notes-reveal",
+   "registry": "notes-reveal",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-notification-cascade",
+   "registry": "notification-cascade",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-share-sheet-carousel",
+   "registry": "share-sheet-carousel",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-slack-notification-ad",
+   "registry": "slack-notification-ad",
+   "type": "block",
+   "size": "1080x1920",
+   "fit": "full"
+  },
+  {
+   "id": "hf-ai-answer-rank",
+   "registry": "ai-answer-rank",
+   "type": "block",
+   "size": "1080x1080",
+   "fit": "safe"
+  },
+  {
+   "id": "hf-week-in-merges",
+   "registry": "week-in-merges",
+   "type": "block",
+   "size": "1080x1350",
+   "fit": "safe"
+  },
+  {
+   "id": "hf-flowchart-vertical",
+   "registry": "flowchart-vertical",
+   "type": "block",
+   "size": "1440x2560",
+   "fit": "safe"
+  },
+  {
+   "id": "hf-caption-highlight",
+   "registry": "caption-highlight",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-clip-wipe",
+   "registry": "caption-clip-wipe",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-glitch-rgb",
+   "registry": "caption-glitch-rgb",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-kinetic-slam",
+   "registry": "caption-kinetic-slam",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-matrix-decode",
+   "registry": "caption-matrix-decode",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-neon-accent",
+   "registry": "caption-neon-accent",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-neon-glow",
+   "registry": "caption-neon-glow",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-particle-burst",
+   "registry": "caption-particle-burst",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-pill-karaoke",
+   "registry": "caption-pill-karaoke",
+   "type": "caption component"
+  },
+  {
+   "id": "hf-caption-weight-shift",
+   "registry": "caption-weight-shift",
+   "type": "caption component"
+  }
+ ],
+ "imported_count": 24,
+ "skipped": [
+  {
+   "name": "app-showcase",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "apple-money-count",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "aurora",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "avatar-match-cut",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "bar-chart-race",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "beat-freeze-cut",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "blob",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "blue-sweater-intro-video",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "camcorder-hud",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "camera-dolly-zoom",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "canopy-part-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-circle-1",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-circle-2",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-circle-3",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-circle-4",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-circle-5",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-orbit-1",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-orbit-2",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-orbit-3",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-orbit-4",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-orbit-5",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-path-1",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-path-2",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-path-3",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-path-4",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-path-5",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-text-circle-1",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-text-circle-2",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-text-circle-3",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-text-circle-4",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-text-circle-5",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-vision-1",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-vision-2",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-vision-3",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-vision-4",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "carousel-vision-5",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "chromatic-radial-split",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "chrome-orb",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "cinemagraph",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "cinematic-zoom",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-3d-extrude",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-diff",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-highlight",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-morph",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-particle-assemble",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-scroll",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-shader-dissolve",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-slice-hero",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-snippet-apple-terminal-pro",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-snippet-dark-2026",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-snippet-dark-modern",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "code-typing",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "color-wheel",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "converge-to-mark",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "cosmic-orb",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "cross-warp-morph",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "cuboid-carousel",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "data-chart",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "domain-warp-dissolve",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "editorial-flash-overlay",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "exploded-stack",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "extruded-logo",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "falling-lines",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "flash-through-white",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "flowchart",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "flowing-gradient",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "fractal-noise",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "freeze-frame-dressing",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "frost",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "frost-sequence-camera-orbit",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "gabor-noise",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "gallery-tunnel",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "glass-hero",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "glass-shard-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "glitch",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "godrays",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "goo",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "gooey-split",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "gravitational-lens",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "halftone-field",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "heatmap",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "heygen-avatar-promo-card",
+   "type": "block",
+   "reason": "a HeyGen product ad with HeyGen avatar clips; not reusable for our reels"
+  },
+  {
+   "name": "hologram",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "holographic",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "hw-frame",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-path-text",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-pipeline",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-scribble-transition",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-text-cloud",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "hw-write-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "ios26-liquid-glass",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "lens-flare",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "light-edge",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "light-leak",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "liquid-glass-notification",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "liquid-glass-widgets",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "liquid-metal",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "logo-outro",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lottie-character-walk",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lower-third-bild",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-accent-underline",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-bold-block",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-clean-bar",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-color-block",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-dark-card",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-kicker-name",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-mask-reveal",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-neon-border",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-side-rule",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-soft-pill",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "lt-stack-bars",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "macos-notification",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "macos-tahoe-liquid-glass",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "marble",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "mark-to-wordmark",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mesh-gradient",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "mk-background",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-callout-highlight",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-clone-wall-transition",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-line-graph",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-placeholder-grid",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-progress-stat",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "mk-specs-list",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "nebula",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "news-ticker",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "north-korea-locked-down",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "nyc-paris-flight",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "obsidian",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "orbit-card",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "organic-light-leak-overlay",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "oscilloscope-trace",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "plasma",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "plastic",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "prism",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "product-turntable",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "rack-focus",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "reddit-post",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "ridged-burn",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "ripple-waves",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "ripples",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "sdf-iris",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "sine-wave",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "snow",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "spain-map",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "spiral",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "spiral-galaxy",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "split-flap-board",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "starfield",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "strands",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "stripes",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "sun-burst",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "swirl",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "swirl-vortex",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "thermal-distortion",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "thin-film",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "thread-message-stack",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-3d",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-blur",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-cover",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-destruction",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-dissolve",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-distortion",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-grid",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-light",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-mechanical",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-other",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-push",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-radial",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "transitions-scale",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "ui-3d-reveal",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "us-map",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "us-map-bubble",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "us-map-flow",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "us-map-hex",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-anamorphic-flare",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-iphone-device",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-liquid-background",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-liquid-glass",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-magnetic",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-portal",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-shatter",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "vfx-text-cursor",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "voronoi",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "vpn-youtube-spot",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "water",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "waveform",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "weight-wave",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "whip-pan",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "wireframe-portal-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "world-map",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "worley-noise",
+   "type": "block",
+   "reason": "WebGPU shader: renders only with a WebGPU-capable headless browser, and is a 16:9 showcase"
+  },
+  {
+   "name": "x-post",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-comment-card",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-lcd-background",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-logo-intro",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-lower-third",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-prism-title",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "yt-vertical-fill",
+   "type": "block",
+   "reason": "1920x1080 landscape layout (would need a redesign for 9:16)"
+  },
+  {
+   "name": "agent-cursor",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "animated-bar-chart",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "arc-motion-path",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "ascii-render-pass",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "ascii-trail-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "aurora-drift",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "avatar-cloud",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "avatar-group-hover",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "badge-pop",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "beat-accent",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "beat-pulse-background",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "beat-timeline",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "before-after-wipe",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "blur-in",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "blur-out-up",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "bottom-up-letters",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "browser-device-stage",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "camera-rig-depth-stack",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "camera-scan-gate",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "camera-shake",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "caption-blend-difference",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "caption-camera-follow",
+   "type": "component",
+   "reason": "its word list has no timings (it paces words itself), so it cannot follow our voice-over"
+  },
+  {
+   "name": "caption-editorial-emphasis",
+   "type": "component",
+   "reason": "layout is hand-built for its demo sentence (BLOCKS), so it cannot take our words"
+  },
+  {
+   "name": "caption-emoji-pop",
+   "type": "component",
+   "reason": "needs colour-emoji system fonts that a cloud render does not have (HyperFrames check fails)"
+  },
+  {
+   "name": "caption-gradient-fill",
+   "type": "component",
+   "reason": "rendered blank after the 1920x1080 to 1080x1920 conversion (snapshot test at 1.2 s and 2.2 s)"
+  },
+  {
+   "name": "caption-parallax-layers",
+   "type": "component",
+   "reason": "layout is hand-built for its demo sentence (BLOCKS), so it cannot take our words"
+  },
+  {
+   "name": "caption-texture",
+   "type": "component",
+   "reason": "rendered blank after the 1920x1080 to 1080x1920 conversion (its luminance mask does not resize)"
+  },
+  {
+   "name": "card-resize",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "caret-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "char-slam-explode",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "chart-story",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "chat-message",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "chat-thread",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "chromatic-aberration-wipe",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "code-terminal-run",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "colorama-wipe",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "comparison-split",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "confetti",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "conic-progress-ring",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "constellation-hub",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "count-up",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cta-close",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cta-lockup",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-annotate",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-context-menu",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-drag-drop",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-glyph-trail",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-marquee-select",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-text-select",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cursor-zoom-follow",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "curtain-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "cut-the-curve",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "dart-cursor",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "decline-chart",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "device-frame-stage",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "directional-wipe",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "drift-hold",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "dynamic-grid",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "echo-smear",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "echo-trail",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "extended-keyframe",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "facet-morph",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "fade-through",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "filmed-screen",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "focus-blur-resolve",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "focus-rack",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "focus-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "gesture-tap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "gloss-sweep",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "grade-split-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "grain-field",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "grain-overlay",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "grid-card-assemble",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "grid-pixelate-wipe",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "halftone-dissolve",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "headline-slam",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "hw-arrow",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "hw-boil",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "hw-box-label",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "hw-callout-circle",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "hw-underline",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "icon-morph-beat",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "icon-swap",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "ink-bleed-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "inline-highlight",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "input-feedback",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "iris-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "keyframe-scrub-stack",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "kinetic-center-build",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "kinetic-type-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "light-sweep-pass",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "line-by-line-slide",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "line-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "locked-nucleus-orbit",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "logo-brand-close",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "logo-sting",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "logo-wall",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "magnetic-cursor",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "marker-checklist-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "marker-highlight",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "mascot-rig",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "match-cut",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "matrix-decode",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "menu-morph",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "mesh-gradient-bg",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "micro-transitions",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "mk-emphasis-type",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "mk-usage-arc",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "modal-morph",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "morph-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "morph-text",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "motion-blur",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "multi-device-splay",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "multiplayer-cursors",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "native-notification-pop",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "notes-typing",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "notification-pileup",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "notification-stack",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "number-pop-in",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "number-wheel",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "offset-path-traveler",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "onboarding-stepper-flow",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "ordered-dither-pass",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "outline-draw",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "oversized-cursor",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "overwhelm-surround",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "page-slide",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "pan-stations",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "panel-reveal",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "paper-collage-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "parallax-device-dive",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "parallax-unzoom",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "parallax-zoom",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "particle-image-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "particle-text-dissolve",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "pendulum-swing",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "per-word-crossfade",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "per-word-rise",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "perspective-marquee",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "physical-exit",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "press-ripple",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "pull-back-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "pull-to-refresh",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "push-in",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "radial-surround",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "rgb-glitch-text",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "rubber-band-bumper",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "scan-band",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "scramble-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "screen-flow-carousel",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "scroll-camera-story",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "scroll-feed",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "segmentation-flood",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "separator",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "settings-toggle-flow",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "shared-axis-y",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "shared-axis-z",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "sheet-spring-up",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "shimmer-sweep",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "shutter-slam",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "signup-flow",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "skeleton-reveal",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "slit-scan-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "slot-machine-roll",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "social-proof-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "soft-blob-touch",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "soft-blur-in",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "split-tilt-cards",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "spotlight-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "spring-pop",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "spring-stack-shuffle",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "stagger-cascade",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "stagger-lattice",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "staggered-fade-up",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "star-rating-fill",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "state-chip-rail",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "sticky-mock-swap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "stitched-text-draw",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "stop-motion-cadence",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "store-badge-lockup",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "streaming-text",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "strikethrough-replace",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "success-check",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "svg-line-draw-loader",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "svg-mask-reveal",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "svg-stroke-trace",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "swipe-rail",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "tabs-slide-indicator",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "telemetry-hud",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "terminal-simulator",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "testimonial-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "testimonial-proof-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "text-match-cut",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "text-shimmer",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "text-stagger",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "text-state-swap",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "texture-mask-text",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "three-orbiting-cards",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "ticker-takeover",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "tilt-card",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  },
+  {
+   "name": "titlecard-calm",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "titlecard-lockup",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "toggle-flip",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "top-down-letters",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "torn-paper-rip",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "touch-indicator",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "tracing-beam",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "tracking-in",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "trust-strip",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "type-match-cut",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "typed-prompt",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "typewriter",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "typing-indicator",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "ui-focus-zoom",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "variable-axis-type",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "variable-font-flex",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "vector-editor-rig",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "velocity-throw-snap",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "vignette",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "vox-annotate",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "whip-pan-cut",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "whiteboard-ink",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "wordmark-tiles",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes; the scene-builder agent can use it for \"custom\" scenes"
+  },
+  {
+   "name": "x-follow-card",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "yt-camera-move",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "yt-circle-pointer",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "yt-feather-highlight",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "yt-screen-warp",
+   "type": "component",
+   "reason": "a snippet to wire into hand-written scenes (no standalone timeline), so it is used through \"custom\" scenes"
+  },
+  {
+   "name": "zoom-through-transition",
+   "type": "component",
+   "reason": "UI micro-interaction or a scene transition written for 16:9 host code; our 5 transitions cover the reel cuts"
+  }
+ ]
+}

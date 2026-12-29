@@ -1,0 +1,64 @@
+{
+ "id": "hf-claude-exchange",
+ "name": "Claude Exchange (HyperFrames)",
+ "category": "mock-ui",
+ "description": "A portrait Claude-style exchange types a prompt, works through search and reasoning steps, then streams a detailed answer with citations and actions Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a Claude conversation re-enacted",
+  "prompt tips"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 21.4,
+  "default": 13
+ },
+ "key_moment": 10.27,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "claude-exchange",
+  "width": 1080,
+  "height": 1920,
+  "duration": 21.4,
+  "fit": "full"
+ },
+ "props": {
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {},
+ "images": {},
+ "layers": [
+  "background",
+  "claude-exchange (sub-composition: open compositions/<scene>-claude-exchange.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "claude-exchange",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "notes": "Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement."
+}

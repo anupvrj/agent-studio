@@ -1,0 +1,86 @@
+{
+ "id": "hf-testimonial-proof-card",
+ "name": "Testimonial Proof Card",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "A quote card whose testimonial reveals per-line through a soft mask, with an avatar disc (initials default, image slot), mono name and role, an optional company text mark, and one emphasis substring underlined in accent ink after the quote lands.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "proof",
+  "testimonial",
+  "quote",
+  "social-proof",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "quote",
+   "type": "string",
+   "default": "We shipped our launch video in a single afternoon",
+   "description": "The testimonial line. Wraps inside the card; each rendered line reveals through its own mask."
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "default": "Maya Chen",
+   "description": "Attribution name in mono. Also seeds the avatar initials."
+  },
+  {
+   "name": "role",
+   "type": "string",
+   "default": "Head of Product",
+   "description": "Attribution role in muted mono. Empty hides the line."
+  },
+  {
+   "name": "company",
+   "type": "string",
+   "default": "NORTHWIND",
+   "description": "Company mark as wide-tracked mono text at the byline end. Empty hides it."
+  },
+  {
+   "name": "emphasis",
+   "type": "string",
+   "default": "single afternoon",
+   "description": "First case-insensitive substring match in quote, expanded to whole words, gets the accent underline. Empty disables the draw."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Underline and glyph ink from the contract token map."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the card holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "testimonial-proof-card.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: testimonial-proof-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

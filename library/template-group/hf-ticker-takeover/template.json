@@ -1,0 +1,57 @@
+{
+ "id": "hf-ticker-takeover",
+ "name": "Ticker Takeover",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A mono ticker rolls through options, locks on a final word with an accent flash, and promotes it into a full-frame headline.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "ticker",
+  "slot-machine",
+  "headline",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "options",
+   "type": "string",
+   "default": "faster,smarter,together,everywhere",
+   "description": "Comma-separated words shown by the ticker."
+  },
+  {
+   "name": "final_word",
+   "type": "string",
+   "default": "together",
+   "description": "Word the ticker locks on and promotes."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used for the lock flash and promoted word."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ticker-takeover.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ticker-takeover",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

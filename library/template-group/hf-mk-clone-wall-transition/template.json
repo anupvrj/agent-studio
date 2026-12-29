@@ -1,0 +1,27 @@
+{
+ "id": "hf-mk-clone-wall-transition",
+ "name": "Text Clone Wall Transition",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Overlay transition: a tiled word wall covers the frame, inverts via difference blending, and clears — hard-cut the content beneath while covered",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.4,
+ "tags": [
+  "transition",
+  "typography",
+  "wipe"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-clone-wall-transition",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hf-north-korea-locked-down",
+ "name": "North Korea Locked Down",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Realistic map zoom into North Korea with a red scribble circle, locked-down pop-up label, and reddish editorial wash.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "showcase",
+  "map",
+  "annotation",
+  "youtube",
+  "kinetic"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: north-korea-locked-down",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

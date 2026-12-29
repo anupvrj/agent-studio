@@ -1,0 +1,15 @@
+{
+ "id": "payoff-card-flip", "name": "Payoff card flip", "category": "payoff",
+ "description": "Light green room. A muted red 'before' card sits tilted behind; the green payoff card flips over in 3D with a tick badge, a sans line and a big serif key line.",
+ "best_for": ["the payoff / result line", "'you found it first', 'it works'", "after a problem scene"],
+ "duration": {"min": 1.6, "max": 4, "default": 2.5},
+ "key_moment": 2.0, "theme": "default",
+ "props": {
+  "headline": {"type": "text", "max_chars": 10, "default": "You found"},
+  "headline_key": {"type": "text", "max_chars": 8, "default": "it first"},
+  "flip_at": {"type": "number", "default": 0.84, "description": "seconds: the flip (cue word)"}
+ },
+ "layers": ["background", "before-card", "payoff-card (tick, headline, headline-key)"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s30", "note": "alert-flip"}
+}

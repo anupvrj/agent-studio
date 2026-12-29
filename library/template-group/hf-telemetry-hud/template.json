@@ -1,0 +1,75 @@
+{
+ "id": "hf-telemetry-hud",
+ "name": "Telemetry HUD",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Quiet mono debug-HUD readouts frame a slotted subject: corner brackets draw on, label:value lines tick their values on cues, one readout emphasized in accent. The subject never moves; the HUD breathes zero.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "hud",
+  "telemetry",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "readouts",
+   "type": "string",
+   "default": "fps:59.94,latency:11.8 ms,gpu:38%,heap:1.2 GB",
+   "description": "Comma-separated label:value pairs, up to 8. The first colon splits label from value."
+  },
+  {
+   "name": "emphasize",
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 7,
+   "description": "Index of the readout rendered in the accent color. -1 disables."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds relative to mount start; cue N starts readout N value tick. Empty uses the authored rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color of the emphasized readout."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. Frame roots own transitions; none holds the end frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "telemetry-hud.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: telemetry-hud",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

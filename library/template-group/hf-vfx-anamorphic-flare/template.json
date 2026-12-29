@@ -1,0 +1,90 @@
+{
+ "id": "hf-vfx-anamorphic-flare",
+ "name": "Anamorphic Streak Flare",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A drifting field of bright points, each one throwing the long horizontal blue-violet streak a real anamorphic cinema lens produces. Built from the measured filter constants: a 0.3 high-pass, 80 horizontal taps at quarter resolution, a samples/3 gain and a 0x7a8aff tint.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "vfx",
+  "background",
+  "showcase",
+  "optical",
+  "canvas"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "intensity",
+   "type": "number",
+   "default": 5,
+   "min": 0,
+   "max": 20,
+   "description": "Streak intensity"
+  },
+  {
+   "name": "threshold",
+   "type": "number",
+   "default": 0.3,
+   "min": 0,
+   "max": 1,
+   "description": "High-pass threshold"
+  },
+  {
+   "name": "streakLength",
+   "type": "number",
+   "default": 1,
+   "min": 0.1,
+   "max": 6,
+   "description": "Streak length gain"
+  },
+  {
+   "name": "tint",
+   "type": "color",
+   "default": "#7a8aff",
+   "description": "Streak tint"
+  },
+  {
+   "name": "bloomRadius",
+   "type": "number",
+   "default": 0,
+   "min": 0,
+   "max": 80,
+   "description": "Bloom radius"
+  },
+  {
+   "name": "timeScale",
+   "type": "number",
+   "default": 0.5,
+   "min": 0,
+   "max": 3,
+   "description": "Drift rate"
+  },
+  {
+   "name": "emitters",
+   "type": "number",
+   "default": 140,
+   "min": 1,
+   "max": 400,
+   "description": "Emitter count"
+  },
+  {
+   "name": "backdrop",
+   "type": "color",
+   "default": "#04040a",
+   "description": "Backdrop"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vfx-anamorphic-flare",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

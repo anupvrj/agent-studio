@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:Geist;src:url(assets/fonts/Geist-var.ttf);font-weight:100 900}
+
+:root{--c-bg:#FFFFFF;--c-card:#FFFFFF;--c-ink:#16181C;--c-muted:#A4A7AE;--c-accent:#1668D6;--c-accent-dark:#5B9BFF;--c-dark:#08090B;--c-glow:#1B2A44;--c-good:#22A565;--c-bad:#E5484D;--c-mark:#E6C65A;--font-head:Geist;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--shadow:0 15px 39px rgba(24,30,48,.10),0 3px 9px rgba(24,30,48,.06);background:var(--c-bg);color:var(--c-ink);font-family:var(--font-body);font-optical-sizing:none}
+#s01 .grid{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-ink) 5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 0/64.005px 64.005px,linear-gradient(color-mix(in srgb,var(--c-ink) 4.5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 31.5px/64.005px 64.005px}
+#s01 .cam,#s01 .in{position:absolute;left:0;top:0;width:100%;height:100%}
+#s01 .b{position:absolute;display:block}
+#s01 .t{position:absolute;line-height:1;white-space:nowrap}
+#s01 .card{background:var(--c-card);box-shadow:var(--shadow)}
+#s01 .body{border-radius:111px;background:#1b1b1c;box-shadow:0 0 0 2.25px #9a9a9e,0 39px 90px rgba(24,28,40,.20),0 6px 21px rgba(24,28,40,.10)}
+#s01 .screen{border-radius:90px;background:#fff;overflow:hidden}
+#s01 .content{position:absolute;left:0;width:684.75px}
+#s01 .content img,#s01 .content video{display:block;width:100%;height:auto}
+#s01 .ring{border-radius:50%;border:6px solid var(--c-accent);background:color-mix(in srgb,var(--c-accent) 18%,transparent);width:100%;height:100%}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="2.6">
+<!-- s01 | template phone-frame |  -->
+<div id="s01" class="clip shot tpl-phone-frame" data-name="s01 phone-frame" data-track-kind="graphics" data-start="0" data-duration="2.6" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer grid" data-name="background"></div>
+<div class="cam" id="s01-cam">
+<div class="layer" data-name="iphone" style="left:236.805px;top:490px;width:606.39px;height:1255.83px;"><div id="s01-iphone" class="in"><div style="position:absolute;left:0px;top:0px;transform:scale(0.82);transform-origin:0 0;">
+<div class="b" style="left:0px;top:259.5px;width:6px;height:39px;background:#1b1b1c;border-radius:3px"></div>
+<div class="b" style="left:0px;top:391.5px;width:6px;height:129px;background:#1b1b1c;border-radius:3px"></div>
+<div class="b" style="left:0px;top:544.5px;width:6px;height:129px;background:#1b1b1c;border-radius:3px"></div>
+<div class="b" style="left:733.5px;top:445.5px;width:6px;height:213px;background:#1b1b1c;border-radius:3px"></div>
+<div data-layout-allow-occlusion class="b body" style="left:5.25px;top:0px;width:729px;height:1531.5px"></div>
+<div data-layout-allow-occlusion class="b screen" style="left:27px;top:23.25px;width:684.75px;height:1485.75px">
+ <div class="content" style="top:190px"><div id="s01-content" style="position:relative"><img src="assets/img/phone-docs-kit.png" alt=""></div></div>
+ <div class="b" style="left:0;top:0;width:684.75px;height:190px;background:#fff"></div>
+ <div class="t" style="left:78px;top:38.94px;font-size:28.2px;font-weight:600;color:#16181c;letter-spacing:-0.0079em">10:42</div>
+ <div class="b" style="left:231.75px;top:19.5px;width:220.5px;height:64.5px;border-radius:33px;background:#1b1b1c"></div>
+ <svg class="b" viewBox="0 0 22 14" fill="#16181c" style="left:502.5px;top:41.25px;width:33px;height:21px;"><rect x="0" y="10.5" width="4" height="3.5" rx="1"/><rect x="5.6" y="7.2" width="4" height="6.8" rx="1"/><rect x="11.2" y="3.9" width="4" height="10.1" rx="1"/><rect x="16.8" y="0.6" width="4" height="13.4" rx="1"/></svg>
+ <svg class="b" viewBox="0 0 24 18" fill="none" stroke="#16181c" stroke-width="2.7" stroke-linecap="round" style="left:544.5px;top:40.5px;width:27px;height:21px;"><path d="M2 6.5a14.5 14.5 0 0 1 20 0M5.6 10.4a9.3 9.3 0 0 1 12.8 0"/><circle cx="12" cy="14.8" r="1.6" fill="#16181c"/></svg>
+ <svg class="b" viewBox="0 0 29 14" fill="none" style="left:582px;top:41.25px;width:43.5px;height:21px;"><rect x=".7" y=".7" width="24.6" height="12.6" rx="4" stroke="#8d9096" stroke-width="1.2"/><rect x="2.6" y="2.6" width="18.5" height="8.8" rx="2.4" fill="#16181c"/><path d="M27 5v4" stroke="#8d9096" stroke-width="1.6"/></svg>
+ <div class="b" style="left:19.5px;top:109.5px;width:646.5px;height:67.5px;border-radius:34.5px;background:#eeeff4;font:500 26.25px/67.5px var(--font-body);text-align:center;color:#16181c">yourproject.com/docs-kit</div>
+</div>
+</div></div></div>
+
+</div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template phone-frame
+{ const S = 0, D = 2.6, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo("#s01-iphone", {y: 240, opacity: 0}, {y: 0, opacity: 1, duration: 0.6667, ease: "expo.out"}, T(0));
+tl.fromTo("#s01-cam", {scale: 1, transformOrigin: "50% 490px"}, {scale: 1.02, duration: D, ease: "none"}, T(0));
+tl.fromTo("#s01-content", {y: -0}, {y: -900, duration: Math.max(0.1, D - 0.8 - 0.2), ease: "power2.inOut"}, T(0.8));
+
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

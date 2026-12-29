@@ -1,0 +1,26 @@
+{
+ "id": "hf-domain-warp-dissolve",
+ "name": "Domain Warp Dissolve",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Shader transition with fractal noise domain warping",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "transition",
+  "shader"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: domain-warp-dissolve",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

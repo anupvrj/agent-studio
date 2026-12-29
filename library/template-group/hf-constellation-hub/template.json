@@ -1,0 +1,74 @@
+{
+ "id": "hf-constellation-hub",
+ "name": "Constellation Hub",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "Feature nodes brighten in narration order as real-length SVG connectors draw outward from a fixed central hub, then settle into one lockup.",
+ "best_for": [
+  "exhibit"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "feature-tour",
+  "hub",
+  "nodes",
+  "connector",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "hub_label",
+   "type": "string",
+   "default": "Product",
+   "description": "Text displayed inside the fixed central hub."
+  },
+  {
+   "name": "nodes",
+   "type": "string",
+   "default": "Capture,Compose,Render,Share",
+   "description": "Comma-separated feature labels introduced in narration order."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds (from mount start) for each node reveal. Empty keeps the authored even spread."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Highlight color used by the hub, connectors, and active nodes."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the lockup holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "constellation-hub.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: constellation-hub",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

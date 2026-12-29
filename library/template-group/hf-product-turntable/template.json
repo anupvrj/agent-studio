@@ -1,0 +1,31 @@
+{
+ "id": "hf-product-turntable",
+ "name": "Product Turntable",
+ "source": "hyperframes",
+ "category": "3d",
+ "description": "A product turns a full revolution on a studio plinth in a seamless loop. Drop in a GLB or glTF model, or keep the built-in drink can with your own label.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "3d-object",
+  "three-js",
+  "webgl",
+  "product",
+  "turntable",
+  "glb",
+  "loop"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: product-turntable",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

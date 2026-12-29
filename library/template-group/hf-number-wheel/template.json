@@ -1,0 +1,65 @@
+{
+ "id": "hf-number-wheel",
+ "name": "Number Wheel",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A rolling digit counter primitive for metrics, prices, counts, and scoreboards",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "motion-primitive",
+  "number",
+  "counter",
+  "data"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "spin",
+   "type": "enum",
+   "default": "single",
+   "options": [
+    "single",
+    "double",
+    "triple"
+   ],
+   "description": "How many full 0 to 9 revolutions each column adds before it lands, which is how far the reel travels in the same time."
+  },
+  {
+   "name": "spacing",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "tight",
+    "standard",
+    "wide"
+   ],
+   "description": "Gap between the digit columns."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "inherit",
+   "options": [
+    "inherit",
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Digit colour: inherit keeps the surrounding text colour, ink suits light frames, paper suits dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "number-wheel.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: number-wheel",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

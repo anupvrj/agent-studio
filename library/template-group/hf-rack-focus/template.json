@@ -1,0 +1,115 @@
+{
+ "id": "hf-rack-focus",
+ "name": "Rack Focus",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A focus pull with real aperture bokeh: the focal plane travels from a near subject to a far one, so one resolves as the other blows into hard-edged polygon discs that clip to a cat's eye toward the corners. A focus pull only reads against content at two clearly separated depths, so this block carries its own depth-layered night exterior and puts both subject depths on variables.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "webgl",
+  "shader",
+  "camera",
+  "depth",
+  "cinematic",
+  "showcase"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "nearfocus",
+   "type": "number",
+   "default": 1.2,
+   "min": 0.2,
+   "max": 100,
+   "description": "Near focal distance"
+  },
+  {
+   "name": "farfocus",
+   "type": "number",
+   "default": 80,
+   "min": 0.3,
+   "max": 400,
+   "description": "Far focal distance"
+  },
+  {
+   "name": "focallength",
+   "type": "number",
+   "default": 85,
+   "min": 12,
+   "max": 300,
+   "description": "Focal length"
+  },
+  {
+   "name": "aperture",
+   "type": "number",
+   "default": 1.8,
+   "min": 0.95,
+   "max": 22,
+   "description": "Aperture (f-number)"
+  },
+  {
+   "name": "blades",
+   "type": "number",
+   "default": 6,
+   "min": 3,
+   "max": 14,
+   "description": "Aperture blades (bokeh shape)"
+  },
+  {
+   "name": "catseye",
+   "type": "number",
+   "default": 0.62,
+   "min": 0,
+   "max": 1,
+   "description": "Cat eye clipping at the corners"
+  },
+  {
+   "name": "pullstart",
+   "type": "number",
+   "default": 1.2,
+   "min": 0,
+   "max": 30,
+   "description": "Pull start"
+  },
+  {
+   "name": "pullduration",
+   "type": "number",
+   "default": 3.2,
+   "min": 0.1,
+   "max": 30,
+   "description": "Pull duration"
+  },
+  {
+   "name": "pullease",
+   "type": "string",
+   "default": "power2.inOut",
+   "description": "Pull easing (GSAP ease)"
+  },
+  {
+   "name": "bokeh",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 3,
+   "description": "Bokeh exposure"
+  },
+  {
+   "name": "backdrop",
+   "type": "color",
+   "default": "#05060a",
+   "description": "Backdrop"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: rack-focus",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

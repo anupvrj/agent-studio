@@ -1,0 +1,15 @@
+{
+ "id": "caption-karaoke-bar", "name": "Karaoke line + key bar (default)", "category": "caption",
+ "description": "One centred line just below the middle (y 1240-1360). Words start grey and turn ink the moment they are spoken; the chunk's key word turns accent and an accent bar sweeps under it. 'boxed' puts the line on a white card for busy backgrounds. Dark scenes (caption_tone dark) switch to white text.",
+ "best_for": ["the default for explainer reels", "clean backgrounds and UI scenes", "boxed: over photos or screenshots"],
+ "max_words": 4, "max_chars": 22, "tone": "light",
+ "preview_words": "This is how the captions look on screen",
+ "duration": {"min": 0.3, "max": 3, "default": 1.2},
+ "key_moment": 1.0, "theme": "default",
+ "props": {
+  "style": {"type": "text", "options": ["plain", "boxed"], "default": "plain"},
+  "top": {"type": "number", "default": 1240, "description": "line box top; keep below 1500 - 120"}
+ },
+ "layers": ["caption line (one clip per chunk)"],
+ "source": {"run": "a reel made with the Studio", "scene": "captions"}
+}

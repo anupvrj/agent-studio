@@ -1,0 +1,24 @@
+{
+ "id": "person-panel-hook", "name": "Two people hook (winner vs you)", "category": "hook",
+ "description": "Cream paper. A 2-3 line headline ending in an accent phrase sits over two photo cut-outs: the winner big in an accent panel with a ringing 'Interview call' card, the other person greyed out in a small stone panel. A 'No calls' stamp slams on the cue word.",
+ "best_for": ["an opening that contrasts two people (friend vs you, them vs us)", "'why X got Y and you didn't' hooks", "a person-led story opener"],
+ "duration": {"min": 2, "max": 5, "default": 3},
+ "key_moment": 2.4, "theme": "warm-paper",
+ "props": {
+  "lines": {"type": "list", "max_items": 2, "item": {"type": "text", "max_chars": 18}, "default": ["Why your friend", "got the interview"]},
+  "accent": {"type": "text", "max_chars": 18, "default": "call, not you", "description": "last headline line, in the accent colour"},
+  "title_px": {"type": "number", "default": 112},
+  "winner_image": {"type": "image", "default": "assets/friend-cutout.png", "description": "a transparent cut-out (PNG) of the winner, ~3:2"},
+  "winner_w": {"type": "number", "default": 1290}, "winner_x": {"type": "number", "default": -268},
+  "other_image": {"type": "image", "default": "assets/you-cutout.png", "description": "a transparent cut-out of the other person, shown greyed"},
+  "other_w": {"type": "number", "default": 930}, "other_x": {"type": "number", "default": -233}, "other_y": {"type": "number", "default": -242},
+  "call_title": {"type": "text", "max_chars": 15, "default": "Interview call"},
+  "call_sub": {"type": "text", "max_chars": 14, "default": "Your friend"},
+  "other_label": {"type": "text", "max_chars": 8, "default": "You"},
+  "stamp": {"type": "text", "max_chars": 9, "default": "No calls", "description": "empty for no stamp"},
+  "stamp_at": {"type": "number", "default": 1.8}
+ },
+ "layers": ["headline", "winner-panel", "other-panel", "other-cutout", "call-card", "other-label", "stamp"],
+ "transitions": {"in": ["hard-cut"], "out": ["push-up", "hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s01", "note": "photos: Pexels 4307713 (Ketut Subiyanto) and 16474886 (Shantanu Kumar), cut out"}
+}

@@ -1,0 +1,31 @@
+{
+ "id": "hf-motion-blur",
+ "name": "Motion Blur",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "After Effects-style motion blur — integrates each element over a shutter window (shutter angle, phase, samples per frame) by sampling the GSAP timeline at sub-frame times and averaging equal-weight additive copies of the element along its real trajectory, so translation, scale, rotation, 3D rotation and skew all drive the smear",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "effect",
+  "motion-blur",
+  "shutter",
+  "after-effects",
+  "velocity",
+  "animation"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "motion-blur.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: motion-blur",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hf-slit-scan-reveal",
+ "name": "Slit Scan Reveal",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "The frame's rows sample an authored subject at offset times: a canvas painter draws row slices of one pure position function evaluated at t minus offset(row), smearing arrival through time until the offsets collapse to zero and the mark holds coherent.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "time",
+  "slit-scan",
+  "canvas",
+  "deterministic",
+  "experiment"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "axis",
+   "type": "enum",
+   "default": "rows",
+   "options": [
+    "rows",
+    "cols"
+   ],
+   "description": "rows smears arrival across horizontal slices; cols across vertical slices."
+  },
+  {
+   "name": "spread",
+   "type": "number",
+   "default": 0.45,
+   "description": "Maximum sampling offset in seconds across the frame; larger smears further through time."
+  },
+  {
+   "name": "resolve_at",
+   "type": "number",
+   "default": 2.2,
+   "description": "Seconds from mount start when the offsets start collapsing to zero. Clamped so the collapse and any exit stay inside the clip."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Subject ring and orbit color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the resolved mark holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "slit-scan-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: slit-scan-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

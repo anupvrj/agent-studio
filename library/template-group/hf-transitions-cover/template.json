@@ -1,0 +1,26 @@
+{
+ "id": "hf-transitions-cover",
+ "name": "Cover Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Showcase of cover/uncover slide transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 21,
+ "tags": [
+  "transition",
+  "showcase"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: transitions-cover",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

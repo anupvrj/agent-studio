@@ -1,0 +1,67 @@
+{
+ "id": "hf-starfield",
+ "name": "Starfield",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Seek-safe night-sky overlay: sparse or dense stars in three size tiers that twinkle and drift in two parallax layers, radial-masked to keep the frame center clear",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "starfield",
+  "night-sky",
+  "stars",
+  "twinkle",
+  "sky",
+  "weather",
+  "overlay",
+  "ambient",
+  "particles",
+  "media-treatment-overlay",
+  "loopable"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "density",
+   "type": "enum",
+   "default": "sparse",
+   "options": [
+    "sparse",
+    "dense"
+   ],
+   "description": "Star count across the frame."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "warm",
+   "options": [
+    "warm",
+    "cool",
+    "white"
+   ],
+   "description": "Star color mix."
+  },
+  {
+   "name": "speed",
+   "type": "enum",
+   "default": "slow",
+   "options": [
+    "slow",
+    "fast"
+   ],
+   "description": "How fast stars pulse."
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: starfield",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,81 @@
+{
+ "id": "cta-comment-phone",
+ "name": "Comment-keyword CTA on a phone",
+ "category": "cta",
+ "description": "End card for a comment-to-DM funnel: 'Comment' + a huge accent KEYWORD; an accent panel and a real hand holding a phone rise in; on the phone the keyword types into a comment bubble, then the auto-reply and a link card pop in.",
+ "best_for": [
+  "a ManyChat-style 'comment WORD and I'll DM you' CTA",
+  "a lead magnet ending",
+  "any end card that sends people to a link"
+ ],
+ "duration": {
+  "min": 2.5,
+  "max": 6,
+  "default": 4.6
+ },
+ "key_moment": 3.2,
+ "theme": "warm-paper",
+ "props": {
+  "title": {
+   "type": "text",
+   "max_chars": 14,
+   "default": "Comment"
+  },
+  "keyword": {
+   "type": "text",
+   "max_chars": 8,
+   "default": "RESUME"
+  },
+  "keyword_px": {
+   "type": "number",
+   "default": 196
+  },
+  "account": {
+   "type": "text",
+   "max_chars": 16,
+   "default": "Your brand"
+  },
+  "reply": {
+   "type": "text",
+   "max_chars": 40,
+   "default": "Here's the resume builder"
+  },
+  "link": {
+   "type": "text",
+   "max_chars": 20,
+   "default": "yourbrand.com"
+  },
+  "link_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional small preview image in the link card"
+  },
+  "hand": {
+   "type": "image",
+   "default": "assets/hand-phone-cutout.png"
+  },
+  "hand_photo": {
+   "type": "image",
+   "default": "assets/hand-phone-blank.jpg"
+  }
+ },
+ "layers": [
+  "accent-panel",
+  "hand-phone",
+  "cta-title"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut",
+   "push-up"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "a reel made with the Studio",
+  "scene": "s23",
+  "note": "hand photo: Pexels 8217475 (MART PRODUCTION), cut out"
+ }
+}

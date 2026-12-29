@@ -1,0 +1,62 @@
+{
+ "id": "hf-physical-exit",
+ "name": "Physical Exit",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A card exits with physical momentum in toss, drop, or slide mode, carrying acceleration and rotation through the final offscreen pose without fading.",
+ "best_for": [
+  "exit"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "exit",
+  "momentum",
+  "toss",
+  "drop",
+  "slide"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "mode",
+   "type": "enum",
+   "default": "toss",
+   "options": [
+    "toss",
+    "drop",
+    "slide"
+   ],
+   "description": "Physical behavior used to carry the card offscreen."
+  },
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Later",
+   "description": "Word displayed on the exiting card."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color applied to the card edge."
+  }
+ ],
+ "entry": "design.html",
+ "component": "physical-exit.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: physical-exit",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hf-mk-background",
+ "name": "Minimal Gradient Background",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Procedural soft-blob gradient backdrop in a minimalist presentation style: two radial blobs drifting over a base color, with an animatable rounded-card bar mask and optional frosted-glass mode",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "background",
+  "gradient",
+  "minimal",
+  "professional",
+  "presentation"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-background",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

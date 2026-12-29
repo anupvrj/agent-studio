@@ -1,0 +1,58 @@
+{
+ "id": "hf-cursor-context-menu",
+ "name": "Context Menu Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A cursor right-clicks a file, a context menu blooms from its tip, the hover highlight tracks the item under it, and the chosen action plays out: duplicate, rename, move to trash, or a confirmation toast.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.9,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "menu",
+  "right-click",
+  "desktop",
+  "files"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "items",
+   "type": "string",
+   "default": "Open,Rename,Duplicate,Share,Move to Trash",
+   "description": "Menu items"
+  },
+  {
+   "name": "pick",
+   "type": "number",
+   "default": 2,
+   "min": 0,
+   "max": 9,
+   "description": "Chosen item (0 = first)"
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Tone"
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-context-menu.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-context-menu",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

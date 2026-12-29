@@ -1,0 +1,108 @@
+{
+ "id": "hf-dart-cursor",
+ "name": "Dart Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A bold outlined arrowhead that dives in from camera depth, flies nose-first with motion blur along its path, squashes on two clicks, and whips out of frame.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.6,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "pointer",
+  "click",
+  "motion-blur",
+  "depth"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "dark",
+   "options": [
+    "dark",
+    "light"
+   ],
+   "description": "Tone"
+  },
+  {
+   "name": "target_x",
+   "type": "number",
+   "default": 34,
+   "min": 5,
+   "max": 95,
+   "description": "First click X"
+  },
+  {
+   "name": "target_y",
+   "type": "number",
+   "default": 58,
+   "min": 5,
+   "max": 95,
+   "description": "First click Y"
+  },
+  {
+   "name": "target2_x",
+   "type": "number",
+   "default": 64,
+   "min": 5,
+   "max": 95,
+   "description": "Second click X"
+  },
+  {
+   "name": "target2_y",
+   "type": "number",
+   "default": 46,
+   "min": 5,
+   "max": 95,
+   "description": "Second click Y"
+  },
+  {
+   "name": "enter_from",
+   "type": "enum",
+   "default": "right",
+   "options": [
+    "right",
+    "left",
+    "top",
+    "bottom"
+   ],
+   "description": "Enter from"
+  },
+  {
+   "name": "exit_to",
+   "type": "enum",
+   "default": "right",
+   "options": [
+    "right",
+    "left",
+    "top",
+    "bottom"
+   ],
+   "description": "Exit to"
+  },
+  {
+   "name": "blur",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 1.5,
+   "description": "Motion blur"
+  }
+ ],
+ "entry": "design.html",
+ "component": "dart-cursor.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: dart-cursor",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,42 @@
+# Slack Notification Ad (HyperFrames)
+
+![preview](preview.webp)
+
+A portrait lock screen fills with escalating Slack video requests before HeyGen delivers the payoff Text props swap the block's on-screen words; typed or scripted text changes through "replace".
+
+- **Id:** `hf-slack-notification-ad` · **Category:** mock-ui · **Shape:** 9:16 (1080x1920) · **Length:** 7 s
+- **From:** HyperFrames, already fitted to our reels (library/templates/hf-slack-notification-ad)
+
+## When to use it
+
+Use it for a chat, message or notification re-enacted.
+
+- a work message arriving
+- team / workplace stories
+
+## How to fill it
+
+In a pipeline, use `"template": "hf-slack-notification-ad"` with these settings as `props` in storyboard.json; `steps/compile.mjs` fills it with no AI. By hand: copy this folder to your project and change the words in design.html.
+
+| Setting | Type | Default | Notes |
+| --- | --- | --- | --- |
+| `hf_sscr` | text | Thursday, August 14 | max 25 characters |
+| `hf_4x4o` | text | 9:41 | max 12 characters |
+| `hf_eb8w` | text | 9:42 | max 12 characters |
+| `hf_hfp6` | text | 9:45 | max 12 characters |
+| `hf_tj9u` | text | 9:51 | max 12 characters |
+| `replace` | object | {} | more text to swap anywhere in the block, including typed text inside its script: {"old text": "new text"} |
+| `bg` | color | var(--c-bg) | scene background behind the block (overlays are transparent) |
+| `bg_image` | image |  | optional full-frame photo behind the block |
+
+## Style
+
+Designed in the `default` theme. Colours and fonts come from the CSS variables at the top of design.html (--c-bg, --c-ink, --c-accent, --font-head...), so change those rather than single elements. Keep key text out of the top 220 px and bottom 420 px.
+
+Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement.
+
+## Files
+
+- `design.html`: the scene. Render it from this folder with `npx -y hyperframes@0.10.58 render -c design.html -o out.mp4`
+- `frames.jpg`: six key frames, side by side at 0.56, 1.75, 2.94, 4.2, 5.46, 6.58 s
+- `preview.webp`: looping preview, played at 2x

@@ -1,0 +1,42 @@
+<!-- stat-count-carousel: a huge accent number counts up (expo-out), a name chip pops under it, then 6 real screenshot
+     cards fly in from both sides on a 3D arc. Source: Claude skills reel s20 "12,000+". -->
+<style>
+/* Repo Dive kit (Claude skills reel. Paste into a template's <style>; the compiler scopes it to the clip. */
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.num{text-align:center;font-family:var(--font-head);font-size:250px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--accent);width:100%}
+.chip{height:100%;border-radius:60px;background:#fff;box-shadow:0 24px 60px rgba(20,24,80,.3);display:flex;align-items:center;gap:26px;padding:0 50px 0 18px;font-size:60px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;color:var(--c-ink)}
+.chip i{width:88px;height:88px;border-radius:24px;background-position:center;background-size:cover}
+.pose{background-color:#000;background-repeat:no-repeat;background-size:cover;background-position:center top;border-radius:26px;box-shadow:0 40px 90px rgba(20,24,80,.36),0 0 0 5px #fff;width:100%;height:100%}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-accent) 22%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-accent) 30%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="card-space" style="inset:0;perspective:1400px;perspective-origin:50% 45%">
+<div class="layer" data-name="card-1" style="left:-330px;top:700px;width:470px;height:294px"><div class="in" id="{{sid}}-card-1" style="width:100%;height:100%;perspective:1400px;perspective-origin:870px 164px"><div class="pose" style="background-image:url({{= cards[0%cards.length] }});transform:rotateY(46deg)"></div></div></div>
+<div class="layer" data-name="card-2" style="left:40px;top:660px;width:440px;height:275px"><div class="in" id="{{sid}}-card-2" style="width:100%;height:100%;perspective:1400px;perspective-origin:500px 204px"><div class="pose" style="background-image:url({{= cards[1%cards.length] }});transform:rotateY(16deg)"></div></div></div>
+<div class="layer" data-name="card-3" style="left:600px;top:660px;width:440px;height:329px"><div class="in" id="{{sid}}-card-3" style="width:100%;height:100%;perspective:1400px;perspective-origin:-60px 204px"><div class="pose" style="background-image:url({{= cards[2%cards.length] }});transform:rotateY(-16deg)"></div></div></div>
+<div class="layer" data-name="card-4" style="left:690px;top:900px;width:500px;height:313px"><div class="in" id="{{sid}}-card-4" style="width:100%;height:100%;perspective:1400px;perspective-origin:-150px -36px"><div class="pose" style="background-image:url({{= cards[3%cards.length] }});transform:rotateY(-46deg)"></div></div></div>
+<div class="layer" data-name="card-5" style="left:-170px;top:1010px;width:430px;height:322px"><div class="in" id="{{sid}}-card-5" style="width:100%;height:100%;perspective:1400px;perspective-origin:710px -146px"><div class="pose" style="background-image:url({{= cards[4%cards.length] }});transform:rotateY(34deg)"></div></div></div>
+<div class="layer" data-name="card-6" style="left:270px;top:860px;width:540px;height:338px"><div class="in" id="{{sid}}-card-6" style="width:100%;height:100%;perspective:1400px;perspective-origin:270px 4px"><div class="pose" style="background-image:url({{= cards[5%cards.length] }})"></div></div></div>
+</div>
+<div class="layer" data-name="number" style="left:0;top:330px;width:1080px"><div class="in num" id="{{sid}}-number">{{prefix}}{{value_text}}{{suffix}}</div></div>
+<div class="layer" data-name="name-chip" style="left:{{= 540 - Math.round((150 + label.length*33)/2) }}px;top:596px;height:120px"><div class="chip in" id="{{sid}}-chip">{{#label_icon}}<i style="background-image:url({{label_icon}})"></i>{{/label_icon}}{{label}}</div></div>
+</div></div>
+<script>
+tl.fromTo(counter("#{{sid}}-number"), {v:0}, {v:{{value}}, duration:{{count_seconds}}, ease:"expo.out"}, T(0));
+tl.fromTo("#{{sid}}-chip", {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(0.4));
+tl.fromTo("#{{sid}}-chip", {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(0.4));
+for (let k = 1; k <= 6; k++) { const el = "#{{sid}}-card-" + k, at = 0.288 + k * 0.12;
+  tl.fromTo(el, {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(at));
+  tl.fromTo(el, {x:k % 2 ? -700 : 700, y:300}, {x:0,y:0,duration:0.6,ease:"expo.out",immediateRender:true}, T(at)); }
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.06, duration:D, ease:"none"}, T(0));
+</script>

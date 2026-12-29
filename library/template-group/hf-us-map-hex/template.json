@@ -1,0 +1,30 @@
+{
+ "id": "hf-us-map-hex",
+ "name": "US Hex Grid Map",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Animated hexagonal tile grid map — each state as an equal-weight hex with data fill and abbreviation label",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "data",
+  "map",
+  "geography",
+  "usa",
+  "hexgrid",
+  "tilegrid"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: us-map-hex",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

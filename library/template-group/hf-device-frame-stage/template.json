@@ -1,0 +1,65 @@
+{
+ "id": "hf-device-frame-stage",
+ "name": "Device Frame Stage",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A phone or tablet mockup staged as a physical scene prop with a screen slot for arbitrary reconstructed UI, rising onto the stage, settling, and holding an idle float",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "prop",
+  "device",
+  "mobile",
+  "tablet",
+  "ui-props",
+  "holdable"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "device",
+   "type": "enum",
+   "default": "phone",
+   "options": [
+    "phone",
+    "tablet"
+   ],
+   "description": "Device kind"
+  },
+  {
+   "name": "cutout",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "island",
+    "notch"
+   ],
+   "description": "Camera cutout"
+  },
+  {
+   "name": "body",
+   "type": "enum",
+   "default": "graphite",
+   "options": [
+    "graphite",
+    "silver"
+   ],
+   "description": "Body material"
+  }
+ ],
+ "entry": "design.html",
+ "component": "device-frame-stage.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: device-frame-stage",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

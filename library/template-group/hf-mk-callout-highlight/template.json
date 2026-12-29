@@ -1,0 +1,28 @@
+{
+ "id": "hf-mk-callout-highlight",
+ "name": "Word-Sweep Highlight",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "A sentence whose word-by-word emphasis is driven by a single scalar — tween it to sync the highlight with a voiceover",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "typography",
+  "karaoke",
+  "captions",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-callout-highlight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

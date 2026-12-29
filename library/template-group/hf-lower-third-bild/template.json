@@ -1,0 +1,39 @@
+{
+ "id": "hf-lower-third-bild",
+ "name": "Lower Third — BILD Style",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "News-style lower third with tight-fit text boxes: white headline bar with red drop-shadow, red sub-line with white drop-shadow.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "broadcast",
+  "lower-third",
+  "news",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "TXT_MAIN_1_Line",
+   "type": "string",
+   "default": "BILD EXKLUSIV"
+  },
+  {
+   "name": "TXT_SUB",
+   "type": "string",
+   "default": "Sonderbericht"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lower-third-bild",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

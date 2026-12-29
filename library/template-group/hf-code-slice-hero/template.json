@@ -1,0 +1,32 @@
+{
+ "id": "hf-code-slice-hero",
+ "name": "Code Slice Hero",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "3d-motion",
+  "transition",
+  "typography",
+  "tiles",
+  "flip",
+  "webgl2",
+  "shadows",
+  "two-headlines"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-slice-hero",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

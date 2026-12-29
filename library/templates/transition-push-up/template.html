@@ -1,0 +1,5 @@
+<!-- transition-push-up: The outgoing scene is pushed up and out of frame while the next one rises from below (the resume reel's panel exits, as a scene-wide move). Runs on the scene's #SID-fx wrapper; "in" plays at the scene start, "out" at its end. -->
+<script>
+{{#in}}tl.fromTo("#{{sid}}-fx",{y:1920},{y:0,duration:0.38,ease:"expo.out",immediateRender:true},T(0));{{/in}}
+{{#out}}tl.to("#{{sid}}-fx",{y:-1920,duration:0.3,ease:"power2.in"},T(D - 0.3));{{/out}}
+</script>

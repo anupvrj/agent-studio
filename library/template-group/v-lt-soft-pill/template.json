@@ -1,0 +1,31 @@
+{
+ "id": "v-lt-soft-pill",
+ "name": "Lower Third — Soft Pill (vertical)",
+ "source": "vertical",
+ "category": "lower-third",
+ "description": "Rounded white pill lower third for podcasts/interviews: status dot, name + role, scale-pop entrance",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview",
+  "minimal"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-lt-soft-pill",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-lt-soft-pill",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 2
+}

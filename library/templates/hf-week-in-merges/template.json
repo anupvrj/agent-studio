@@ -1,0 +1,70 @@
+{
+ "id": "hf-week-in-merges",
+ "name": "Week in Merges (HyperFrames)",
+ "category": "chart",
+ "description": "Each author's avatar bounces across their row at a speed set by how many pull requests they merged Made for 1080x1350; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "a ranked leaderboard / bar chart",
+  "weekly numbers"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 16,
+  "default": 10
+ },
+ "key_moment": 7.68,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "week-in-merges",
+  "width": 1080,
+  "height": 1350,
+  "duration": 16,
+  "fit": "safe"
+ },
+ "props": {
+  "title": {
+   "type": "text",
+   "max_chars": 19,
+   "default": "Week in Merges"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "title": "Week in Merges"
+ },
+ "images": {},
+ "layers": [
+  "background",
+  "week-in-merges (sub-composition: open compositions/<scene>-week-in-merges.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "week-in-merges",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

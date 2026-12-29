@@ -1,0 +1,75 @@
+{
+ "id": "hf-morph-swap",
+ "name": "Morph Swap",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Two slotted siblings stacked at one shared center: A holds, then condenses or reshapes into B on a shared 50% 50% transform origin. Condense shrink-fades A exactly as B scales up; reshape morphs the silhouette on scaleX/scaleY, never width or height tweens. Token card defaults render when a slot is left empty.",
+ "best_for": [
+  "bridge"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "transition",
+  "morph",
+  "swap",
+  "condense",
+  "reshape",
+  "holdable",
+  "slots"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "swap_at",
+   "type": "number",
+   "default": 1.4,
+   "min": 0.1,
+   "max": 8,
+   "description": "Seconds after mount start when the morph begins."
+  },
+  {
+   "name": "register",
+   "type": "enum",
+   "default": "condense",
+   "options": [
+    "condense",
+    "reshape"
+   ],
+   "description": "Morph mechanic: condense shrink-fades A into B at center; reshape morphs the silhouette on scaleX/scaleY."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Incoming card accent color."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. None holds the final frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "morph-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: morph-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

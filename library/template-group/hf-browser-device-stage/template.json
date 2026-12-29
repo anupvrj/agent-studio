@@ -1,0 +1,82 @@
+{
+ "id": "hf-browser-device-stage",
+ "name": "Browser Device Stage",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A generic app surface in token-native device chrome (browser, window, or phone). The screen is a slot for caller img/video/HTML with a token-styled skeleton default; one settle entrance, a readable hold, and an optional screen swap.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "stage",
+  "product-demo",
+  "device",
+  "browser",
+  "phone",
+  "slot",
+  "chrome"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "chrome",
+   "type": "enum",
+   "default": "browser",
+   "options": [
+    "browser",
+    "window",
+    "phone"
+   ],
+   "description": "Device frame drawn around the screen slot."
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "default": "app.example.com",
+   "description": "Address pill text (browser) or title bar text (window)."
+  },
+  {
+   "name": "swap_at",
+   "type": "number",
+   "default": 0,
+   "min": 0,
+   "max": 30,
+   "description": "Seconds from mount start to swap to the second screen. 0 disables the swap."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Token the skeleton accent elements ride."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. None holds the final frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "browser-device-stage.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: browser-device-stage",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

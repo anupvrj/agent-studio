@@ -1,0 +1,28 @@
+{
+ "id": "hf-hw-pipeline",
+ "name": "Hand-Drawn Flowchart",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Wobbled boxes with handwritten labels joined by curved connectors, drawing on in sequence from a node list",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "tags": [
+  "handwritten",
+  "diagram",
+  "data-viz",
+  "overlay"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-pipeline",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,85 @@
+{
+ "id": "hf-cut-the-curve",
+ "name": "Cut the Curve",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A velocity-matched directional hard cut: the outgoing subject accelerates with power4.in, swaps at peak velocity, and the incoming subject continues in the same direction with power4.out.",
+ "best_for": [
+  "bridge",
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 1,
+ "tags": [
+  "transition",
+  "directional-cut",
+  "velocity-match",
+  "whip",
+  "bridge",
+  "demonstrate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "subject",
+   "type": "enum",
+   "default": "cursor",
+   "options": [
+    "cursor",
+    "card",
+    "scene"
+   ],
+   "description": "Visual payload used on both sides of the cut."
+  },
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "left",
+   "options": [
+    "left",
+    "right",
+    "up",
+    "down"
+   ],
+   "description": "Shared screen direction for outgoing and incoming travel."
+  },
+  {
+   "name": "cutFraction",
+   "type": "number",
+   "default": 0.33,
+   "min": 0,
+   "max": 1,
+   "description": "Normalized point where the hard cut swaps subjects."
+  },
+  {
+   "name": "blurPx",
+   "type": "number",
+   "default": 12,
+   "min": 0,
+   "max": 40,
+   "description": "Blur in pixels shared by both subjects at the cut seam."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure of the incoming subject. Default none: it rests until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "cut-the-curve.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cut-the-curve",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

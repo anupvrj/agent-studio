@@ -1,0 +1,80 @@
+{
+ "id": "hf-radial-surround",
+ "name": "Radial Surround",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "Labeled hairline chips assemble around a centered subject on an elliptical ring, then optionally converge inward with a subtle edge dim. The center never moves: surrounded, not zoomed.",
+ "best_for": [
+  "agitate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "problem-setup",
+  "radial",
+  "ring",
+  "surround",
+  "converge"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "center_label",
+   "type": "string",
+   "default": "Your team",
+   "description": "Label on the default center token card."
+  },
+  {
+   "name": "chips",
+   "type": "string",
+   "default": "Docs,Tickets,Dashboards,Inbox,Chat,Sheets",
+   "description": "Comma-separated chip labels that surround the center (up to 12)."
+  },
+  {
+   "name": "close_in",
+   "type": "boolean",
+   "default": true,
+   "description": "Converge the ring inward with a subtle edge dim after assembly. The center never moves."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated per-chip entrance times in seconds. Blank entries use the default cascade."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used by the center card tint."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "How the surrounded stage leaves the frame. Default none: the crowded hold ends the film."
+  }
+ ],
+ "entry": "design.html",
+ "component": "radial-surround.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: radial-surround",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

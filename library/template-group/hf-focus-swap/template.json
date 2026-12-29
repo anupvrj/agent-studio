@@ -1,0 +1,60 @@
+{
+ "id": "hf-focus-swap",
+ "name": "Focus Swap",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Moves attention between two side-by-side cards as one recedes with scale, blur, and dimming while the other advances to full focus.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 1.5,
+ "tags": [
+  "effect",
+  "ui-props",
+  "focus",
+  "blur",
+  "attention",
+  "demonstrate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "focus",
+   "type": "enum",
+   "default": "b",
+   "options": [
+    "a",
+    "b"
+   ],
+   "description": "Card that ends sharp, full-size, and fully opaque."
+  },
+  {
+   "name": "blurPx",
+   "type": "number",
+   "default": 6,
+   "min": 0,
+   "max": 20,
+   "description": "Blur applied to the card outside the viewer focus."
+  },
+  {
+   "name": "dim",
+   "type": "number",
+   "default": 0.5,
+   "min": 0,
+   "max": 1,
+   "description": "Opacity of the card outside the viewer focus."
+  }
+ ],
+ "entry": "design.html",
+ "component": "focus-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: focus-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

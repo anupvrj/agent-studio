@@ -1,0 +1,103 @@
+{
+ "id": "hf-gallery-tunnel",
+ "name": "Gallery Tunnel",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "An infinite corridor of panels: a square tunnel receding to a vanishing point, its floor, ceiling and walls tiled with saturated colour slabs and caller-supplied images that swell toward camera and exit past you, the far end dissolving into fog.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "webgl",
+  "3d",
+  "background",
+  "showcase",
+  "depth",
+  "loop"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "images",
+   "type": "string",
+   "default": "",
+   "description": "Image slots: comma-separated paths, tiled into the panels (e.g. assets/shot-1.png,assets/shot-2.png)"
+  },
+  {
+   "name": "imageMix",
+   "type": "number",
+   "default": 0.5,
+   "min": 0,
+   "max": 1,
+   "description": "Image share of filled slots (0 = all colour, 1 = all images)"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "default": 3,
+   "min": 0,
+   "max": 8,
+   "description": "Flight speed"
+  },
+  {
+   "name": "palette",
+   "type": "string",
+   "default": "#FF6A00,#AB54F7,#EA3737,#0072E3,#00AA3C,#FFB200",
+   "description": "Slab palette: comma-separated hex colours"
+  },
+  {
+   "name": "grid",
+   "type": "number",
+   "default": 2,
+   "min": 1,
+   "max": 4,
+   "description": "Grid density: slots per wall face per axis (2 = 4 per face, 16 per segment)"
+  },
+  {
+   "name": "fill",
+   "type": "number",
+   "default": 0.5,
+   "min": 0,
+   "max": 1,
+   "description": "Slot fill rate"
+  },
+  {
+   "name": "fog",
+   "type": "number",
+   "default": 14.25,
+   "min": 3,
+   "max": 14.5,
+   "description": "Fog distance: depth at which the corridor reaches pure backdrop"
+  },
+  {
+   "name": "edgeColor",
+   "type": "color",
+   "default": "#B0B0B0",
+   "description": "Edge line colour"
+  },
+  {
+   "name": "edgeOpacity",
+   "type": "number",
+   "default": 0.5,
+   "min": 0,
+   "max": 1,
+   "description": "Edge line opacity"
+  },
+  {
+   "name": "backdrop",
+   "type": "color",
+   "default": "#000000",
+   "description": "Backdrop and fog colour"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: gallery-tunnel",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hf-lt-clean-bar",
+ "name": "Lower Third — Clean Bar",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "Minimal white-card lower third for podcasts/interviews: accent tab, name + role, clip-wipe entrance",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lt-clean-bar",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

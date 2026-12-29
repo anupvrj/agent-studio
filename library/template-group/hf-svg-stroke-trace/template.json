@@ -1,0 +1,70 @@
+{
+ "id": "hf-svg-stroke-trace",
+ "name": "SVG Stroke Trace",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "An authored SVG path draws from its measured length, holds with subtle drift, and optionally fills when the path is closed.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "intro",
+  "reveal",
+  "svg",
+  "stroke",
+  "line-draw"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "path",
+   "type": "string",
+   "default": "M 92 328 C 178 142 292 138 366 276 C 430 396 500 414 558 262 C 622 94 724 112 786 274 C 836 406 894 376 930 194",
+   "description": "SVG path data for the authored mark."
+  },
+  {
+   "name": "stroke_width",
+   "type": "number",
+   "default": 12,
+   "min": 2,
+   "max": 32,
+   "description": "Width of the traced stroke in SVG viewBox units."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by the trace and optional fill."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the finished mark holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "svg-stroke-trace.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: svg-stroke-trace",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

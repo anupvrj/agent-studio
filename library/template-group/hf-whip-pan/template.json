@@ -1,0 +1,26 @@
+{
+ "id": "hf-whip-pan",
+ "name": "Whip Pan",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Shader transition simulating a fast camera whip pan",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "transition",
+  "shader"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: whip-pan",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

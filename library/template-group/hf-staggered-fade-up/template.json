@@ -1,0 +1,69 @@
+{
+ "id": "hf-staggered-fade-up",
+ "name": "Staggered Fade Up",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Words fade in and slide up one after another with configurable delay.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down",
+    "left",
+    "right"
+   ],
+   "description": "Where the offset the timeline drives points."
+  },
+  {
+   "name": "distance",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the travel offset, so the words cover a shorter or longer run in the same time."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Word colour: ink for light frames, paper for dark ones, accent rides --brand."
+  },
+  {
+   "name": "words",
+   "type": "string",
+   "default": "Staggered fade up",
+   "description": "The words themselves, split on spaces, one span and one stagger step each."
+  }
+ ],
+ "entry": "design.html",
+ "component": "staggered-fade-up.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: staggered-fade-up",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

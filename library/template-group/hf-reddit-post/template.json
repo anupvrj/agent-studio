@@ -1,0 +1,27 @@
+{
+ "id": "hf-reddit-post",
+ "name": "Reddit Post Card",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "Animated Reddit post card overlay with upvotes and comments",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "social",
+  "overlay",
+  "reddit"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: reddit-post",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

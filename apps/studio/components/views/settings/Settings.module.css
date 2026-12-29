@@ -1,0 +1,51 @@
+.tabs { margin-top: -13px; margin-bottom: 24px; }
+.body { max-width: 860px; }
+.stack { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+.group { min-width: 0; }
+.pair { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.value { color: var(--text); text-align: right; overflow-wrap: anywhere; }
+.value code, .path { font-family: var(--mono); font-size: 13px; }
+.quiet { font-size: 13px; line-height: 19px; color: var(--text-3); }
+.quiet a, .text a { color: var(--blue); font-weight: 500; }
+.text { color: var(--text); }
+.foot { padding: 12px 20px; border-top: 1px solid var(--line-soft); font-size: 13px; line-height: 19px; color: var(--text-3); }
+.foot a { color: var(--blue); font-weight: 500; }
+.icon { flex: none; width: 20px; display: inline-flex; color: var(--text); }
+.pick { width: 164px; max-width: 100%; }
+.covers { font-size: 13px; line-height: 19px; color: var(--text-3); }
+.covers summary { width: fit-content; cursor: pointer; color: var(--blue); font-weight: 500; border-radius: 4px; list-style: none; }
+.covers summary::-webkit-details-marker { display: none; }
+.covers p { margin: 4px 0; max-width: 560px; }
+.part { padding: 12px 20px; background: var(--band); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 14px; line-height: 20px; font-weight: 600; color: var(--ink); }
+.inside { padding: 16px 20px; display: grid; gap: 12px; }
+.bar { height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; width: 200px; max-width: 100%; }
+.bar i { display: block; height: 100%; background: var(--blue); }
+.bar .over { background: var(--amber); }
+.use { display: grid; justify-items: end; gap: 6px; }
+.checks { display: grid; gap: 14px; margin: 14px 0 0 30px; }
+.form { display: grid; gap: 14px; }
+.where { margin: 0; }
+.where > div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 4px 16px; padding: 11px 20px; border-top: 1px solid var(--line-soft); }
+.where dt { font-weight: 600; color: var(--ink); }
+.where dd { margin: 0; min-width: 0; }
+.where code { font-family: var(--mono); font-size: 13px; color: var(--ink); overflow-wrap: anywhere; }
+.where p { font-size: 13px; line-height: 19px; color: var(--text-3); }
+.path { display: block; padding: 10px 12px; border-radius: var(--r); background: var(--side); color: var(--ink); overflow-wrap: anywhere; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 10px 20px; border-top: 1px solid var(--line-soft); }
+.list li:first-child { border-top: 0; }
+.list span:first-child { color: var(--ink); overflow-wrap: anywhere; min-width: 0; }
+.list small { font-size: 13px; line-height: 19px; color: var(--text-3); }
+.more { padding: 10px 20px; border-top: 1px solid var(--line-soft); }
+
+@media (max-width: 760px) {
+  .tabs { margin-top: -6px; margin-bottom: 16px; overflow-x: auto; }
+  /* Wide choices go under the words. */
+  .wrap > div { flex-wrap: wrap; }
+  .wrap > div > div:nth-last-child(2) { flex: 1 1 170px; }
+  .wrap > div > div + div { max-width: 100%; }
+  .pair { justify-content: flex-start; }
+  .where > div { grid-template-columns: minmax(0, 1fr); padding: 11px 16px; }
+  .use { justify-items: start; }
+  .value { text-align: left; }
+}

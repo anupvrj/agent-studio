@@ -1,0 +1,27 @@
+{
+ "id": "hf-transitions-dissolve",
+ "name": "Dissolve Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Showcase of dissolve and fade transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 24,
+ "tags": [
+  "transition",
+  "showcase",
+  "crossfade"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: transitions-dissolve",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

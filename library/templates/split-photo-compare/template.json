@@ -1,0 +1,20 @@
+{
+ "id": "split-photo-compare", "name": "Two photo panels compare (then flip)", "category": "before-after",
+ "description": "Two tall rounded photo panels side by side with name tags: the left person in an accent panel, the right one greyed in a stone panel. On the cue the right panel fills with the accent and its person comes into colour - 'you can be them'.",
+ "best_for": ["them vs you, before vs after with people", "two products or two choices side by side", "the turn from problem to promise"],
+ "duration": {"min": 1.8, "max": 5, "default": 2.8},
+ "key_moment": 2.6, "theme": "warm-paper",
+ "props": {
+  "left_image": {"type": "image", "default": "assets/friend-cutout.png"},
+  "left_w": {"type": "number", "default": 1360}, "left_x": {"type": "number", "default": -490}, "left_y": {"type": "number", "default": 0},
+  "right_image": {"type": "image", "default": "assets/you-cutout.png"},
+  "right_w": {"type": "number", "default": 1180}, "right_x": {"type": "number", "default": -239}, "right_y": {"type": "number", "default": -530},
+  "left_label": {"type": "text", "max_chars": 12, "default": "Your friend"},
+  "right_label": {"type": "text", "max_chars": 12, "default": "You"},
+  "turn": {"type": "boolean", "default": true, "description": "colour the right panel on turn_at"},
+  "turn_at": {"type": "number", "default": 1.7}
+ },
+ "layers": ["left-panel", "right-panel", "left-tag", "right-tag"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s20", "note": "photos: Pexels 4307713 and 16474886, cut out"}
+}

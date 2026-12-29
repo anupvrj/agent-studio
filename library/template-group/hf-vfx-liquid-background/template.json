@@ -1,0 +1,29 @@
+{
+ "id": "hf-vfx-liquid-background",
+ "name": "Liquid Background",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Organic liquid simulation with vertex displacement on a subdivided plane. HTML content floats above rippling fluid surface with real-time wave dynamics.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "html-in-canvas",
+  "liquid",
+  "webgl",
+  "displacement",
+  "background"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vfx-liquid-background",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

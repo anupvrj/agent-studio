@@ -1,0 +1,95 @@
+{
+ "id": "repo-wall",
+ "name": "Repo / website wall (hook)",
+ "source": "our-library",
+ "category": "hook",
+ "description": "Dark stage. Everything is on screen at frame 1: a curved 3D wall of five real pages (repos, sites) behind a big headline + serif key line and a large hero logo tile. The camera pushes in (1 to 1.09); the key line and logo pulse on the cue word. The fifth page can be a blurred, ringed teaser. Pair with transition_out zoom-through.",
+ "best_for": [
+  "opening hook over real proof (repos, tools, sites)",
+  "recap at the end with the same wall",
+  "'X = Y' claim with a brand logo"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3.1,
+ "duration_range": {
+  "min": 1.5,
+  "max": 4.5,
+  "default": 3.1
+ },
+ "theme": "default",
+ "tags": [
+  "hook"
+ ],
+ "params": [
+  {
+   "name": "headline",
+   "type": "text",
+   "max_chars": 9,
+   "default": "Claude ="
+  },
+  {
+   "name": "headline_key",
+   "type": "text",
+   "max_chars": 13,
+   "default": "top engineers"
+  },
+  {
+   "name": "pages",
+   "type": "list",
+   "max_items": 5,
+   "default": [
+    "assets/repo-agent-skills-dark.png",
+    "assets/repo-docs-kit-dark.png",
+    "assets/repo-code-map-dark.png",
+    "assets/repo-ui-kit-dark.png",
+    "assets/repo-safe-check-dark.png"
+   ],
+   "description": "5 tall page captures (dark-mode GitHub pages work best, ~820 px wide); cycled if fewer"
+  },
+  {
+   "name": "teaser_last",
+   "type": "boolean",
+   "default": true
+  },
+  {
+   "name": "hero_logo",
+   "type": "image",
+   "default": "assets/claude.svg"
+  },
+  {
+   "name": "hero_bg",
+   "type": "color",
+   "default": "linear-gradient(160deg,#E88B69,#D97757 45%,#B9583A)"
+  },
+  {
+   "name": "hero_bg_glow",
+   "type": "color",
+   "default": "#D97757"
+  },
+  {
+   "name": "pulse_at",
+   "type": "number",
+   "default": 1.44
+  }
+ ],
+ "layers": [
+  "background",
+  "page-wall",
+  "vignette",
+  "headline",
+  "headline-key",
+  "hero-logo"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "repo-wall",
+ "origin": "library/templates/repo-wall",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s01",
+  "note": "repo-wall (also s31 recap)"
+ },
+ "poster": 6
+}

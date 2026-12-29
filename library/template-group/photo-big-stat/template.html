@@ -1,0 +1,32 @@
+<!-- photo-big-stat: a full-bleed photo with a dark left fade; a huge white number punches in, then its unit and the source
+     line; an optional tag lands on the photo. Optional exit: the camera dives into the photo. Source: resume reel s04 "7 seconds". -->
+<style>
+/* Warm paper kit (resume reel. The compiler scopes it to the clip. */
+#{{sid}}{--bg:var(--c-bg);--ink:var(--c-ink);--accent:var(--c-accent);--accent-text:var(--c-accent-text,color-mix(in srgb,var(--c-accent) 80%,#000));--marker:var(--c-mark);--marker-grey:color-mix(in srgb,var(--c-muted) 35%,var(--c-bg));--grey:var(--c-muted);--terra:linear-gradient(160deg,color-mix(in srgb,var(--c-accent) 88%,#fff),color-mix(in srgb,var(--c-accent) 92%,#000));--stone:linear-gradient(color-mix(in srgb,var(--c-muted) 25%,var(--c-bg)),color-mix(in srgb,var(--c-muted) 42%,var(--c-bg)));background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+.cam,.in{position:absolute;left:0;top:0;width:100%;height:100%}
+.a{color:var(--accent-text)}
+.title{text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+.panel{border-radius:56px;overflow:hidden}
+.paper-window{border-radius:56px;overflow:hidden;box-shadow:0 34px 80px rgba(60,45,30,.24)}
+.window-shade{position:absolute;inset:0;border-radius:56px;box-shadow:inset 0 0 90px rgba(60,45,30,.15)}
+.card{background:var(--c-card);border-radius:40px;box-shadow:0 30px 70px rgba(60,45,30,.2),0 3px 10px rgba(60,45,30,.08)}
+.lab{font:800 42px/1 var(--font-head);letter-spacing:-.01em;white-space:nowrap}.lab span{font-weight:600}
+.tag{display:inline-block;background:var(--c-card);border-radius:34px;padding:20px 30px;box-shadow:0 14px 34px rgba(60,45,30,.22)}
+.stamp{padding:20px 40px;border:8px solid var(--ink);border-radius:18px;background:#FFFFFFEE;font:800 112px/1.02 var(--font-head);letter-spacing:-.03em;text-align:center;box-shadow:0 20px 50px rgba(60,45,30,.25);white-space:nowrap}
+.hl{background:linear-gradient(var(--marker),var(--marker)) no-repeat 0 60%/100% 82%;padding:0 3px;margin:0 -3px;border-radius:4px}
+.draw{fill:none;stroke:var(--accent-text);stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:110}
+</style>
+<div class="layer full" data-name="photo"><div class="in" id="{{sid}}-photo" style="background:#17120d;transform-origin:0 0;overflow:hidden"><img src="{{image}}" alt="" style="position:absolute;left:{{image_x}}px;top:{{image_y}}px;width:{{image_w}}px;filter:saturate(.92) brightness(1.08)"><div style="position:absolute;inset:0;background:radial-gradient(900px 900px at 0 480px,#17120dd9,#17120d00),linear-gradient(#17120d00 78%,#17120d 97%)"></div></div></div>
+<div class="layer" data-name="big-number" style="left:44px;top:216px;width:900px;height:459px"><div class="in" id="{{sid}}-num" style="font:800 {{number_px}}px/.82 var(--font-head);letter-spacing:-.06em;color:#fff;text-shadow:0 20px 60px #0007;white-space:nowrap;transform-origin:0 60%">{{number}}</div></div>
+<div class="layer" data-name="unit" style="left:62px;top:700px;width:900px;height:92px"><div class="in" id="{{sid}}-unit" style="font:800 92px/1 var(--font-head);letter-spacing:-.04em;color:#fff;white-space:nowrap">{{unit}}</div></div>
+<div class="layer" data-name="source" style="left:64px;top:816px;width:600px;height:100px"><div class="in" id="{{sid}}-src" style="font:600 40px/1.25 var(--font-body);color:#fff;white-space:nowrap">{{{source_html}}}</div></div>
+{{#tag}}<div class="layer" data-name="tag" style="left:{{tag_x}}px;top:{{tag_y}}px;width:480px;height:82px;transform:rotate(3deg)"><div class="in" id="{{sid}}-tag"><div class="tag"><div class="lab">{{tag}}</div></div></div></div>{{/tag}}
+<script>
+const NA = Math.min(D - 0.6, {{number_at}});
+tl.fromTo("#{{sid}}-photo",{scale:1,x:0,y:0},{scale:1.04,x:-15,y:-56,duration:D,ease:"none"},T(0));
+tl.fromTo("#{{sid}}-num",{scale:1.15,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"expo.out",immediateRender:true},T(NA));
+tl.fromTo("#{{sid}}-unit",{y:30,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(NA + 0.37));
+tl.fromTo("#{{sid}}-src",{opacity:0},{opacity:1,duration:0.3,ease:"power2.out",immediateRender:true},T(NA + 0.57));
+{{#tag}}tl.fromTo("#{{sid}}-tag",{y:20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"expo.out",immediateRender:true},T(Math.min(D - 0.4, {{tag_at}})));{{/tag}}
+tl.fromTo("#{{sid}}-num",{scale:1},{scale:1.12,duration:0.12,ease:"power2.out",repeat:1,yoyo:true,immediateRender:false},T(Math.min(D - 0.3, NA + 1.9)));
+</script>

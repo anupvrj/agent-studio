@@ -1,0 +1,35 @@
+.mix { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; }
+.head { display: flex; align-items: center; gap: 16px; padding-bottom: 16px; }
+.play { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .play:hover { background: #2a3347; }
+.name { flex: 1; min-width: 0; } .name b { display: block; font-weight: 600; } .name span { font-size: 13px; line-height: 18px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.track { display: flex; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding: 14px 0; } .track:last-of-type { padding-bottom: 6px; }
+.track > b { width: 64px; flex: none; font-weight: 600; }
+.lane { flex: 1; min-width: 0; }
+.seek { cursor: pointer; border-radius: 4px; }
+.volume { width: 176px; flex: none; } .volume label { display: flex; align-items: center; gap: 8px; color: var(--text); } .volume svg { flex: none; }
+.volume output { width: 44px; flex: none; text-align: right; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.volume input { -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 20px; margin: 0; background: linear-gradient(var(--ink), var(--ink)) 0 50% / var(--at) 4px no-repeat, linear-gradient(var(--track), var(--track)) 0 50% / 100% 4px no-repeat; cursor: pointer; border-radius: 4px; }
+.volume input::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line-strong); }
+.volume input::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: var(--ink); border: 2px solid #fff; }
+.volume input:disabled { opacity: .55; cursor: default; }
+.no, .why { font-size: 13px; line-height: 19px; color: var(--text-2); } .why { margin-top: 12px; }
+.fx { position: relative; height: 24px; }
+.fx button { position: absolute; top: 0; height: 24px; border: 0; border-radius: 5px; background: var(--chip); color: #33405f; font-size: 13px; line-height: 24px; padding: 0; text-align: center; white-space: nowrap; cursor: pointer; } .fx button:hover { background: var(--tile); z-index: 1; }
+.fx .mark { border-radius: 1.5px; background: var(--off); } .fx .mark:hover { background: var(--blue); } .fx .now { background: var(--blue-soft); color: var(--blue); } .fx .mark.now { background: var(--blue); }
+.apply { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding: 10px 12px 10px 14px; border-radius: var(--r); background: var(--blue-soft); } .apply p { flex: 1; min-width: 0; color: var(--ink); }
+.line { margin-top: 16px; padding: 12px 14px 12px 20px; border-radius: var(--r-lg); background: var(--side); }
+.lineHead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 32px; } .lineHead p { flex: 1 1 220px; min-width: 0; color: var(--ink); overflow-wrap: anywhere; } .when { flex: none; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.fold { margin: 4px 0 0 -10px; }
+.takes { display: grid; gap: 4px; }
+.takes li { display: flex; align-items: center; min-height: 42px; padding-right: 4px; border-radius: var(--r); } .takes li:hover { background: #fff; } .takes .used, .takes .used:hover { background: #fff; }
+.choose { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 0; background: none; text-align: left; color: var(--ink); cursor: pointer; border-radius: var(--r); } .choose:disabled { cursor: default; }
+.choose b { flex: none; width: 60px; font-weight: 600; } .takeNote { color: var(--text-2); overflow-wrap: anywhere; }
+.round { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 1px solid #8b94a7; display: inline-flex; align-items: center; justify-content: center; color: #fff; } .used .round { background: var(--blue); border-color: var(--blue); }
+.all { margin-top: 12px; } .all > button { margin-left: -2px; } .all ol { margin-top: 6px; }
+.all li { border-top: 1px solid var(--line-soft); } .all li button { display: flex; gap: 16px; width: 100%; padding: 11px 4px; border: 0; background: none; text-align: left; color: var(--text); cursor: pointer; } .all li button:hover { background: var(--side); color: var(--ink); }
+.all li button > span:first-child { width: 44px; flex: none; color: var(--text-2); font-variant-numeric: tabular-nums; } .all li button > span:nth-child(2) { flex: 1; min-width: 0; overflow-wrap: anywhere; } .all [aria-current] { color: var(--blue); font-weight: 600; }
+@container panel (max-width: 560px) {
+  .mix { padding: 16px; } .head { flex-wrap: wrap; } .head > span { width: 100%; }
+  .track { flex-wrap: wrap; gap: 8px 12px; } .track > b { width: auto; flex: 1; } .lane { order: 3; flex-basis: 100%; } .volume { width: 180px; }
+  .apply { flex-wrap: wrap; } .apply p { flex-basis: 100%; } .lineHead { flex-wrap: wrap; gap: 10px; } .choose { flex-wrap: wrap; gap: 2px 12px; } .takeNote { flex-basis: 100%; padding-left: 30px; }
+}

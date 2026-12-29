@@ -1,0 +1,27 @@
+{
+ "id": "hf-camera-rig-depth-stack",
+ "name": "Camera Rig Depth Stack",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A 3D camera-rig-style card stack with depth, parallax, and focus shift.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "advanced-motion",
+  "hyperframes-native"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "camera-rig-depth-stack.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: camera-rig-depth-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,102 @@
+{
+ "id": "hf-cursor-zoom-follow",
+ "name": "Zoom Follow Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "Screen-recording auto-zoom: the camera pushes in toward each upcoming click, trails the cursor on a smooth spring, marks every click with a press and a ring, then eases back out to the full screen as the cursor leaves.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5.8,
+ "tags": [
+  "cursor",
+  "camera",
+  "zoom",
+  "screen-recording",
+  "click",
+  "product-demo"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "image",
+   "type": "image",
+   "default": "",
+   "description": "Your own screen capture. Leave empty for the built-in dashboard."
+  },
+  {
+   "name": "zoom",
+   "type": "number",
+   "default": 1.8,
+   "min": 1.2,
+   "max": 2.6,
+   "description": "Zoom"
+  },
+  {
+   "name": "click1_x",
+   "type": "number",
+   "default": 68.5,
+   "min": 0,
+   "max": 100,
+   "description": "Click 1 X"
+  },
+  {
+   "name": "click1_y",
+   "type": "number",
+   "default": 7.5,
+   "min": 0,
+   "max": 100,
+   "description": "Click 1 Y"
+  },
+  {
+   "name": "click2_x",
+   "type": "number",
+   "default": 50,
+   "min": 0,
+   "max": 100,
+   "description": "Click 2 X"
+  },
+  {
+   "name": "click2_y",
+   "type": "number",
+   "default": 48.5,
+   "min": 0,
+   "max": 100,
+   "description": "Click 2 Y"
+  },
+  {
+   "name": "click3_x",
+   "type": "number",
+   "default": 90.5,
+   "min": 0,
+   "max": 100,
+   "description": "Click 3 X"
+  },
+  {
+   "name": "click3_y",
+   "type": "number",
+   "default": 7.5,
+   "min": 0,
+   "max": 100,
+   "description": "Click 3 Y"
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#0a84ff",
+   "description": "Ripple"
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-zoom-follow.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-zoom-follow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

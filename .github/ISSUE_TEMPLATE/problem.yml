@@ -1,0 +1,18 @@
+name: Something does not work
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "What did you do, what did you expect, and what happened instead?" }
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes: { label: Your system, options: [Mac, Linux, Windows with WSL 2] }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, description: "The version in package.json, and what `node --version` says" }
+  - type: textarea
+    id: log
+    attributes: { label: Log, description: "The last lines of .studio/server.log. Take out keys, names and anything private first.", render: text }

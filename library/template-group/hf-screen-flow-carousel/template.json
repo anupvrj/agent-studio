@@ -1,0 +1,76 @@
+{
+ "id": "hf-screen-flow-carousel",
+ "name": "Screen Flow Carousel",
+ "source": "hyperframes",
+ "category": "carousel",
+ "description": "Two to five app screens ride a horizontal rail: one primary at center, neighbors receded, advancing on cues with a velocity-matched throw and a smooth long-tail catch while a mono caption swaps with each advance. Screens are slots with token skeleton defaults.",
+ "best_for": [
+  "feature-tour"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "product-demo",
+  "feature-tour",
+  "carousel",
+  "rail",
+  "slot",
+  "screens"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "screens",
+   "type": "number",
+   "default": 3,
+   "min": 2,
+   "max": 5,
+   "description": "How many screens ride the rail."
+  },
+  {
+   "name": "captions",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated caption per screen. Blank entries use the authored defaults."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated advance times in seconds from mount start. Blank entries use the authored even rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Token the active ring, caption dot, and skeleton accents ride."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the final screen holds until the cut."
+  }
+ ],
+ "entry": "design.html",
+ "component": "screen-flow-carousel.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: screen-flow-carousel",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

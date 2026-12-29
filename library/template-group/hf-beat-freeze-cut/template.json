@@ -1,0 +1,28 @@
+{
+ "id": "hf-beat-freeze-cut",
+ "name": "Beat Freeze Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A beat-driven speed ramp, freeze-frame hit, and hard-cut sequence for music-led promos and montages.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "transition",
+  "music",
+  "beat-driven",
+  "freeze-frame"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: beat-freeze-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,84 @@
+{
+ "id": "hf-caret-swap",
+ "name": "Caret Swap",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "A gradient caret expands over one phrase, collapses to the left, then types its replacement with a blinking caret.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1280,
+ "height": 720,
+ "duration": 3.3333333333333335,
+ "tags": [
+  "motion-primitive",
+  "text-effects",
+  "typography",
+  "swap",
+  "typewriter",
+  "remocn-port"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "from_text",
+   "type": "string",
+   "default": "Executing it?",
+   "description": "The phrase covered by the expanding caret."
+  },
+  {
+   "name": "to_text",
+   "type": "string",
+   "default": "That's where everyone quits",
+   "description": "The replacement phrase, typed one character at a time."
+  },
+  {
+   "name": "font_size",
+   "type": "number",
+   "default": 72,
+   "min": 36,
+   "max": 160,
+   "description": "Maximum size in pixels. Both phrases shrink together to fit the host."
+  },
+  {
+   "name": "font_weight",
+   "type": "enum",
+   "default": "400",
+   "options": [
+    "400",
+    "500",
+    "600",
+    "700"
+   ],
+   "description": "Weight used by both phrases. Every option is included in the bundled Geist font."
+  },
+  {
+   "name": "color",
+   "type": "color",
+   "default": "#171717",
+   "description": "Color of both phrases."
+  },
+  {
+   "name": "caret_color",
+   "type": "color",
+   "default": "#FF4DAA",
+   "description": "Top color of the caret gradient."
+  },
+  {
+   "name": "caret_color_end",
+   "type": "color",
+   "default": "#8A5CF6",
+   "description": "Bottom color of the caret gradient."
+  }
+ ],
+ "entry": "design.html",
+ "component": "caret-swap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caret-swap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "MIT AND OFL-1.1"
+ },
+ "poster": 6
+}

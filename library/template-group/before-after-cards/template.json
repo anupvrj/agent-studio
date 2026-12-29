@@ -1,0 +1,96 @@
+{
+ "id": "before-after-cards",
+ "name": "Before vs after cards",
+ "source": "our-library",
+ "category": "comparison",
+ "description": "Red/green split-tinted room. The 'without' card (cross + title + bullets) slides in from the left and marker highlights wipe over its worst lines; then the 'with' card rises from below with a green ring and a logo tile pops on its corner.",
+ "best_for": [
+  "without X vs with X",
+  "old way vs new way",
+  "problem then fix in one scene"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3.7,
+ "duration_range": {
+  "min": 2.5,
+  "max": 5,
+  "default": 3.7
+ },
+ "theme": "default",
+ "tags": [
+  "comparison"
+ ],
+ "params": [
+  {
+   "name": "before_title",
+   "type": "text",
+   "max_chars": 22,
+   "default": "Without Docs Kit"
+  },
+  {
+   "name": "before_lines",
+   "type": "list",
+   "max_items": 4,
+   "default": [
+    {
+     "text": "Code examples are a year out of date"
+    },
+    {
+     "text": "Hallucinated APIs that don't exist",
+     "mark": true
+    },
+    {
+     "text": "Answers for old package versions"
+    }
+   ]
+  },
+  {
+   "name": "after_title",
+   "type": "text",
+   "max_chars": 22,
+   "default": "With Docs Kit"
+  },
+  {
+   "name": "after_lines",
+   "type": "list",
+   "max_items": 3,
+   "default": [
+    "Pulls current docs from the source",
+    "and hands them to your coding agent"
+   ]
+  },
+  {
+   "name": "logo",
+   "type": "image",
+   "default": "assets/logo-docs-kit.png"
+  },
+  {
+   "name": "marks_at",
+   "type": "number",
+   "default": 1.31
+  },
+  {
+   "name": "after_at",
+   "type": "number",
+   "default": 2.47
+  }
+ ],
+ "layers": [
+  "background",
+  "before-card (marker-n)",
+  "after-card",
+  "logo"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "before-after-cards",
+ "origin": "library/templates/before-after-cards",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s11",
+  "note": "without-with"
+ },
+ "poster": 6
+}

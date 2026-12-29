@@ -1,0 +1,66 @@
+{
+ "id": "hf-text-stagger",
+ "name": "Text Stagger",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A transitions.dev-inspired text stagger primitive with enter, shimmer, and exit-ready words",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "text",
+  "stagger"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Build motion systems fast",
+   "description": "Headline copy. Every whitespace-separated word becomes one staggered span."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 74,
+   "min": 24,
+   "max": 160,
+   "description": "Type size of every word in pixels, clamped to 24-160. Line height stays proportional."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper"
+   ],
+   "description": "Base word colour: ink for light frames, paper for dark ones."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "blue",
+    "green",
+    "violet"
+   ],
+   "description": "Colour of the shimmer the second timeline step sweeps across the words."
+  }
+ ],
+ "entry": "design.html",
+ "component": "text-stagger.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: text-stagger",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

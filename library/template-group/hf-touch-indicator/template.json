@@ -1,0 +1,70 @@
+{
+ "id": "hf-touch-indicator",
+ "name": "Touch Indicator",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A translucent contact-circle gesture actor for mobile UI scenes: it touches the glass on the frame the host target responds, then lifts. Tap or swipe, picked by variable.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 1.5,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "mobile",
+  "gesture",
+  "touch",
+  "pointer"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "gesture",
+   "type": "enum",
+   "default": "tap",
+   "options": [
+    "tap",
+    "swipe"
+   ],
+   "description": "Gesture"
+  },
+  {
+   "name": "polarity",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Polarity"
+  },
+  {
+   "name": "targetX",
+   "type": "number",
+   "default": 50,
+   "min": 0,
+   "max": 100,
+   "description": "Target X"
+  },
+  {
+   "name": "targetY",
+   "type": "number",
+   "default": 55,
+   "min": 0,
+   "max": 100,
+   "description": "Target Y"
+  }
+ ],
+ "entry": "design.html",
+ "component": "touch-indicator.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: touch-indicator",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

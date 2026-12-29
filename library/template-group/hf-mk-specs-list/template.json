@@ -1,0 +1,28 @@
+{
+ "id": "hf-mk-specs-list",
+ "name": "Specs Checklist",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Left-aligned specs/traits checklist over footage or a board: rows slide in staggered with an accent underline sweep; light and dark schemes",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "data-viz",
+  "list",
+  "minimal",
+  "professional"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: mk-specs-list",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

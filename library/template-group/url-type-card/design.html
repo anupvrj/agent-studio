@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:Geist;src:url(assets/fonts/Geist-var.ttf);font-weight:100 900}
+
+:root{--c-bg:#FFFFFF;--c-card:#FFFFFF;--c-ink:#16181C;--c-muted:#A4A7AE;--c-accent:#1668D6;--c-accent-dark:#5B9BFF;--c-dark:#08090B;--c-glow:#1B2A44;--c-good:#22A565;--c-bad:#E5484D;--c-mark:#E6C65A;--font-head:Geist;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--shadow:0 15px 39px rgba(24,30,48,.10),0 3px 9px rgba(24,30,48,.06);background:var(--c-bg);color:var(--c-ink);font-family:var(--font-body);font-optical-sizing:none}
+#s01 .grid{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-ink) 5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 0/64.005px 64.005px,linear-gradient(color-mix(in srgb,var(--c-ink) 4.5%,var(--c-bg)) 1.8px,transparent 1.8px) 0 31.5px/64.005px 64.005px}
+#s01 .cam,#s01 .in{position:absolute;left:0;top:0;width:100%;height:100%}
+#s01 .b{position:absolute;display:block}
+#s01 .t{position:absolute;line-height:1;white-space:nowrap}
+#s01 .card{background:var(--c-card);box-shadow:var(--shadow)}
+#s01 .pill{border-radius:28.95px;background:#08090b;color:#fff;font:700 24.75px/57.9px var(--font-body);text-align:center;white-space:nowrap;letter-spacing:-.01em;width:100%;height:100%}
+#s01 .url{line-height:67.5px;font-size:45px;font-weight:430;letter-spacing:-.045em;white-space:nowrap}
+#s01 .ch{display:inline-block;max-width:0;overflow:hidden;vertical-align:top;position:relative}
+#s01 .pre{position:relative}
+#s01 .sel{position:absolute;left:-1.5px;right:-7.5px;top:-4.5px;bottom:-5.25px;background:#050506;border-radius:0 10.5px 10.5px 0;opacity:0}
+#s01 .caret{display:inline-block;width:2.7px;height:56.25px;background:var(--c-accent);vertical-align:-11.25px;margin:0 -1.35px}
+#s01 .page{border-radius:30px;overflow:hidden;width:100%;height:100%;background-color:#fff;background-size:cover;background-position:center top}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="2.2">
+<!-- s01 | template url-type-card |  -->
+<div id="s01" class="clip shot tpl-url-type-card" data-name="s01 url-type-card" data-track-kind="graphics" data-start="0" data-duration="2.2" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer grid" data-name="background"></div>
+<div class="cam" id="s01-cam">
+<div class="layer" data-name="hook-pill" style="left:289.20000000000005px;top:224px;width:501.59999999999997px;height:58px;"><div id="s01-pill" class="in pill">Skip Easy Apply · email who hires</div></div>
+<div class="layer" data-name="url-card" style="left:171px;top:562px;width:738px;height:156px;"><div id="s01-url" class="in"><div class="b card" style="left:0px;top:0px;width:738px;height:156px;border-radius:43.5px">
+<div class="b" style="left:19.5px;top:19.5px;width:547.5px;height:117px;border-radius:156px;background:#eeeff4"></div>
+<div class="b" data-layout-allow-overflow style="left:48.75px;top:0px;width:488.25px;height:156px;overflow:hidden"><div class="t url" data-layout-allow-overflow style="left:3px;top:44.25px;color:#0c0d0f"><span class="pre" id="s01-pre"><span class="sel" id="s01-sel"></span><span class="ch" id="s01-ch0">a</span><span class="ch" id="s01-ch1">n</span><span class="ch" id="s01-ch2">t</span><span class="ch" id="s01-ch3">i</span><span class="ch" id="s01-ch4">.</span><span class="ch" id="s01-ch5">j</span><span class="ch" id="s01-ch6">o</span><span class="ch" id="s01-ch7">b</span><span class="ch" id="s01-ch8">s</span><span class="ch" id="s01-ch9">/</span></span><span class="caret" id="s01-caret" data-layout-allow-occlusion></span><span style="color:#0c0d0f">https://www.linkedin.com/jobs</span></div></div>
+<div class="t" style="left:588px;top:60.315px;font-size:35.1px;font-weight:400;color:var(--c-accent);letter-spacing:-0.012em;">Cancel</div>
+</div></div></div>
+
+</div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template url-type-card
+{ const S = 0, D = 2.2, T = (t) => +(S + t).toFixed(3);
+
+const NCH = ["a","n","t","i",".","j","o","b","s","/"].length, step = 0.133, t0 = 0;
+tl.fromTo("#s01-cam", {scale: 1, transformOrigin: "50% 490px"}, {scale: 1.012, duration: D, ease: "none"}, T(0));
+tl.fromTo("#s01-url", {opacity: 0, y: 60, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4667, ease: "power3.out"}, T(0));
+if (document.querySelector("#s01-page")) tl.fromTo("#s01-page", {opacity: 0, y: 60, scale: 0.96}, {opacity: 1, y: 0, scale: 1, duration: 0.4667, ease: "power3.out"}, T(0.1));
+for (let k = 0; k < NCH; k++) tl.set("#s01-ch" + k, {maxWidth: "2em"}, T(t0 + k * step));
+const done = t0 + NCH * step;
+tl.set("#s01-sel", {opacity: 1}, T(done + 0.2)); tl.set("#s01-pre", {color: "#fff"}, T(done + 0.2));
+for (let b = done + 0.5, k = 0; b < D - 0.1; b += 0.4, k++) tl.set("#s01-caret", {opacity: k % 2 ? 1 : 0}, T(b));
+if (document.querySelector("#s01-pill")) { tl.fromTo("#s01-pill", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.25, ease: "power3.out"}, T(0));
+  tl.fromTo("#s01-pill", {opacity: 1, filter: "blur(0px)"}, {opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in"}, T(D - 0.2)); }
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

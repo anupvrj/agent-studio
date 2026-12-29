@@ -1,0 +1,29 @@
+{
+ "id": "v-yt-prism-title",
+ "name": "Chromatic Fringe Title (vertical)",
+ "source": "vertical",
+ "category": "kinetic-text",
+ "description": "Display title on a transparent root: blur-focus entrance, red/blue fringe that settles then breathes, perspective bow, slow scale drift",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 6,
+ "tags": [
+  "typography",
+  "title-card",
+  "creator"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-yt-prism-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-yt-prism-title",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 4
+}

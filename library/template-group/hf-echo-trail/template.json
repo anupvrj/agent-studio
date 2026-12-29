@@ -1,0 +1,79 @@
+{
+ "id": "hf-echo-trail",
+ "name": "Echo Trail",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A moving element renders with N ghosted copies of itself at t minus i times delta, opacity stepped down per ghost; one traversal, echoes collapsing into the settled element at rest.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "demonstrate",
+  "trail",
+  "onion-skin",
+  "ghosts",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "echoes",
+   "type": "number",
+   "default": 4,
+   "description": "Ghost copy count, clamped 2 to 6."
+  },
+  {
+   "name": "delta",
+   "type": "number",
+   "default": 0.09,
+   "description": "Lag between successive ghosts in seconds, clamped 0.03 to 0.3."
+  },
+  {
+   "name": "path",
+   "type": "enum",
+   "default": "sweep",
+   "options": [
+    "sweep",
+    "rise",
+    "arc"
+   ],
+   "description": "Authored traversal preset."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Subject accent color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the settled element holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "echo-trail.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: echo-trail",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

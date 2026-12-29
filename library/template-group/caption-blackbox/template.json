@@ -1,0 +1,51 @@
+{
+ "id": "caption-blackbox",
+ "name": "Blur-in words + black key box",
+ "source": "our-library",
+ "category": "caption",
+ "description": "A line high on the frame (y ~262, under the top safe zone). Each word blurs up into place as it is spoken, earlier words fade to grey, and the key word sits in a black rounded box that pops in. Clean and modern; suits white UI scenes with action in the middle.",
+ "best_for": [
+  "white / grid UI reels (LinkedIn, SaaS)",
+  "scenes whose action is in the middle or bottom",
+  "fast talking-head style captions"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 1.2,
+ "duration_range": {
+  "min": 0.3,
+  "max": 3,
+  "default": 1.2
+ },
+ "theme": "anti-jobs",
+ "tags": [
+  "caption"
+ ],
+ "params": [
+  {
+   "name": "top",
+   "type": "number",
+   "default": 262,
+   "description": "keep >= 230 (Instagram top safe zone)"
+  },
+  {
+   "name": "past",
+   "type": "color",
+   "default": "#73767d",
+   "description": "colour of words already spoken"
+  }
+ ],
+ "layers": [
+  "caption line (one clip per chunk)"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "caption-blackbox",
+ "origin": "library/templates/caption-blackbox",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "captions"
+ },
+ "poster": 6
+}

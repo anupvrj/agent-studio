@@ -1,0 +1,60 @@
+{
+ "id": "hf-shared-axis-y",
+ "name": "Shared Axis Y",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Per-word vertical shared-axis transition for sharp editorial swaps.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down"
+   ],
+   "description": "Which side of the baseline the words travel in from."
+  },
+  {
+   "name": "distance",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the vertical offset, so the words cover a shorter or longer run in the same time."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Word colour: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "shared-axis-y.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: shared-axis-y",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

@@ -1,0 +1,97 @@
+{
+ "id": "hf-lt-neon-border",
+ "name": "Neon Border",
+ "source": "hyperframes",
+ "category": "lower-third",
+ "description": "Two arcs of light travel the edge of a rounded panel and snap corner to corner, trailing a soft three-layer bloom. A lower third for a name and role.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "glow",
+  "loop",
+  "video-primitive"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "name",
+   "type": "string",
+   "default": "Dr. Maya Chen",
+   "description": "Name"
+  },
+  {
+   "name": "role",
+   "type": "string",
+   "default": "Host · Neuroscientist",
+   "description": "Role"
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#cc9149",
+   "description": "Accent"
+  },
+  {
+   "name": "movement",
+   "type": "enum",
+   "default": "step",
+   "options": [
+    "step",
+    "glide"
+   ],
+   "description": "Movement"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "default": 1.6,
+   "min": 0.2,
+   "max": 6,
+   "description": "Speed"
+  },
+  {
+   "name": "cornerRadius",
+   "type": "number",
+   "default": 26,
+   "min": 0,
+   "max": 90,
+   "description": "Corner radius"
+  },
+  {
+   "name": "thickness",
+   "type": "number",
+   "default": 5,
+   "min": 1,
+   "max": 16,
+   "description": "Thickness"
+  },
+  {
+   "name": "arcLength",
+   "type": "number",
+   "default": 22,
+   "min": 5,
+   "max": 100,
+   "description": "Arc length"
+  },
+  {
+   "name": "glow",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 2,
+   "description": "Glow"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lt-neon-border",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

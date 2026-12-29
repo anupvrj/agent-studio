@@ -1,0 +1,30 @@
+{
+ "id": "hf-us-map-bubble",
+ "name": "US Bubble Map",
+ "source": "hyperframes",
+ "category": "map",
+ "description": "Animated US bubble map with proportional city markers, value callouts, and connection lines — composable with us-map",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "data",
+  "map",
+  "geography",
+  "usa",
+  "bubble",
+  "cities"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: us-map-bubble",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

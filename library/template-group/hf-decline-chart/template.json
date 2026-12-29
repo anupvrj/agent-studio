@@ -1,0 +1,56 @@
+{
+ "id": "hf-decline-chart",
+ "name": "Decline Chart",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A metric line draws downward as its value counts down and the ambient background darkens in lockstep.",
+ "best_for": [
+  "agitate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "data",
+  "chart",
+  "decline",
+  "metric",
+  "problem"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label",
+   "type": "string",
+   "default": "Retention",
+   "description": "Label shown above the declining value."
+  },
+  {
+   "name": "start_value",
+   "type": "number",
+   "default": 82,
+   "min": 0,
+   "max": 100,
+   "description": "Metric value at the start of the decline."
+  },
+  {
+   "name": "end_value",
+   "type": "number",
+   "default": 34,
+   "min": 0,
+   "max": 100,
+   "description": "Metric value at the bottom of the decline."
+  }
+ ],
+ "entry": "design.html",
+ "component": "decline-chart.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: decline-chart",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

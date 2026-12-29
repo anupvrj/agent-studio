@@ -1,0 +1,27 @@
+{
+ "id": "hf-thread-message-stack",
+ "name": "Thread Message Stack",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "A source-owned editable conversation stack with arbitrary incoming and outgoing messages",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "social",
+  "conversation",
+  "messages"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: thread-message-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

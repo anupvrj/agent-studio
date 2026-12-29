@@ -1,0 +1,69 @@
+{
+ "id": "hf-scroll-feed",
+ "name": "Scroll Feed",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A loop-friendly column of varied skeleton post cards scrolls upward with subtle motion trails and an agitated pace.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "effects",
+  "scroll",
+  "feed",
+  "loop",
+  "agitation"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "speed",
+   "type": "enum",
+   "default": "doom",
+   "options": [
+    "doom",
+    "frantic"
+   ],
+   "description": "Pace of the upward feed movement."
+  },
+  {
+   "name": "card_count",
+   "type": "number",
+   "default": 6,
+   "min": 4,
+   "max": 10,
+   "description": "Number of skeleton posts in one repeated feed cycle."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated seconds (from mount start); each cue advances the feed by one card. Empty synthesizes evenly spaced flicks, one per card."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the feed scrolls until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "scroll-feed.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: scroll-feed",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

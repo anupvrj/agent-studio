@@ -1,0 +1,64 @@
+{
+ "id": "hf-magnetic-cursor",
+ "name": "Magnetic Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A soft dot pointer glides across an editor toolbar, is pulled into each button and morphs into its rounded hover plate while the icon leans toward it, presses one, and leaves as a dot.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.6,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "pointer",
+  "hover",
+  "morph",
+  "toolbar"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#3b82f6",
+   "description": "Accent"
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "light",
+   "options": [
+    "light",
+    "dark"
+   ],
+   "description": "Tone"
+  },
+  {
+   "name": "visits",
+   "type": "string",
+   "default": "0,3",
+   "description": "Comma-separated indexes 0-5: bold, italic, underline, link, list, image."
+  },
+  {
+   "name": "press",
+   "type": "number",
+   "default": 2,
+   "min": 1,
+   "max": 3,
+   "description": "Pressed visit"
+  }
+ ],
+ "entry": "design.html",
+ "component": "magnetic-cursor.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: magnetic-cursor",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

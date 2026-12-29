@@ -1,0 +1,65 @@
+{
+ "id": "hf-ink-bleed-reveal",
+ "name": "Ink Bleed Reveal",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Liquid ink blooms through paper under a gooey blur-plus-threshold filter, merges, then contracts as a crisp slotted mark resolves beneath it, with static seeded paper grain riding the result.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "texture",
+  "reveal",
+  "gooey",
+  "svg-filter",
+  "deterministic",
+  "experiment"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "blobs",
+   "type": "number",
+   "default": 5,
+   "min": 4,
+   "max": 6,
+   "description": "How many ink blobs bleed and merge (4 to 6)."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Ink tint: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the revealed mark holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ink-bleed-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ink-bleed-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

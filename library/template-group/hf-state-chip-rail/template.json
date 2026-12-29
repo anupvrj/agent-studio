@@ -1,0 +1,82 @@
+{
+ "id": "hf-state-chip-rail",
+ "name": "State Chip Rail",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A rail of mono status chips advances a seek-safe data-state snap machine on a cue schedule: active chip ink on surface, done chips dim, pending chips hollow, optional badges pop beside one state.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "state-machine",
+  "status",
+  "chips",
+  "rail"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "states",
+   "type": "string",
+   "default": "Queued,Reading,Drafting,Done",
+   "description": "Comma-separated chip labels in machine order (2 to 8 states)."
+  },
+  {
+   "name": "times",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated activation times in seconds, one per advance (state 1 onward). Blank entries use the default even rhythm."
+  },
+  {
+   "name": "badge_state",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 7,
+   "description": "Index of the state the badges pop beside."
+  },
+  {
+   "name": "badges",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated badge labels shown beside the badge state. Empty disables."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used by the active chip."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "How the rail leaves the frame. Default none: the hold ends the film."
+  }
+ ],
+ "entry": "design.html",
+ "component": "state-chip-rail.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: state-chip-rail",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

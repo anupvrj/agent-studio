@@ -1,0 +1,28 @@
+{
+ "id": "hf-settings-toggle-flow",
+ "name": "Settings Toggle Flow",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A composed settings flow with preference rows, toggle switches, and active-state feedback",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "ui-flow",
+  "settings",
+  "toggle"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "settings-toggle-flow.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: settings-toggle-flow",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

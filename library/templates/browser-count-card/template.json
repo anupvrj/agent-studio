@@ -1,0 +1,23 @@
+{
+ "id": "browser-count-card", "name": "Browser card with a counting number", "category": "stat",
+ "description": "A browser window card (tab title + header photo) scales in, skeleton rows shimmer while it 'loads', then a big accent number counts up with its label below, the header photo turns from grey to colour and the number pulses once.",
+ "best_for": ["a website, app or project result (visitors, users, signups)", "a before-to-after metric on one product", "'what happened next' payoffs"],
+ "duration": {"min": 2.4, "max": 6, "default": 3.8},
+ "key_moment": 3.6, "theme": "warm-paper",
+ "props": {
+  "tab": {"type": "text", "max_chars": 24, "default": "College fest website"},
+  "image": {"type": "image", "default": "assets/fest-crowd.jpg", "description": "a landscape photo for the header strip"},
+  "grey_photo": {"type": "boolean", "default": true, "description": "starts grey, turns colour when the number counts"},
+  "from": {"type": "number", "default": 0},
+  "value": {"type": "number", "default": 1200},
+  "value_text": {"type": "text", "max_chars": 7, "default": "1,200", "description": "final text, with separators, prefix or suffix"},
+  "number_px": {"type": "number", "default": 250},
+  "label": {"type": "text", "max_chars": 18, "default": "visitors"},
+  "count_at": {"type": "number", "default": 2.0},
+  "count_seconds": {"type": "number", "default": 1.0},
+  "tag": {"type": "text", "max_chars": 8, "default": "Sample"}
+ },
+ "layers": ["browser-card", "tag"],
+ "transitions": {"in": ["hard-cut", "push-up"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s11+s13", "note": "photo: Pexels 1105666 (Vishnu R Nair)"}
+}

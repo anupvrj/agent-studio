@@ -1,0 +1,61 @@
+{
+ "id": "hf-char-slam-explode",
+ "name": "Char Slam Explode",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Headline glyphs hold in a deterministic scatter, then reassemble with an overshooting slam and a three-frame landing shake.",
+ "best_for": [
+  "emphasize"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.5,
+ "tags": [
+  "motion-primitive",
+  "typography",
+  "text-treatment",
+  "scatter",
+  "slam",
+  "impact"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Impact",
+   "description": "Text split into glyphs for the scatter and slam."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Headline and glow color."
+  },
+  {
+   "name": "spread",
+   "type": "enum",
+   "default": "tight",
+   "options": [
+    "tight",
+    "wild"
+   ],
+   "description": "Distance and rotation of the scattered glyphs."
+  }
+ ],
+ "entry": "design.html",
+ "component": "char-slam-explode.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: char-slam-explode",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

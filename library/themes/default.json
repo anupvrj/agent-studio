@@ -1,0 +1,12 @@
+{
+ "id": "default",
+ "name": "Repo Dive (Claude skills reel)",
+ "source": "a reel made with the Studio",
+ "description": "Cream light room + near-black stage room, one indigo accent, Inter 800 headlines with an Instrument Serif italic key line. The quality bar.",
+ "vars": {
+  "--c-bg": "#EEEDEA", "--c-card": "#FFFFFF", "--c-ink": "#1C1C22", "--c-muted": "#6A6A74",
+  "--c-accent": "#4F5BD5", "--c-accent-dark": "#A9B1FF", "--c-dark": "#07080C", "--c-glow": "#2A3070",
+  "--c-good": "#2FB67C", "--c-bad": "#F26B5B", "--c-mark": "#F4B740",
+  "--font-head": "Inter", "--font-body": "Inter", "--font-serif": "\"Instrument Serif\"", "--font-mono": "\"JetBrains Mono\""
+ }
+}

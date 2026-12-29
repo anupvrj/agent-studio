@@ -1,0 +1,31 @@
+{
+ "id": "hf-parallax-unzoom",
+ "name": "Parallax Unzoom",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Reveal transition — focus card scales down from full frame as siblings parallax in to form a grid (reverse of parallax-zoom)",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "transition",
+  "reveal",
+  "unzoom",
+  "parallax",
+  "grid",
+  "hero"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "parallax-unzoom.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: parallax-unzoom",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

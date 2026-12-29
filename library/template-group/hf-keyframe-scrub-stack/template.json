@@ -1,0 +1,28 @@
+{
+ "id": "hf-keyframe-scrub-stack",
+ "name": "Keyframe Scrub Stack",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A keyframe-sequenced stack of cards with offset timing and easing presets.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "advanced-motion",
+  "anime-inspired",
+  "hyperframes-native"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "keyframe-scrub-stack.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: keyframe-scrub-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

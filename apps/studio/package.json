@@ -1,0 +1,34 @@
+{
+  "name": "agent-studio",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "description": "Local UI to build Claude Code agents, skills, rules and pipelines, and run them with live logs.",
+  "scripts": {
+    "dev": "node server.js --dev",
+    "build": "next build",
+    "start": "node scripts/studio.mjs start",
+    "restart": "node scripts/studio.mjs restart",
+    "stop": "node scripts/studio.mjs stop",
+    "undo": "node scripts/studio.mjs undo",
+    "test": "PATH=\"$PWD/test/safe-bin:$PATH\" node --test test/apps.test.mjs test/zernio.test.mjs test/zernio-post.test.mjs test/lessons.test.mjs test/workspaces.test.mjs test/calendar-days.test.mjs test/runs.test.mjs test/stream.test.mjs test/away.test.mjs test/understand.test.mjs test/engine.test.mjs test/openrouter.test.mjs test/google.test.mjs test/codex.test.mjs test/connections.test.mjs test/permissions.test.mjs test/automations.test.mjs test/studio.test.mjs test/projects.test.mjs test/slack.test.mjs test/guard.test.mjs test/install.test.mjs test/login.test.mjs test/sandbox.test.mjs test/workflows.test.mjs test/deliver.test.mjs test/plain.test.mjs test/web-pictures.test.mjs test/chat-view.test.mjs test/chat.test.mjs",
+    "studio": "node scripts/studio.mjs restart",
+    "setup": "node scripts/setup.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource/instrument-sans": "^5.3.1",
+    "@langchain/langgraph": "^1.8.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@xyflow/react": "^13.1.0",
+    "croner": "^11.2.0",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "yaml": "^2.9.1"
+  }
+}

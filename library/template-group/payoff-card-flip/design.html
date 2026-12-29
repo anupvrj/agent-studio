@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Reel</title>
+<!-- Compiled by steps/compile.mjs from storyboard.json. Every animated element sits in a plain .layer wrapper (move it in the editor);
+     re-running the compiler overwrites hand edits, so edit in the browser editor only after the last compile. -->
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/Inter-Variable.ttf);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+
+:root{--c-bg:#EEEDEA;--c-card:#FFFFFF;--c-ink:#1C1C22;--c-muted:#6A6A74;--c-accent:#4F5BD5;--c-accent-dark:#A9B1FF;--c-dark:#07080C;--c-glow:#2A3070;--c-good:#2FB67C;--c-bad:#F26B5B;--c-mark:#F4B740;--font-head:Inter;--font-body:Inter;--font-serif:"Instrument Serif";--font-mono:"JetBrains Mono"}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--c-bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--c-bg);font-family:var(--font-body);color:var(--c-ink);-webkit-font-smoothing:antialiased}
+.shot{position:absolute;inset:0;overflow:hidden;background:var(--c-bg)}
+/* a scene over a lifted background video lets it show through */
+.clip.clear{background:transparent!important}
+/* .layer = the box you move, resize and rotate in the editor. It is never animated. */
+.layer{position:absolute}
+.layer.full{left:0;top:0;width:1080px;height:1920px}
+.in{position:relative}
+.cam,.fx{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#captions{position:absolute;inset:0;z-index:500;pointer-events:none}
+.cap{position:absolute;inset:0}
+#s01{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#s01.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+#s01 .cam{transform-origin:50% 13%}
+#s01 .wash{inset:0}
+#s01 .head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#s01 .serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+#s01 .stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+#s01 .tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+#s01 .rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+#s01 .rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}
+#s01 .rail i.on{background:var(--accent)}
+#s01 .rail span{margin-right:14px}
+#s01 .before{left:120px;top:400px;width:840px;height:720px;border-radius:60px;background:linear-gradient(160deg,color-mix(in srgb,var(--c-bad) 80%,#fff),var(--c-bad));transform:rotateY(48deg) rotateZ(-11deg) translateX(-190px);opacity:.75;filter:blur(3px)}
+#s01 .pose{border-radius:64px;background:linear-gradient(160deg,var(--c-good),color-mix(in srgb,var(--c-good) 70%,#000));color:#fff;box-shadow:30px 70px 140px color-mix(in srgb,var(--c-good) 48%,transparent),0 5px 0 rgba(255,255,255,.4) inset;width:100%;height:100%;backface-visibility:hidden;transform:rotateY(-13deg) rotateX(5deg) rotateZ(2.5deg)}
+#s01 .badge{left:64px;top:62px;width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center}
+
+</style>
+<script src="gsap.min.js"></script>
+</head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="2.5">
+<!-- s01 | template payoff-card-flip |  -->
+<div id="s01" class="clip shot tpl-payoff-card-flip" data-name="s01 payoff-card-flip" data-track-kind="graphics" data-start="0" data-duration="2.5" data-track-index="1" data-layout-allow-overflow data-layout-allow-overlap style="z-index:1">
+<div class="layer full" data-name="transition"><div class="fx" id="s01-fx">
+<div class="layer full" data-name="camera"><div class="cam" id="s01-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(1000px 900px at 20% 24%,color-mix(in srgb,var(--c-good) 30%,var(--c-bg)),transparent 72%),radial-gradient(1000px 900px at 90% 74%,color-mix(in srgb,var(--c-good) 18%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="flip-space" style="inset:0;perspective:1500px"><div class="layer before" data-name="before-card"></div>
+<div class="layer" data-name="payoff-card" style="left:110px;top:390px;width:860px;height:750px;perspective:1500px;perspective-origin:430px 570px"><div class="in" id="s01-card" style="width:100%;height:100%;transform-style:preserve-3d"><div class="pose">
+<div class="layer badge" data-name="tick"><svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+<div class="layer head" data-name="headline" style="left:64px;top:324px;font-size:136px">You found</div>
+<div class="layer serif" data-name="headline-key" style="left:60px;top:456px;font-size:230px;color:#fff">it first</div>
+</div></div></div></div>
+</div></div>
+</div></div>
+</div>
+<!-- CAPTIONS: one clip per phrase, word times from words.json (none) -->
+<div id="captions" data-track-kind="captions">
+</div>
+<!-- AUDIO: separate clips -->
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+gsap.config({ force3D: false }); // keeps zoomed text sharp
+const tl = gsap.timeline({ paused: true });
+// counting number: tl.fromTo(counter("#id"), {v:0}, {v:1200, ...}); keeps the text's prefix, suffix and separators
+function counter(sel, opts) { const el = document.querySelector(sel); if (!el) return { v: 0 };
+  const txt = el.textContent, m = txt.match(/[\d.,]+/) || ["0"], pre = txt.slice(0, m.index || 0), post = txt.slice((m.index || 0) + m[0].length);
+  const dec = (m[0].split(".")[1] || "").length; let n = 0;
+  return { get v() { return n; }, set v(x) { n = x; el.textContent = pre + x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + post; } }; }
+// s01 | template payoff-card-flip
+{ const S = 0, D = 2.5, T = (t) => +(S + t).toFixed(3);
+
+tl.fromTo("#s01-card", {rotationY:-180}, {rotationY:0,duration:0.5,ease:"power2.inOut",immediateRender:true}, T(Math.min(D - 0.6, 0.84)));
+tl.fromTo("#s01-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+
+}
+// ---------- captions
+
+window.__timelines["main"] = tl;
+</script>
+</body></html>

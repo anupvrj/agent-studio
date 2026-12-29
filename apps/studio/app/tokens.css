@@ -1,0 +1,29 @@
+/* Design tokens of the v4 redesign. Every colour, size and radius in new views comes from here. */
+:root {
+  /* text */
+  --ink: #121826; --text: #4a5368; --text-2: #5a6379; --text-3: #626b80;
+  /* selected or working */
+  --blue: #1b45d7; --blue-soft: #e9effd; --blue-bubble: #dbe4fb;
+  /* your turn */
+  --amber: #e9a100; --amber-soft: #fff1cc; --amber-note: #fff5dc; --amber-ink: #6b4700;
+  /* done / wrong */
+  --green: #1f9d61; --green-soft: #e4f5ec; --green-ink: #146c42;
+  --red: #b3261e; --red-soft: #fcebea;
+  /* surfaces and lines */
+  --bg: #fff; --side: #f3f5f9; --band: #f5f7fc; --chip: #eceff5; --tile: #e3e8f2; --off: #a5adbf; --track: #e2e7ee;
+  --line: #dfe3eb; --line-soft: #eaedf3; --line-strong: #cfd5e0;
+  /* shape */
+  --r-sm: 6px; --r: 8px; --r-lg: 12px;
+  --shadow-sm: 0 1px 2px rgba(18, 24, 38, .08);
+  --shadow-pop: 0 12px 32px rgba(18, 24, 38, .16), 0 2px 6px rgba(18, 24, 38, .08);
+  --shade: rgba(18, 24, 38, .42);
+  /* controls */
+  --h: 36px; --h-sm: 30px;
+  /* type */
+  --font: 'Instrument Sans', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* layout */
+  --side-w: 228px; --phone-bar: 56px;
+  /* stacking */
+  --z-side: 40; --z-overlay: 60; --z-pop: 70; --z-toast: 90;
+}

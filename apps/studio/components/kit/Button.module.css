@@ -1,0 +1,27 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none;
+  border: 1px solid transparent; border-radius: var(--r); background: none; color: var(--ink);
+  font-family: var(--font); font-size: 14px; line-height: 20px; font-weight: 600; white-space: nowrap; text-decoration: none; cursor: pointer;
+  transition: background .12s, border-color .12s, color .12s;
+}
+.btn:hover { text-decoration: none; }
+.btn svg { flex: none; }
+.md { height: var(--h); padding: 0 14px; }
+.sm { height: var(--h-sm); padding: 0 10px; font-size: 13px; gap: 6px; }
+.wide { width: 100%; }
+.square { padding: 0; width: var(--h); color: var(--text-2); }
+.square.sm { width: var(--h-sm); }
+.primary { background: var(--ink); color: #fff; }
+.primary:hover:not(:disabled) { background: #2a3347; }
+.default { background: #fff; border-color: var(--line-strong); }
+.default:hover:not(:disabled) { background: var(--band); border-color: #b8c0cf; }
+.ghost { color: var(--text); }
+.ghost:hover:not(:disabled) { background: var(--chip); color: var(--ink); }
+.danger { background: #fff; border-color: var(--line-strong); color: var(--red); }
+.danger:hover:not(:disabled) { background: var(--red-soft); border-color: #e3b4b0; }
+.btn:disabled { cursor: default; opacity: .5; }
+.btn[aria-busy]:disabled { opacity: .75; cursor: progress; }
+.text { overflow: hidden; text-overflow: ellipsis; }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (pointer: coarse) { .md { height: 40px; } .square.md { width: 40px; } .sm { height: 36px; } .square.sm { width: 36px; } }

@@ -1,0 +1,31 @@
+{
+ "id": "hf-orbit-card",
+ "name": "Orbit Card",
+ "source": "hyperframes",
+ "category": "3d",
+ "description": "A single feature card orbits a dot sphere on approved Blender camera motion.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "3d-motion",
+  "cards",
+  "feature-reveal",
+  "dots",
+  "orbit",
+  "blender-motion",
+  "sphere"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: orbit-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

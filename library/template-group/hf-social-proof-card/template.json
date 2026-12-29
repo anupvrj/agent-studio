@@ -1,0 +1,67 @@
+{
+ "id": "hf-social-proof-card",
+ "name": "Social Proof Card",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "The app-store close as one mountable scene: wordmark, five stars, a proof line, three feature icons and a CTA capsule build in a quiet stagger and hold - measured from reference ad footage. For an animated star sweep use star-rating-fill; for a quote card use testimonial-proof-card; for a bare lockup use cta-lockup",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "social-proof",
+  "end-card",
+  "cta",
+  "vertical"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "brand",
+   "type": "string",
+   "default": "HyperFrames",
+   "description": "Wordmark at the top of the card."
+  },
+  {
+   "name": "proof",
+   "type": "string",
+   "default": "12,000+ creators",
+   "description": "Social-proof line under the stars."
+  },
+  {
+   "name": "cta",
+   "type": "string",
+   "default": "Start rendering free",
+   "description": "Label on the closing capsule."
+  },
+  {
+   "name": "f1",
+   "type": "string",
+   "default": "Write|plain HTML",
+   "description": "First feature, | breaks the line."
+  },
+  {
+   "name": "f2",
+   "type": "string",
+   "default": "Render|pixel-perfect",
+   "description": "Second feature, | breaks the line."
+  },
+  {
+   "name": "f3",
+   "type": "string",
+   "default": "Own|every line",
+   "description": "Third feature, | breaks the line."
+  }
+ ],
+ "entry": "design.html",
+ "component": "social-proof-card.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: social-proof-card",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

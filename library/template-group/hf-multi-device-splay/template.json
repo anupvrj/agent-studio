@@ -1,0 +1,45 @@
+{
+ "id": "hf-multi-device-splay",
+ "name": "Multi Device Splay",
+ "source": "hyperframes",
+ "category": "3d",
+ "description": "Phone, tablet, and desktop product mockups fan from a centered stack into a proud splayed arrangement with a subtle idle float.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "device",
+  "phone",
+  "tablet",
+  "desktop",
+  "splay"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Shared accent color used by all three product screens."
+  }
+ ],
+ "entry": "design.html",
+ "component": "multi-device-splay.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: multi-device-splay",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

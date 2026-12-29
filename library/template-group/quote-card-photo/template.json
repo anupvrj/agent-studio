@@ -1,0 +1,89 @@
+{
+ "id": "quote-card-photo",
+ "name": "Quote card over a photo or clip",
+ "source": "our-library",
+ "category": "quote",
+ "description": "A full-frame real photo or muted b-roll clip; a white quote card rises into the lower half, a marker sweeps across the key phrase, and a small tag names the source (whose words, which document).",
+ "best_for": [
+  "quoting a line from a document, review, post or person",
+  "showing what someone wrote or said over b-roll",
+  "a testimonial"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 2,
+  "max": 6,
+  "default": 3
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "quote"
+ ],
+ "params": [
+  {
+   "name": "video",
+   "type": "video",
+   "default": "",
+   "description": "a muted 9:16 clip; empty to use the image"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/recruiter-reads.jpg"
+  },
+  {
+   "name": "before",
+   "type": "text",
+   "max_chars": 40,
+   "default": ""
+  },
+  {
+   "name": "mark",
+   "type": "text",
+   "max_chars": 30,
+   "default": "Frontend developer.",
+   "description": "the highlighted key phrase"
+  },
+  {
+   "name": "after",
+   "type": "text",
+   "max_chars": 80,
+   "default": " Built three apps used by four hundred students."
+  },
+  {
+   "name": "label",
+   "type": "text",
+   "max_chars": 24,
+   "default": "Friend's resume (sample)"
+  },
+  {
+   "name": "card_top",
+   "type": "number",
+   "default": 1000,
+   "description": "keep the card bottom above y 1500"
+  },
+  {
+   "name": "card_at",
+   "type": "number",
+   "default": 1.6
+  }
+ ],
+ "layers": [
+  "background",
+  "quote-card",
+  "label"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "quote-card-photo",
+ "origin": "library/templates/quote-card-photo",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s09",
+  "note": "clip: Pexels video 5971459 (cottonbro studio)"
+ },
+ "poster": 2
+}

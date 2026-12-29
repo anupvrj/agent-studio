@@ -1,0 +1,31 @@
+{
+ "id": "v-lt-bold-block",
+ "name": "Lower Third — Bold Block (vertical)",
+ "source": "vertical",
+ "category": "lower-third",
+ "description": "High-energy podcast lower third: solid dark block wipes in, uppercase name slams up, accent tag pops",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4.8,
+ "tags": [
+  "lower-third",
+  "overlay",
+  "podcast",
+  "interview",
+  "bold"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-lt-bold-block",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-lt-bold-block",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 3
+}

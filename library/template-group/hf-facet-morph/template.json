@@ -1,0 +1,68 @@
+{
+ "id": "hf-facet-morph",
+ "name": "Facet Morph",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "A faceted low-poly mass of 36 triangles continuously reshapes between three authored silhouettes (blob, mark, badge) with per-facet flat shading that recomputes as the vertices move. Light reads from the upper left; lit facets lift toward a pale accent-tinted tone while turned-away facets fall toward near-black. One calm continuous morph, then a settled hold.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "intro",
+  "morph",
+  "low-poly",
+  "svg",
+  "deterministic"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "forms",
+   "type": "string",
+   "default": "blob,mark,badge",
+   "description": "Comma-separated silhouette sequence from blob, mark, badge."
+  },
+  {
+   "name": "hold_last",
+   "type": "boolean",
+   "default": true,
+   "description": "True settles dead still on the final silhouette; false keeps the mass slowly breathing through the hold."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Tint of the lit facets."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. None holds the settled mass."
+  }
+ ],
+ "entry": "design.html",
+ "component": "facet-morph.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: facet-morph",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

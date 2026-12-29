@@ -1,0 +1,49 @@
+.chat { display: flex; flex-direction: column; height: 100%; min-height: 0; background: #fff; padding: 0 24px 24px; gap: 12px; }
+.log { position: relative; flex: 1 1 0; min-height: 60px; margin: 0 -24px; padding: 24px 24px 12px; overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; }
+.column { width: 100%; max-width: 720px; margin: auto auto 0; display: flex; flex-direction: column; gap: 18px; } .column > * { flex: none; }
+.above, .composer { container: composer / inline-size; width: 100%; max-width: 720px; margin: 0 auto; } .log:focus-visible { outline-offset: -3px; }
+/* The card gives way before the box does, and scrolls inside itself. */
+.above { flex: 0 1 auto; min-height: 0; max-height: 64%; display: flex; flex-direction: column; border-radius: 14px; } .above > * { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.empty { color: var(--text-2); }
+.ideas { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; max-width: 720px; margin: 0 auto; } .ideas button { padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text); font-family: var(--font); font-size: 13px; line-height: 18px; cursor: pointer; } .ideas button:hover { border-color: var(--off); color: var(--ink); }
+.agent { color: var(--text); line-height: 22px; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.user { align-self: flex-end; max-width: 84%; background: var(--blue-bubble); color: #2b3753; border-radius: 14px; padding: 10px 14px; line-height: 22px; }
+.error { color: var(--red); }
+.files { margin-top: 8px; }
+.work { border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.work > button, .workLine { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 8px 12px; border: 0; background: none; border-radius: 10px; text-align: left; color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 20px; }
+.work > button { cursor: pointer; } .work > button:hover { background: var(--side); }
+.work svg { flex: none; color: var(--text-2); transition: transform .15s; } .work .doing { color: var(--blue); animation: spin 1.6s linear infinite; } .work .did { color: var(--green); } .work .up { transform: rotate(180deg); }
+.work b { flex: 1; min-width: 0; font-weight: 500; overflow-wrap: anywhere; } .work b + span { flex: none; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.workMore { padding: 0 14px 12px 38px; font-size: 13px; line-height: 19px; color: var(--text-2); overflow-wrap: anywhere; }
+.thinking { display: flex; align-items: center; gap: 4px; color: var(--text-2); font-size: 13px; }
+.thinking i { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); animation: blink 1.2s infinite; } .thinking i:nth-child(2) { animation-delay: .2s; } .thinking i:nth-child(3) { animation-delay: .4s; }
+.thinking span { margin-left: 6px; }
+.composer { flex: none; background: #fff; border: 1px solid var(--line-strong); border-radius: 16px; padding: 12px 12px 10px 14px; display: grid; gap: 8px; box-shadow: var(--shadow-sm); grid-template-columns: minmax(0, 1fr); }
+.composer:focus-within { border-color: var(--blue); outline: 2px solid var(--blue-soft); }
+.drag { border-color: var(--blue); background: var(--blue-soft); }
+.composer textarea { display: block; width: 100%; border: 0; outline: 0; padding: 0; background: none; resize: none; color: var(--ink); font-family: var(--font); font-size: 15px; line-height: 22px; min-height: 24px; overflow-y: auto; }
+.composer textarea::placeholder { color: var(--text-3); opacity: 1; }
+.voice { font-size: 13px; line-height: 18px; color: var(--text-2); }
+.bar { display: flex; align-items: center; gap: 2px; }
+.tool { width: 30px; height: 30px; border: 0; border-radius: var(--r-sm); background: none; color: var(--text-2); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; margin-left: -6px; }
+.tools ~ .tool { margin: 0 4px 0 0; }
+.tool:hover:not(:disabled) { background: var(--chip); color: var(--ink); }
+.live, .live:hover:not(:disabled) { background: var(--red-soft); color: var(--red); }
+.tools { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: flex-start; gap: 6px; margin: 0 6px 0 4px; }
+.tools > * { min-width: 0; flex: 0 1 auto; } .tools button { min-width: 0; overflow: hidden; max-width: 240px; } .tools button:hover { background: var(--chip); }
+.context { justify-self: start; display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 10px; border-radius: 6px; background: var(--blue-soft); color: var(--blue); font-size: 13px; line-height: 20px; font-weight: 600; } .context button { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 22px; padding: 0; border: 0; border-radius: 4px; background: none; color: inherit; cursor: pointer; } .context button:hover { background: rgba(20, 60, 200, .1); }
+.send { flex: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.send:disabled { background: #8b94a7; cursor: default; }
+.tool:disabled { opacity: .5; cursor: default; }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes blink { 50% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { .work .doing { animation: none; } }
+@media (max-width: 760px) { .chat { padding: 0 14px 14px; } .log { margin: 0 -14px; padding: 18px 14px 4px; } .composer textarea { font-size: 16px; } }
+@media (pointer: coarse), (max-width: 760px) { .tool, .send { width: 40px; height: 40px; } .tools button, .ideas button { min-height: 40px; } .context button { width: 40px; height: 40px; margin: -6px 0; } }
+@media (max-height: 560px) { .log { min-height: 0; } }
+
+/* In a narrow chat the account is its letter only; its name stays in the label of the button and in the list. */
+@container composer (max-width: 440px) { .tools { margin: 0 4px; } .tools [data-via] { display: none; } .tools button { gap: 6px; padding: 0 7px; } }

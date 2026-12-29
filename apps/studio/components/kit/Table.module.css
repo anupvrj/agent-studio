@@ -1,0 +1,23 @@
+.wrap { border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; overflow-x: auto; overflow-y: hidden; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; padding: 10px 18px; background: var(--band); color: var(--text); font-size: 13px; line-height: 20px; font-weight: 500; white-space: nowrap; border-bottom: 1px solid var(--line); }
+.table td { padding: 12px 18px; vertical-align: middle; border-top: 1px solid var(--line-soft); color: var(--text-2); }
+.table tbody tr:first-child td { border-top: 0; }
+.press { cursor: pointer; }
+.press:hover { background: #fafbfd; }
+.open { all: unset; display: block; cursor: pointer; border-radius: 4px; color: var(--ink); }
+.open:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.more { display: flex; align-items: center; justify-content: space-between; padding: 10px 18px; border-top: 1px solid var(--line); color: var(--text-3); font-size: 13px; }
+/* A small laptop: the name keeps its room, the space between columns gives way. */
+@media (min-width: 761px) { .table :is(th, td):first-child { min-width: 150px; } }
+@media (min-width: 761px) and (max-width: 1180px) { .table th { width: auto !important; } .table :is(th, td) { padding-left: 10px; padding-right: 10px; } .table :is(th, td):first-child { padding-left: 16px; } .table :is(th, td):last-child { padding-right: 16px; } }
+@media (max-width: 760px) {
+  .table, .table tbody, .table tr, .table td { display: block; }
+  .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table tr { padding: 12px 16px; border-top: 1px solid var(--line); }
+  .table tbody tr:first-child { border-top: 0; }
+  .table td { border: 0; padding: 4px 0; text-align: left !important; }
+  .table td[data-label] { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; align-items: center; }
+  .table td[data-label] > * { justify-self: start; max-width: 100%; }
+  .table td[data-label]::before { content: attr(data-label); color: var(--text-3); font-size: 13px; }
+}

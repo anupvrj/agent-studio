@@ -1,0 +1,31 @@
+{
+ "id": "hf-vfx-iphone-device",
+ "name": "iPhone & MacBook 3D Showcase",
+ "source": "hyperframes",
+ "category": "3d",
+ "description": "Real GLTF iPhone 15 Pro Max and MacBook Pro models with live HTML-in-Canvas screen content, morphing glass lens, product review camera choreography, and 360° turntable.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 15,
+ "tags": [
+  "html-in-canvas",
+  "3d",
+  "device",
+  "iphone",
+  "macbook",
+  "gltf"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: vfx-iphone-device",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "notes": "In our renders the screen or glass content stays black (html-in-canvas), so check a frame before you use it.",
+ "poster": 6
+}

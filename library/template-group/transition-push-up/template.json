@@ -1,0 +1,37 @@
+{
+ "id": "transition-push-up",
+ "name": "Push up",
+ "source": "our-library",
+ "category": "transition",
+ "description": "The outgoing scene is pushed up and out of frame while the next one rises from below (the resume reel's panel exits, as a scene-wide move).",
+ "best_for": [
+  "next step in a sequence",
+  "scrolling to more of the same thing",
+  "panels and cards"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 0.15,
+  "max": 0.5,
+  "default": 0.3
+ },
+ "theme": "default",
+ "tags": [
+  "transition"
+ ],
+ "params": [],
+ "layers": [],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "transition-push-up",
+ "origin": "library/templates/transition-push-up",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s01",
+  "note": "panels drop out with y +1400 power2.in"
+ },
+ "poster": 2
+}

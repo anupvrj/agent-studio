@@ -1,0 +1,51 @@
+{
+ "id": "hf-notes-typing",
+ "name": "Notes Typing",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "The notes-app confession as a mountable scene: a bold title, then body lines typed character by character on the measured human keystroke rhythm, the caret riding every landed character and jumping down at each paragraph. For a bare prompt line use typed-prompt; for an even mechanical reveal use typewriter",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "motion-primitive",
+  "notes",
+  "typing",
+  "mock-ui",
+  "vertical"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "title",
+   "type": "string",
+   "default": "Things nobody told me|about video.",
+   "description": "Bold note title. A | breaks the line."
+  },
+  {
+   "name": "lines",
+   "type": "string",
+   "default": "my videos sucked|my tools cost $$$|and re-edits never end.",
+   "description": "Pipe-separated body lines, typed one after another."
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "default": 1,
+   "min": 0.5,
+   "max": 2,
+   "description": "Typing speed multiplier. 1 is the measured human rhythm."
+  }
+ ],
+ "entry": "design.html",
+ "component": "notes-typing.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: notes-typing",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

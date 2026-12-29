@@ -1,0 +1,55 @@
+{
+ "id": "hf-aurora-drift",
+ "name": "Aurora Drift",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "Three soft accent-derived aurora fields drift in an exact ambient loop over a deep base and faint vignette.",
+ "best_for": [
+  "orient"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "background",
+  "aurora",
+  "gradient",
+  "ambient",
+  "loopable"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used to derive the aurora hues."
+  },
+  {
+   "name": "mood",
+   "type": "enum",
+   "default": "deep",
+   "options": [
+    "deep",
+    "bright"
+   ],
+   "description": "Base luminance and aurora field strength."
+  }
+ ],
+ "entry": "design.html",
+ "component": "aurora-drift.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: aurora-drift",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

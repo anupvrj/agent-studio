@@ -1,0 +1,67 @@
+{
+ "id": "hf-per-word-crossfade",
+ "name": "Per-Word Crossfade",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Words gently fade into place with a short vertical drift for calm keynote rhythm.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Create once reuse everywhere",
+   "description": "The line to animate. It is split on whitespace and every word gets its own span, so the stagger picks up the new words."
+  },
+  {
+   "name": "drift",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the vertical offset, so the words cover a shorter or longer run in the same time."
+  },
+  {
+   "name": "blur",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "soft",
+    "standard",
+    "heavy"
+   ],
+   "description": "Scales the blur radius the timeline drives, from a light haze to a full smear."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Word colour: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "per-word-crossfade.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: per-word-crossfade",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

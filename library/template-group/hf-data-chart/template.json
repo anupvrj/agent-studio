@@ -1,0 +1,27 @@
+{
+ "id": "hf-data-chart",
+ "name": "Data Chart",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "Animated bar + line chart with staggered reveal, NYT-style typography, and value labels",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 15,
+ "tags": [
+  "data",
+  "chart",
+  "statistics"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: data-chart",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hf-hw-box-label",
+ "name": "Hand-Drawn Box Label",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Wobbled rounded rectangle draws on — across the authored stroke matrix (plain/soft/sharp/spray) — or drops in and lands with a volume-true contact squash and bouncy spring recovery, with a handwritten label above or centered; boils",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "handwritten",
+  "annotation",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "hw-box-label.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: hw-box-label",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

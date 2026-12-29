@@ -1,0 +1,49 @@
+{
+ "id": "bg-plain",
+ "name": "Plain room",
+ "source": "our-library",
+ "category": "utility",
+ "description": "A plain light or dark room with one centred line. For previews, holds and short gaps.",
+ "best_for": [
+  "a breath between sections",
+  "testing"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 2,
+ "duration_range": {
+  "min": 0.5,
+  "max": 6,
+  "default": 2
+ },
+ "theme": "default",
+ "tags": [
+  "utility"
+ ],
+ "params": [
+  {
+   "name": "text",
+   "type": "text",
+   "max_chars": 18,
+   "default": ""
+  },
+  {
+   "name": "tone",
+   "type": "text",
+   "default": "light"
+  }
+ ],
+ "layers": [
+  "text"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "bg-plain",
+ "origin": "library/templates/bg-plain",
+ "source_detail": {
+  "run": "library",
+  "scene": null
+ },
+ "poster": 2
+}

@@ -1,0 +1,67 @@
+{
+ "id": "hf-panel-reveal",
+ "name": "Panel Reveal",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A panel reveal primitive with height expansion and content fade",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "transition-primitive",
+  "transitions-dev-port",
+  "panel",
+  "reveal"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "title",
+   "type": "string",
+   "default": "Motion tokens",
+   "description": "The header line that sits above the folded body."
+  },
+  {
+   "name": "width",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "narrow",
+    "standard",
+    "wide"
+   ],
+   "description": "How wide the panel sits, 280, 360 or 480 px."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "paper",
+   "options": [
+    "paper",
+    "ink"
+   ],
+   "description": "Surface family: paper is the white card for light frames, ink inverts it for dark frames."
+  },
+  {
+   "name": "reveal",
+   "type": "enum",
+   "default": "fade",
+   "options": [
+    "fade",
+    "solid"
+   ],
+   "description": "Whether the body fades in with the height. fade is the shipped motion, solid opens the height only."
+  }
+ ],
+ "entry": "design.html",
+ "component": "panel-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: panel-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

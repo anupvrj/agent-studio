@@ -1,0 +1,64 @@
+{
+ "id": "hf-avatar-group-hover",
+ "name": "Avatar Group Hover",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A distance-falloff avatar group lift with bouncy hover return",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "video-primitive",
+  "transition-primitive",
+  "transitions-dev-port",
+  "avatar",
+  "hover"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "size",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "small",
+    "standard",
+    "large"
+   ],
+   "description": "Avatar diameter, with the initials scaling alongside it."
+  },
+  {
+   "name": "overlap",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "tight",
+    "standard",
+    "loose"
+   ],
+   "description": "How far each avatar tucks under the one before it, as a share of its own diameter."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "blue",
+   "options": [
+    "blue",
+    "violet",
+    "green"
+   ],
+   "description": "Colour the avatar gradient resolves into."
+  }
+ ],
+ "entry": "design.html",
+ "component": "avatar-group-hover.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: avatar-group-hover",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

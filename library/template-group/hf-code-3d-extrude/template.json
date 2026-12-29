@@ -1,0 +1,29 @@
+{
+ "id": "hf-code-3d-extrude",
+ "name": "Code 3D Extrude",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "Syntax-highlighted code on a lit, beveled 3D slab that rotates through real space and settles to a readable rest — true WebGL depth and lighting, not a 2D transform.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "code",
+  "code-animation",
+  "3d",
+  "webgl",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-3d-extrude",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

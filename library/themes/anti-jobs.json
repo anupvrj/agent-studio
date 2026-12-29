@@ -1,0 +1,12 @@
+{
+ "id": "anti-jobs",
+ "name": "Clean UI (LinkedIn / anti-jobs reel)",
+ "source": "a reel made with the Studio",
+ "description": "White grid paper, real-looking iOS/web UI cards with soft shadows, black highlight boxes on key words, Geist + Inter.",
+ "vars": {
+  "--c-bg": "#FFFFFF", "--c-card": "#FFFFFF", "--c-ink": "#16181C", "--c-muted": "#A4A7AE",
+  "--c-accent": "#1668D6", "--c-accent-dark": "#5B9BFF", "--c-dark": "#08090B", "--c-glow": "#1B2A44",
+  "--c-good": "#22A565", "--c-bad": "#E5484D", "--c-mark": "#E6C65A",
+  "--font-head": "Geist", "--font-body": "Inter", "--font-serif": "\"Instrument Serif\"", "--font-mono": "\"JetBrains Mono\""
+ }
+}

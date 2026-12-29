@@ -1,0 +1,80 @@
+{
+ "id": "hf-ascii-render-pass",
+ "name": "ASCII Render Pass",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A slotted scene renders as live ASCII: a canvas samples the source's luminance grid (rasterized once at mount) and draws glyphs from a density ramp charset; resolution steps coarse to fine as the piece resolves, then holds legible-fine.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "experiment",
+  "texture",
+  "ascii",
+  "quantize"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "charset",
+   "type": "string",
+   "default": " .:-=+*#%@",
+   "description": "Density ramp, dark to light. A leading space keeps dark cells empty."
+  },
+  {
+   "name": "grid",
+   "type": "enum",
+   "default": "med",
+   "options": [
+    "coarse",
+    "med",
+    "fine"
+   ],
+   "description": "Final cell pitch the resolve lands on."
+  },
+  {
+   "name": "resolve_at",
+   "type": "number",
+   "default": 1.4,
+   "min": 0.6,
+   "max": 10,
+   "description": "Seconds from mount start when the coarse-to-fine resolve begins."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Glyph ink: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the fine render holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ascii-render-pass.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ascii-render-pass",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

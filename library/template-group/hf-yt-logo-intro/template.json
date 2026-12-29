@@ -1,0 +1,27 @@
+{
+ "id": "hf-yt-logo-intro",
+ "name": "Logo Intro Sequence",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "Logo stamp pops on a lined board, a kicker line gives way to the title with an accent arrow chip; seeded line distortion",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "logo",
+  "intro",
+  "creator"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: yt-logo-intro",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

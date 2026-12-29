@@ -1,0 +1,11 @@
+{
+ "id": "transition-blur-swap", "name": "Blur swap", "category": "transition",
+ "description": "A soft cross-blur: the outgoing scene fades out through a blur and the next one fades in from a blur, with a slight scale. The calm cut of the LinkedIn reel.",
+ "best_for": ["calm explainer cuts", "between two UI screens", "talking points that follow on"],
+ "duration": {"min": 0.15, "max": 0.5, "default": 0.3},
+ "key_moment": 1.58, "theme": "default",
+ "usage": "set a scene's transition_in and/or the previous scene's transition_out to \"blur-swap\" (both sides for the full effect)",
+ "props": {},
+ "layers": [],
+ "source": {"run": "a reel made with the Studio", "note": "scene leaves: opacity + blur 8px"}
+}

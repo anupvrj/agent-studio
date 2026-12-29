@@ -1,0 +1,46 @@
+{
+ "id": "hf-lottie-character-walk",
+ "name": "Lottie Character Walk",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A jointed flat character walks in on planted feet, stops and points at a card; the body acting is a Lottie file and the stage is GSAP.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 7.5,
+ "tags": [
+  "character",
+  "character-animation",
+  "mascot",
+  "walk-cycle",
+  "gesture",
+  "pointing",
+  "puppet",
+  "lottie",
+  "explainer"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "title",
+   "type": "string",
+   "default": "Meet your guide",
+   "description": "Card title"
+  },
+  {
+   "name": "body",
+   "type": "string",
+   "default": "Walks in on planted feet, then points the way.",
+   "description": "Card text"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: lottie-character-walk",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

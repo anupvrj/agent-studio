@@ -1,0 +1,30 @@
+{
+ "id": "hf-converge-to-mark",
+ "name": "Converge to Mark",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "A workspace of windows, a command palette and dock icons drifts, then every piece compresses into the one app icon at the center, which settles and unfolds into the wordmark and a tagline.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10.6,
+ "tags": [
+  "logo",
+  "outro",
+  "reveal",
+  "showcase",
+  "launch-film",
+  "branding"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: converge-to-mark",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "MIT"
+ },
+ "poster": 3
+}

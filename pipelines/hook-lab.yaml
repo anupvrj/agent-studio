@@ -1,0 +1,32 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+id: hook-lab
+name: Hook lab
+input:
+  label: Goal
+  placeholder: ""
+concurrency: 2
+stages:
+  - id: notes
+    agent: echo-writer
+    outputs:
+      - name: notes
+        file: notes.md
+        description: Five short facts about the topic
+  - id: hook-writer
+    agent: hook-writer-agent
+    needs:
+      - notes
+    inputs:
+      - notes.notes
+    outputs:
+      - name: hooks
+        file: hooks.md
+        description: ""
+    gate: approval
+layout:
+  notes:
+    x: 80
+    y: 80
+  hook-writer:
+    x: 380
+    y: 80

@@ -1,0 +1,56 @@
+{
+ "id": "hf-pull-back-reveal",
+ "name": "Pull Back Reveal",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "A tight stat detail holds, then one decelerating camera pull-back reveals the headline and supporting cards that recontextualize it.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "camera",
+  "pull-back",
+  "reveal",
+  "recontextualize"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "detail_text",
+   "type": "string",
+   "default": "+312%",
+   "description": "Stat shown in the detail chip at the center of the reveal."
+  },
+  {
+   "name": "headline",
+   "type": "string",
+   "default": "Growth compounds",
+   "description": "Headline revealed around the focused detail."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Highlight color used across the composed scene."
+  }
+ ],
+ "entry": "design.html",
+ "component": "pull-back-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: pull-back-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

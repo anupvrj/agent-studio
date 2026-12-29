@@ -1,0 +1,98 @@
+{
+ "id": "hf-cosmic-orb",
+ "name": "Cosmic Orb",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "An iridescent soap-bubble planet: a slowly spinning sphere of nebula bands, dust lanes and twinkling stars wrapped in a refracting glass limb with chromatic aberration at the edge.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "webgl",
+  "shader",
+  "background",
+  "showcase",
+  "3d"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "hue",
+   "type": "number",
+   "default": 268,
+   "min": 0,
+   "max": 360,
+   "description": "Nebula hue"
+  },
+  {
+   "name": "accent",
+   "type": "number",
+   "default": 196,
+   "min": 0,
+   "max": 360,
+   "description": "Accent hue"
+  },
+  {
+   "name": "spin",
+   "type": "number",
+   "default": 0.035,
+   "min": 0,
+   "max": 0.5,
+   "description": "Spin rate"
+  },
+  {
+   "name": "stars",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 2,
+   "description": "Star density"
+  },
+  {
+   "name": "glow",
+   "type": "number",
+   "default": 1,
+   "min": 0,
+   "max": 2,
+   "description": "Glow intensity"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "default": 0.86,
+   "min": 0.2,
+   "max": 1.2,
+   "description": "Orb size"
+  },
+  {
+   "name": "pulse",
+   "type": "number",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "description": "Beat pulse"
+  },
+  {
+   "name": "pulseEnvelope",
+   "type": "string",
+   "default": "",
+   "description": "Beat pulse envelope (comma-separated 0-1 samples)"
+  },
+  {
+   "name": "backdrop",
+   "type": "color",
+   "default": "#04040a",
+   "description": "Backdrop"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cosmic-orb",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

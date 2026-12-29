@@ -1,0 +1,80 @@
+{
+ "id": "hf-spotify-card",
+ "name": "Spotify Now Playing (HyperFrames)",
+ "source": "our-library-hyperframes",
+ "category": "social-overlay",
+ "description": "Animated Spotify now-playing card with album art and progress bar Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "naming the song or podcast",
+  "music credit"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 2,
+  "max": 5,
+  "default": 3
+ },
+ "theme": "default",
+ "tags": [
+  "social-overlay",
+  "hyperframes"
+ ],
+ "params": [
+  {
+   "name": "track_name",
+   "type": "text",
+   "max_chars": 15,
+   "default": "HyperFrames"
+  },
+  {
+   "name": "artist_name",
+   "type": "text",
+   "max_chars": 12,
+   "default": "HeyGen"
+  },
+  {
+   "name": "spotify_brand_text",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Spotify"
+  },
+  {
+   "name": "replace",
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  {
+   "name": "bg",
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  {
+   "name": "bg_image",
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ ],
+ "layers": [
+  "background",
+  "spotify-card (sub-composition: open compositions/<scene>-spotify-card.html to edit its layers)"
+ ],
+ "notes": "Recreates a real app's look. Fine for commentary and tutorials; do not use it to fake a real person's message or an endorsement.",
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "hf-spotify-card",
+ "origin": "library/templates/hf-spotify-card",
+ "source_detail": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "spotify-card",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ },
+ "poster": 3
+}

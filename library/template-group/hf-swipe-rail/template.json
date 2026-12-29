@@ -1,0 +1,59 @@
+{
+ "id": "hf-swipe-rail",
+ "name": "Swipe Rail",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A contact circle leads a horizontal card rail through a fast drag, momentum carry, and settled snap to the next card.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "interaction",
+  "gesture",
+  "swipe",
+  "cards",
+  "rail"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "card_count",
+   "type": "number",
+   "default": 4,
+   "min": 3,
+   "max": 5,
+   "description": "Number of cards rendered in the rail."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Active color used by the focused card and contact circle."
+  },
+  {
+   "name": "card_label_prefix",
+   "type": "string",
+   "default": "Feature",
+   "description": "Text placed before each card number."
+  }
+ ],
+ "entry": "design.html",
+ "component": "swipe-rail.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: swipe-rail",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

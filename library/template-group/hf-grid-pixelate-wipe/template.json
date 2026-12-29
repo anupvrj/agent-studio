@@ -1,0 +1,29 @@
+{
+ "id": "hf-grid-pixelate-wipe",
+ "name": "Grid Pixelate Wipe",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Transition effect where the screen dissolves into a grid of squares that fade out with staggered timing — use between scenes",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "transition",
+  "wipe",
+  "grid",
+  "pixelate"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "grid-pixelate-wipe.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: grid-pixelate-wipe",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

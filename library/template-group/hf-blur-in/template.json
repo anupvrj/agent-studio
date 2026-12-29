@@ -1,0 +1,59 @@
+{
+ "id": "hf-blur-in",
+ "name": "Blur In",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "An Operator Black word-level content reveal that resolves its own text from controlled blur",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "video-primitive",
+  "blur-in",
+  "text-effect"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "size",
+   "type": "number",
+   "default": 52,
+   "min": 24,
+   "max": 120,
+   "description": "Type size of the revealed words in pixels; the gap between words scales with it."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "strong",
+   "options": [
+    "strong",
+    "muted",
+    "accent"
+   ],
+   "description": "Word colour: strong for headlines, muted for supporting lines, accent for the brand green."
+  },
+  {
+   "name": "align",
+   "type": "enum",
+   "default": "left",
+   "options": [
+    "left",
+    "center",
+    "right"
+   ],
+   "description": "Horizontal alignment of the words in the frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "blur-in.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: blur-in",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

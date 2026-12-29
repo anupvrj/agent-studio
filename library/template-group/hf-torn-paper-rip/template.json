@@ -1,0 +1,61 @@
+{
+ "id": "hf-torn-paper-rip",
+ "name": "Torn Paper Rip",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "A fibrous paper tear runs across the frame: the torn sheet shows its white paper core along the edge and lifts away on a soft shadow, leaving the next scene standing.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.4,
+ "tags": [
+  "torn paper",
+  "paper rip",
+  "paper tear",
+  "transition",
+  "texture",
+  "motion-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "left-to-right",
+   "options": [
+    "left-to-right",
+    "right-to-left"
+   ],
+   "description": "Which way the tear travels across the frame."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "cream",
+   "options": [
+    "cream",
+    "kraft",
+    "white"
+   ],
+   "description": "Color of the exposed paper cross-section riding the tear."
+  },
+  {
+   "name": "roughness",
+   "type": "number",
+   "default": 55,
+   "min": 20,
+   "max": 90,
+   "description": "How jagged and fibrous the tear edge is. Low is a clean deckle edge, high is roughly torn."
+  }
+ ],
+ "entry": "design.html",
+ "component": "torn-paper-rip.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: torn-paper-rip",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

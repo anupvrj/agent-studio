@@ -1,0 +1,58 @@
+{
+ "id": "hf-avatar-cloud",
+ "name": "Avatar Cloud",
+ "source": "hyperframes",
+ "category": "social-overlay",
+ "description": "Lettermark avatars populate a loose elliptical cloud while fine SVG links draw between the community and its central proof label.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "effects",
+  "avatars",
+  "community",
+  "network",
+  "social-proof",
+  "prove"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "avatarCount",
+   "type": "number",
+   "default": 10,
+   "min": 6,
+   "max": 16,
+   "description": "Number of lettermark avatars in the network cloud."
+  },
+  {
+   "name": "showLinks",
+   "type": "enum",
+   "default": "yes",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "description": "Show or hide the connecting network lines."
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "default": "50k builders",
+   "description": "Community proof copy shown in the center hub."
+  }
+ ],
+ "entry": "design.html",
+ "component": "avatar-cloud.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: avatar-cloud",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

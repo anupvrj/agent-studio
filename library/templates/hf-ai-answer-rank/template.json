@@ -1,0 +1,130 @@
+{
+ "id": "hf-ai-answer-rank",
+ "name": "AI Answer Rank (HyperFrames)",
+ "category": "mock-ui",
+ "description": "Is your brand in the AI answer? A question types into a chat card, the assistant answers with a ranked list of three picks, then re-ranks: the promoted brand slides into its slot, the picks below step down, and the brand row lands with the one accent highlight and a check. For answer-engine and AI-visibility marketing Made for 1080x1080; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+ "best_for": [
+  "AI search answer with a ranked list",
+  "brand visibility in AI"
+ ],
+ "duration": {
+  "min": 2,
+  "max": 9,
+  "default": 5
+ },
+ "key_moment": 4.32,
+ "theme": "default",
+ "block": {
+  "src": "block.html",
+  "composition_id": "ai-answer-rank",
+  "width": 1080,
+  "height": 1080,
+  "duration": 9,
+  "fit": "safe"
+ },
+ "props": {
+  "title": {
+   "type": "text",
+   "max_chars": 19,
+   "default": "AI Answer Rank"
+  },
+  "aar_sizer": {
+   "type": "text",
+   "max_chars": 49,
+   "default": "What's the best CRM for a small team?"
+  },
+  "aar_lead_text": {
+   "type": "text",
+   "max_chars": 30,
+   "default": "Here are the top picks:"
+  },
+  "aar_mono": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "BA"
+  },
+  "aar_name": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Brand A"
+  },
+  "aar_mono_2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "BB"
+  },
+  "aar_name_2": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Brand B"
+  },
+  "aar_mono_3": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "BC"
+  },
+  "aar_name_3": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "Brand C"
+  },
+  "aar_mono_4": {
+   "type": "text",
+   "max_chars": 12,
+   "default": "YB"
+  },
+  "aar_name_4": {
+   "type": "text",
+   "max_chars": 13,
+   "default": "Your brand"
+  },
+  "replace": {
+   "type": "object",
+   "default": {},
+   "description": "more text to swap anywhere in the block, including typed text inside its script: {\"old text\": \"new text\"}"
+  },
+  "bg": {
+   "type": "color",
+   "default": "var(--c-bg)",
+   "description": "scene background behind the block (overlays are transparent)"
+  },
+  "bg_image": {
+   "type": "image",
+   "default": "",
+   "description": "optional full-frame photo behind the block"
+  }
+ },
+ "replace": {
+  "title": "AI Answer Rank",
+  "aar_sizer": "What's the best CRM for a small team?",
+  "aar_lead_text": "Here are the top picks:",
+  "aar_mono": "BA",
+  "aar_name": "Brand A",
+  "aar_mono_2": "BB",
+  "aar_name_2": "Brand B",
+  "aar_mono_3": "BC",
+  "aar_name_3": "Brand C",
+  "aar_mono_4": "YB",
+  "aar_name_4": "Your brand"
+ },
+ "images": {},
+ "layers": [
+  "background",
+  "ai-answer-rank (sub-composition: open compositions/<scene>-ai-answer-rank.html to edit its layers)"
+ ],
+ "transitions": {
+  "in": [
+   "hard-cut"
+  ],
+  "out": [
+   "hard-cut"
+  ]
+ },
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "block": "ai-answer-rank",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

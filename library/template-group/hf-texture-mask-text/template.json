@@ -1,0 +1,30 @@
+{
+ "id": "hf-texture-mask-text",
+ "name": "Texture Mask Text",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "CSS luminance masks that cut holes through letterforms - 66 pre-built texture masks from ambientCG PBR color maps",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "text",
+  "text-effect",
+  "effect",
+  "texture",
+  "mask"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "texture-mask-text.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: texture-mask-text",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

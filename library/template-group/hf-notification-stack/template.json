@@ -1,0 +1,81 @@
+{
+ "id": "hf-notification-stack",
+ "name": "Notification Stack",
+ "source": "hyperframes",
+ "category": "mock-ui",
+ "description": "1 to 5 token notification cards slide-settle into a vertical stack on cues, newest on top; one card grows slightly and brightens as the focus while the rest dim by position.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "product-demo",
+  "notification",
+  "stack",
+  "stagger"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "titles",
+   "type": "string",
+   "default": "Build queued,Checks passed,Deploy live",
+   "description": "Comma-separated card titles (1 to 5 cards)."
+  },
+  {
+   "name": "bodies",
+   "type": "string",
+   "default": "Pipeline started for main,All 42 checks green,Now serving version 2.4",
+   "description": "Comma-separated body lines matched to titles by index. Blank entries hide that body line."
+  },
+  {
+   "name": "expand",
+   "type": "number",
+   "default": -1,
+   "min": -1,
+   "max": 4,
+   "description": "Index of the focus card in the titles list. -1 focuses the newest card (top of the stack)."
+  },
+  {
+   "name": "cues",
+   "type": "string",
+   "default": "",
+   "description": "Comma-separated per-card arrival times in seconds. Blank entries use the default rhythm."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent token family used by the icon dots."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "How the stack leaves the frame. Default none: the hold ends the film."
+  }
+ ],
+ "entry": "design.html",
+ "component": "notification-stack.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: notification-stack",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

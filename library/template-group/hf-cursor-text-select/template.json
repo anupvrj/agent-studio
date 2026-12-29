@@ -1,0 +1,58 @@
+{
+ "id": "hf-cursor-text-select",
+ "name": "Text Select Cursor",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "An arrow turns into an I-beam over a document, drags a selection across a phrase character by character, raises a format toolbar, turns back into an arrow and clicks Bold.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.2,
+ "tags": [
+  "cursor",
+  "motion-primitive",
+  "text",
+  "selection",
+  "editor",
+  "toolbar"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "title",
+   "type": "string",
+   "default": "Spring release notes",
+   "description": "Heading"
+  },
+  {
+   "name": "text",
+   "type": "string",
+   "default": "Our spring release ships on Thursday. Teams can now share a live review link, collect time-stamped comments, and approve the final cut without leaving the editor. Early customers cut their review rounds in half.",
+   "description": "Paragraph"
+  },
+  {
+   "name": "phrase",
+   "type": "string",
+   "default": "approve the final cut",
+   "description": "Phrase to select"
+  },
+  {
+   "name": "accent",
+   "type": "color",
+   "default": "#0a84ff",
+   "description": "Accent"
+  }
+ ],
+ "entry": "design.html",
+ "component": "cursor-text-select.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: cursor-text-select",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

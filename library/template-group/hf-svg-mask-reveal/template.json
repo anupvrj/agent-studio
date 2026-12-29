@@ -1,0 +1,56 @@
+{
+ "id": "hf-svg-mask-reveal",
+ "name": "SVG Mask Reveal",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A soft token-colored sweep reveals media only through an editable SVG wordmark mask.",
+ "best_for": [
+  "exhibit"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "effect",
+  "svg",
+  "mask",
+  "wordmark",
+  "reveal",
+  "exhibit"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text",
+   "type": "string",
+   "default": "REVEAL",
+   "description": "Text used as the SVG mask window."
+  },
+  {
+   "name": "revealProgress",
+   "type": "number",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "description": "Final revealed width of the wordmark."
+  },
+  {
+   "name": "featherPx",
+   "type": "number",
+   "default": 24,
+   "min": 0,
+   "max": 120,
+   "description": "Softness of the traveling reveal edge."
+  }
+ ],
+ "entry": "design.html",
+ "component": "svg-mask-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: svg-mask-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

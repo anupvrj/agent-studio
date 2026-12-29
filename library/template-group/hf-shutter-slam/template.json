@@ -1,0 +1,31 @@
+{
+ "id": "hf-shutter-slam",
+ "name": "Shutter Slam",
+ "source": "hyperframes",
+ "category": "camera",
+ "description": "One word thrown through six single-property beats under integrated shutter blur — two translate slams, a scale punch, then a full turn about each axis — on the measured easing of the After Effects export the shutter model was fitted to",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "effect",
+  "motion-blur",
+  "shutter",
+  "after-effects",
+  "slam",
+  "animation"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "shutter-slam.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: shutter-slam",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,48 @@
+<!-- before-after-cards: the "without" card slides in from the left and marker highlights wipe over its worst lines; then the
+     "with" card rises from below with a green ring and a logo tile pops on its corner.
+     Source: Claude skills reel s11 "Without / With Docs Kit"; the README crops are rebuilt as text cards. -->
+<style>
+/* Repo Dive kit (Claude skills reel. Paste into a template's <style>; the compiler scopes it to the clip. */
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.card{border-radius:30px;overflow:hidden;background:#fff;color:#1F2328;width:100%;height:100%;padding:34px 44px}
+.card.bad{box-shadow:0 30px 80px color-mix(in srgb,var(--c-bad) 28%,transparent)}
+.card.good{box-shadow:0 0 0 7px var(--c-good),0 44px 100px color-mix(in srgb,var(--c-good) 34%,transparent)}
+.card h3{display:flex;align-items:center;gap:18px;font:700 58px/1.1 var(--font-body);letter-spacing:-.02em;margin-bottom:18px}
+.card h3 i{font-style:normal;font-size:56px;line-height:1}
+.card .li{position:relative;font:400 43px/1.35 var(--font-body);padding-left:34px;margin:6px 0}
+.card .li:before{content:"";position:absolute;left:4px;top:24px;width:10px;height:10px;border-radius:50%;background:#1F2328}
+.card .li span{position:relative;z-index:1}
+.mk{position:absolute;left:-6px;right:-6px;top:4px;bottom:2px;border-radius:8px;background:color-mix(in srgb,var(--c-bad) 40%,#fff);mix-blend-mode:multiply}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer wash" data-name="background" style="background:radial-gradient(900px 760px at 10% 22%,color-mix(in srgb,var(--c-bad) 30%,var(--c-bg)),transparent 72%),radial-gradient(1000px 800px at 92% 66%,color-mix(in srgb,var(--c-good) 32%,var(--c-bg)),transparent 74%)"></div>
+<div class="layer" data-name="before-card" style="left:60px;top:312px;width:940px;height:500px;transform:rotate(-1.6deg)"><div class="in card bad" id="{{sid}}-before">
+<h3><i style="color:var(--c-bad)">&#10005;</i>{{before_title}}</h3>
+{{#before_lines}}<div class="li"><span>{{text}}</span>{{#mark}}<div class="layer" data-name="marker-{{@n}}" style="left:24px;right:0;top:0;bottom:0;mix-blend-mode:multiply"><div class="in mk" id="{{sid}}-marker-{{@n}}" style="position:absolute;left:0;right:0;top:4px;bottom:2px"></div></div>{{/mark}}</div>
+{{/before_lines}}</div></div>
+<div class="layer" data-name="after-card" style="left:60px;top:850px;width:960px;height:360px"><div class="in card good" id="{{sid}}-after">
+<h3><i style="color:var(--c-good)">&#10003;</i>{{after_title}}</h3>
+{{#after_lines}}<div class="li"><span>{{.}}</span></div>
+{{/after_lines}}</div></div>
+{{#logo}}<div class="layer" data-name="logo" style="left:836px;top:792px;width:184px;height:184px;transform:rotate(6deg)"><div class="tile in" id="{{sid}}-logo" style="background-image:url({{logo}});--glow:color-mix(in srgb,var(--c-good) 45%,transparent);width:100%;height:100%"></div></div>{{/logo}}
+</div></div>
+<script>
+const L = {{json before_lines}}, AFTER = Math.min(D - 0.6, {{after_at}});
+tl.fromTo("#{{sid}}-before", {x:-1100}, {x:0,duration:0.4,ease:"expo.out",immediateRender:true}, T(0));
+let m = 0; L.forEach((l, k) => { if (!l.mark) return; const at = Math.min(AFTER - 0.2, {{marks_at}} + m * 0.3); m++;
+  tl.fromTo("#{{sid}}-marker-" + (k + 1), {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)",duration:0.35,ease:"power2.inOut",immediateRender:true}, T(at)); });
+tl.fromTo("#{{sid}}-after", {y:1300}, {y:0,duration:0.45,ease:"expo.out",immediateRender:true}, T(AFTER));
+if (document.querySelector("#{{sid}}-logo")) { tl.fromTo("#{{sid}}-logo", {opacity:0}, {opacity:1,duration:0.12,ease:"none",immediateRender:true}, T(AFTER + 0.35));
+  tl.fromTo("#{{sid}}-logo", {scale:0.6}, {scale:1,duration:0.28,ease:"back.out(1.7)",immediateRender:true}, T(AFTER + 0.35)); }
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+</script>

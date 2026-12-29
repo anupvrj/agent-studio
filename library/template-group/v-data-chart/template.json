@@ -1,0 +1,29 @@
+{
+ "id": "v-data-chart",
+ "name": "Data Chart (vertical)",
+ "source": "vertical",
+ "category": "chart",
+ "description": "Animated bar + line chart with staggered reveal, NYT-style typography, and value labels",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 15,
+ "tags": [
+  "data",
+  "chart",
+  "statistics"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-data-chart",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-data-chart",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 5
+}

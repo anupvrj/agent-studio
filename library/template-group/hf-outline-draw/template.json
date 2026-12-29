@@ -1,0 +1,58 @@
+{
+ "id": "hf-outline-draw",
+ "name": "Outline Draw",
+ "source": "hyperframes",
+ "category": "effect",
+ "description": "A rounded outline that proves a callout by drawing clockwise as a hollow conic-gradient border with a clean closure.",
+ "best_for": [
+  "prove"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "effects",
+  "outline",
+  "border",
+  "mask",
+  "proof"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "progress",
+   "type": "number",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "description": "Final percentage of the outline that is drawn."
+  },
+  {
+   "name": "thickness",
+   "type": "number",
+   "default": 6,
+   "min": 1,
+   "max": 20,
+   "description": "Outline stroke in tenths of the host width."
+  },
+  {
+   "name": "radius",
+   "type": "number",
+   "default": 24,
+   "min": 0,
+   "max": 80,
+   "description": "Corner radius in tenths of the host smaller dimension."
+  }
+ ],
+ "entry": "design.html",
+ "component": "outline-draw.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: outline-draw",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

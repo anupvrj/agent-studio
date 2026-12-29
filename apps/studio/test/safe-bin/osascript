@@ -1,0 +1,4 @@
+#!/bin/sh
+# Tests and trial copies never reach the real program: no Keychain windows, sign-ins or browser tabs on the screen of whoever runs them.
+[ -n "$SAFE_BIN_LOG" ] && echo "osascript $1" >> "$SAFE_BIN_LOG"
+exit 1

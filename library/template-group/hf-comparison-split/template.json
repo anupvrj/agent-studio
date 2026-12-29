@@ -1,0 +1,64 @@
+{
+ "id": "hf-comparison-split",
+ "name": "Comparison Split",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Two full-bleed panels compare before and after states as a persistent divider wipes the vivid after layer over the muted before layer and rests at a configurable split.",
+ "best_for": [
+  "compare"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "prop",
+  "ui-props",
+  "compare",
+  "holdable",
+  "before-after",
+  "wipe"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "split",
+   "type": "number",
+   "default": 50,
+   "min": 0,
+   "max": 100,
+   "description": "Target resting position of the comparison divider."
+  },
+  {
+   "name": "orientation",
+   "type": "enum",
+   "default": "horizontal",
+   "options": [
+    "horizontal",
+    "vertical"
+   ],
+   "description": "Axis and direction used by the comparison wipe."
+  },
+  {
+   "name": "labelA",
+   "type": "string",
+   "default": "Before",
+   "description": "Caption shown on the base before panel."
+  },
+  {
+   "name": "labelB",
+   "type": "string",
+   "default": "After",
+   "description": "Caption shown on the revealed after panel."
+  }
+ ],
+ "entry": "design.html",
+ "component": "comparison-split.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: comparison-split",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

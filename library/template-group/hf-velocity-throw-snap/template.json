@@ -1,0 +1,60 @@
+{
+ "id": "hf-velocity-throw-snap",
+ "name": "Velocity Throw Snap",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A five-shot rail whips past on a fast decaying curve, then overshoots and snaps the selected hero shot exactly to center.",
+ "best_for": [
+  "exhibit"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "feature-tour",
+  "rail",
+  "velocity",
+  "throw",
+  "snap",
+  "physics"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "hero_index",
+   "type": "number",
+   "default": 2,
+   "min": 0,
+   "max": 4,
+   "description": "Zero-based index of the shot centered at the settle."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Highlight color used by the hero shot."
+  },
+  {
+   "name": "card_label_prefix",
+   "type": "string",
+   "default": "Shot",
+   "description": "Text placed before each shot number."
+  }
+ ],
+ "entry": "design.html",
+ "component": "velocity-throw-snap.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: velocity-throw-snap",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

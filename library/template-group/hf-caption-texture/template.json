@@ -1,0 +1,35 @@
+{
+ "id": "hf-caption-texture",
+ "name": "Texture",
+ "source": "hyperframes",
+ "category": "caption",
+ "description": "Flowing texture mask over large uppercase text — ships with 6 textures (lava, marble, metal, wood, concrete, rock), configurable via the texture variable",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 8,
+ "tags": [
+  "captions",
+  "caption-style",
+  "texture",
+  "mask"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "texture",
+   "type": "string",
+   "default": "lava"
+  }
+ ],
+ "entry": "design.html",
+ "component": "caption-texture.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: caption-texture",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

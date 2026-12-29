@@ -1,0 +1,106 @@
+{
+ "id": "hf-halftone-field",
+ "name": "Halftone Field",
+ "source": "hyperframes",
+ "category": "background",
+ "description": "A full-bleed halftone light field: a grid of dots whose size and colour track a slow flowing simplex-noise field, so broad bands of light sweep across a mostly-black frame like a giant LED wall showing a plasma. Built to run under type.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "webgl",
+  "shader",
+  "background",
+  "texture",
+  "halftone"
+ ],
+ "registry_type": "block",
+ "params": [
+  {
+   "name": "frequency",
+   "type": "number",
+   "default": 2,
+   "min": 1,
+   "max": 10,
+   "description": "Field frequency"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "default": 5,
+   "min": 0,
+   "max": 10,
+   "description": "Flow speed"
+  },
+  {
+   "name": "cellSize",
+   "type": "number",
+   "default": 54,
+   "min": 1,
+   "max": 100,
+   "description": "Cell size"
+  },
+  {
+   "name": "gamma",
+   "type": "number",
+   "default": 12,
+   "min": 1,
+   "max": 20,
+   "description": "Gamma (midtone crush)"
+  },
+  {
+   "name": "paletteBias",
+   "type": "number",
+   "default": 2,
+   "min": 0,
+   "max": 20,
+   "description": "Palette bias"
+  },
+  {
+   "name": "palette1",
+   "type": "color",
+   "default": "#00AAFF",
+   "description": "Palette stop 1 (lows)"
+  },
+  {
+   "name": "palette2",
+   "type": "color",
+   "default": "#C2FF67",
+   "description": "Palette stop 2"
+  },
+  {
+   "name": "palette3",
+   "type": "color",
+   "default": "#6600FF",
+   "description": "Palette stop 3"
+  },
+  {
+   "name": "palette4",
+   "type": "color",
+   "default": "#000000",
+   "description": "Palette stop 4 (crests)"
+  },
+  {
+   "name": "background",
+   "type": "color",
+   "default": "#000000",
+   "description": "Background"
+  },
+  {
+   "name": "quantize",
+   "type": "boolean",
+   "default": false,
+   "description": "Quantise to 30fps (stepped)"
+  }
+ ],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: halftone-field",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

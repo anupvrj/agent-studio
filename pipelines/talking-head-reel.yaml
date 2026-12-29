@@ -1,0 +1,310 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+id: talking-head-reel
+name: Talking-head reel
+description: "Reference-first: break down the reference reel, then cut the user's raw on-camera footage to a cut, overlaid, validated Reel with a publish draft."
+input:
+  label: Footage file path and notes
+  placeholder: /Users/.../raw/take1.mp4, interview-job-guide, 60 s
+rules:
+  - global/*
+concurrency: 2
+stages:
+  - id: breakdown
+    agent: reference-breakdown-agent
+    outputs:
+      - name: breakdown
+        file: breakdown.md
+        description: Copy of reference/breakdown.md
+      - name: shots
+        file: shots.json
+        description: Copy of reference/shots.json
+    instructions: Break down every reference link or video into reference/ (frames, separated audio, transcript, shots).
+  - id: hooks
+    agent: hook-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: hooks
+        file: hooks.md
+        description: Copy of reference/hooks.md
+    instructions: Find the hook, the attention hacks and where people reacted most.
+  - id: style
+    agent: style-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: guide
+        file: style-guide.md
+        description: Copy of reference/style-guide.md
+      - name: style
+        file: style.json
+        description: ""
+    instructions: Learn graphics, animation, fonts and transitions from the reference frames.
+  - id: intake
+    agent: footage-intake-agent
+    outputs:
+      - name: source
+        file: source.mp4
+        description: ""
+      - name: footage
+        file: footage.json
+        description: ""
+  - id: transcribe
+    agent: transcribe-agent
+    needs:
+      - intake
+    inputs:
+      - intake.source
+    outputs:
+      - name: words
+        file: words.json
+        description: ""
+      - name: transcript
+        file: transcript.md
+        description: ""
+  - id: cut
+    agent: cut-editor-agent
+    needs:
+      - transcribe
+      - hooks
+      - intake
+    inputs:
+      - intake.source
+      - intake.footage
+      - transcribe.words
+      - hooks.hooks
+    outputs:
+      - name: scenes
+        file: scenes.json
+        description: ""
+      - name: words
+        file: edit_words.json
+        description: ""
+      - name: cuts
+        file: cuts.md
+        description: ""
+    instructions: Open on the user's strongest line, using the hook mechanics in reference/hooks.md.
+  - id: research
+    agent: research-agent
+    needs:
+      - cut
+      - transcribe
+    inputs:
+      - transcribe.transcript
+    outputs:
+      - name: research
+        file: research.md
+        description: ""
+      - name: facts
+        file: facts.json
+        description: ""
+    instructions: "Head-talk mode: only check the user's claims and add facts worth showing on screen."
+  - id: overlays
+    agent: screen-writer-agent
+    needs:
+      - cut
+      - research
+      - style
+    inputs:
+      - cut.scenes
+      - cut.words
+      - research.facts
+      - style.guide
+      - style.style
+    outputs:
+      - name: storyboard
+        file: storyboard.json
+        description: ""
+      - name: board
+        file: storyboard.png
+        description: ""
+      - name: licenses
+        file: LICENSES.md
+        description: ""
+    instructions: "the user checks the cut before overlays are designed. Head-talk mode: overlays on the user's full-frame video, face on screen 60%+, room background kept. Times come from edit_words.json. Follow reference/style-guide.md."
+    gate: approval
+  - id: assets
+    agent: asset-hunter-agent
+    needs:
+      - overlays
+    inputs:
+      - overlays.storyboard
+    outputs:
+      - name: manifest
+        file: manifest.json
+        description: ""
+      - name: licenses
+        file: LICENSES.md
+        description: ""
+    instructions: Fetch or build what the overlays need.
+  - id: sound
+    agent: bgm-sfx-agent
+    needs:
+      - overlays
+      - cut
+    inputs:
+      - overlays.storyboard
+      - cut.words
+    outputs:
+      - name: cues
+        file: cues.json
+        description: ""
+      - name: music
+        file: music_plan.json
+        description: ""
+  - id: mix
+    agent: voice-mixer-agent
+    needs:
+      - sound
+      - cut
+    inputs:
+      - cut.scenes
+      - sound.cues
+      - sound.music
+    outputs:
+      - name: mix
+        file: mix_preview.wav
+        description: ""
+      - name: loudness
+        file: loudness.json
+        description: ""
+    instructions: the user's own voice from the cut clips is the voice track.
+  - id: edit
+    agent: video-editor-agent
+    gate: approval
+    needs:
+      - mix
+      - assets
+      - style
+      - overlays
+      - cut
+    inputs:
+      - overlays.storyboard
+      - cut.words
+      - cut.scenes
+      - mix.mix
+    outputs:
+      - name: index
+        file: index.html
+        description: ""
+      - name: readme
+        file: README.md
+        description: ""
+  - id: validate
+    agent: video-validator-agent
+    maxMinutes: 3
+    needs:
+      - edit
+      - overlays
+      - cut
+      - mix
+    inputs:
+      - edit.index
+      - overlays.storyboard
+      - cut.words
+      - mix.loudness
+    outputs:
+      - name: report
+        file: report.md
+        description: ""
+      - name: validation
+        file: validation.json
+        description: ""
+  - id: thumbnails
+    agent: thumbnail-agent
+    needs:
+      - validate
+      - edit
+    inputs:
+      - edit.index
+    outputs:
+      - name: thumbnails
+        file: contact_sheet.png
+        description: All thumbnail concepts for Instagram, YouTube and LinkedIn at a glance
+      - name: thumb-copy
+        file: copy.md
+        description: The pick per platform with its title, caption, hashtags and alt text
+    instructions: Research 3-4 natural cover titles first and stop for the user to pick (see the agent rules), then make 3 Instagram cover designs for the picked title.
+  - id: render
+    tool: steps/render.mjs
+    agent: video-renderer-agent
+    needs:
+      - validate
+      - edit
+    inputs:
+      - validate.validation
+      - edit.index
+    outputs:
+      - name: cover
+        file: cover.jpg
+        description: ""
+  - id: publish
+    agent: publisher-agent
+    needs:
+      - thumbnails
+      - render
+      - transcribe
+    inputs:
+      - render.cover
+      - transcribe.transcript
+    outputs:
+      - name: caption
+        file: caption.md
+        description: ""
+      - name: zoho
+        file: zoho.json
+        description: ""
+    instructions: Drafts only. Never post.
+    gate: approval
+layout:
+  breakdown:
+    x: 80
+    y: 80
+  hooks:
+    x: 380
+    y: 80
+  style:
+    x: 680
+    y: 80
+  intake:
+    x: 980
+    y: 80
+  transcribe:
+    x: 80
+    y: 270
+  cut:
+    x: 380
+    y: 270
+  research:
+    x: 680
+    y: 270
+  overlays:
+    x: 980
+    y: 270
+  assets:
+    x: 80
+    y: 460
+  sound:
+    x: 380
+    y: 460
+  mix:
+    x: 680
+    y: 460
+  edit:
+    x: 980
+    y: 460
+  validate:
+    x: 80
+    y: 650
+  render:
+    x: 380
+    y: 650
+  publish:
+    x: 680
+    y: 650

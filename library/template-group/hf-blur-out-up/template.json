@@ -1,0 +1,73 @@
+{
+ "id": "hf-blur-out-up",
+ "name": "Blur Out Up",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Words arrive clean and depart upward with increasing blur for airy exits.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "typography"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "direction",
+   "type": "enum",
+   "default": "up",
+   "options": [
+    "up",
+    "down",
+    "left",
+    "right"
+   ],
+   "description": "Where the offset the timeline drives points."
+  },
+  {
+   "name": "distance",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "close",
+    "standard",
+    "far"
+   ],
+   "description": "Scales the travel offset, so the words cover a shorter or longer run in the same time."
+  },
+  {
+   "name": "blur",
+   "type": "enum",
+   "default": "standard",
+   "options": [
+    "soft",
+    "standard",
+    "heavy"
+   ],
+   "description": "Scales the blur radius the timeline drives, from a light haze to a full smear."
+  },
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "ink",
+   "options": [
+    "ink",
+    "paper",
+    "accent"
+   ],
+   "description": "Word colour: ink for light frames, paper for dark ones, accent rides --brand."
+  }
+ ],
+ "entry": "design.html",
+ "component": "blur-out-up.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: blur-out-up",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

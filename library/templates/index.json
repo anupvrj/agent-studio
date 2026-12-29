@@ -1,0 +1,2540 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "count": 56,
+ "templates": [
+  {
+   "id": "before-after-cards",
+   "name": "Before vs after cards",
+   "category": "comparison",
+   "description": "Red/green split-tinted room. The 'without' card (cross + title + bullets) slides in from the left and marker highlights wipe over its worst lines; then the 'with' card rises from below with a green ring and a logo tile pops on its corner.",
+   "best_for": [
+    "without X vs with X",
+    "old way vs new way",
+    "problem then fix in one scene"
+   ],
+   "duration": {
+    "min": 2.5,
+    "max": 5,
+    "default": 3.7
+   },
+   "theme": "default",
+   "props": {
+    "before_title": {
+     "type": "text",
+     "max_chars": 22
+    },
+    "before_lines": {
+     "type": "list",
+     "max_items": 4,
+     "item": {
+      "text": {
+       "type": "text",
+       "max_chars": 40
+      },
+      "mark": {
+       "type": "boolean"
+      }
+     }
+    },
+    "after_title": {
+     "type": "text",
+     "max_chars": 22
+    },
+    "after_lines": {
+     "type": "list",
+     "max_items": 3,
+     "item": {
+      "type": "text",
+      "max_chars": 40
+     }
+    },
+    "logo": {
+     "type": "image"
+    },
+    "marks_at": {
+     "type": "number"
+    },
+    "after_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "before-after-cards/preview.png"
+  },
+  {
+   "id": "bg-plain",
+   "name": "Plain room",
+   "category": "utility",
+   "description": "A plain light or dark room with one centred line. For previews, holds and short gaps.",
+   "best_for": [
+    "a breath between sections",
+    "testing"
+   ],
+   "duration": {
+    "min": 0.5,
+    "max": 6,
+    "default": 2
+   },
+   "theme": "default",
+   "props": {
+    "text": {
+     "type": "text",
+     "max_chars": 18
+    },
+    "tone": {
+     "type": "text",
+     "options": [
+      "light",
+      "dark"
+     ]
+    }
+   },
+   "source": "library",
+   "preview": "bg-plain/preview.png"
+  },
+  {
+   "id": "big-number-proof",
+   "name": "Big percentage + proof crop",
+   "category": "stat",
+   "description": "A rounded paper window with a close crop of a real document drops in and a hand-drawn ring circles the proof; then a huge accent number counts up above it (19% ... 58%) with its source line, and pulses once.",
+   "best_for": [
+    "a survey or study percentage tied to something on a page",
+    "'X% of people do Y' with proof",
+    "a stat next to the mistake it is about"
+   ],
+   "duration": {
+    "min": 2.2,
+    "max": 5,
+    "default": 3.3
+   },
+   "theme": "warm-paper",
+   "props": {
+    "value": {
+     "type": "number"
+    },
+    "value_text": {
+     "type": "text",
+     "max_chars": 4
+    },
+    "number_px": {
+     "type": "number"
+    },
+    "source": {
+     "type": "text",
+     "max_chars": 34
+    },
+    "image": {
+     "type": "image"
+    },
+    "crop_w": {
+     "type": "number"
+    },
+    "crop_x": {
+     "type": "number"
+    },
+    "crop_y": {
+     "type": "number"
+    },
+    "crop_rot": {
+     "type": "number"
+    },
+    "ring": {
+     "type": "object"
+    },
+    "number_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "big-number-proof/preview.png"
+  },
+  {
+   "id": "browser-count-card",
+   "name": "Browser card with a counting number",
+   "category": "stat",
+   "description": "A browser window card (tab title + header photo) scales in, skeleton rows shimmer while it 'loads', then a big accent number counts up with its label below, the header photo turns from grey to colour and the number pulses once.",
+   "best_for": [
+    "a website, app or project result (visitors, users, signups)",
+    "a before-to-after metric on one product",
+    "'what happened next' payoffs"
+   ],
+   "duration": {
+    "min": 2.4,
+    "max": 6,
+    "default": 3.8
+   },
+   "theme": "warm-paper",
+   "props": {
+    "tab": {
+     "type": "text",
+     "max_chars": 24
+    },
+    "image": {
+     "type": "image"
+    },
+    "grey_photo": {
+     "type": "boolean"
+    },
+    "from": {
+     "type": "number"
+    },
+    "value": {
+     "type": "number"
+    },
+    "value_text": {
+     "type": "text",
+     "max_chars": 7
+    },
+    "number_px": {
+     "type": "number"
+    },
+    "label": {
+     "type": "text",
+     "max_chars": 18
+    },
+    "count_at": {
+     "type": "number"
+    },
+    "count_seconds": {
+     "type": "number"
+    },
+    "tag": {
+     "type": "text",
+     "max_chars": 8
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "browser-count-card/preview.png"
+  },
+  {
+   "id": "caption-blackbox",
+   "name": "Blur-in words + black key box",
+   "category": "caption",
+   "description": "A line high on the frame (y ~262, under the top safe zone). Each word blurs up into place as it is spoken, earlier words fade to grey, and the key word sits in a black rounded box that pops in. Clean and modern; suits white UI scenes with action in the middle.",
+   "best_for": [
+    "white / grid UI reels (LinkedIn, SaaS)",
+    "scenes whose action is in the middle or bottom",
+    "fast talking-head style captions"
+   ],
+   "duration": {
+    "min": 0.3,
+    "max": 3,
+    "default": 1.2
+   },
+   "theme": "anti-jobs",
+   "props": {
+    "top": {
+     "type": "number"
+    },
+    "past": {
+     "type": "color"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "caption-blackbox/preview.png"
+  },
+  {
+   "id": "caption-karaoke-bar",
+   "name": "Karaoke line + key bar (default)",
+   "category": "caption",
+   "description": "One centred line just below the middle (y 1240-1360). Words start grey and turn ink the moment they are spoken; the chunk's key word turns accent and an accent bar sweeps under it. 'boxed' puts the line on a white card for busy backgrounds. Dark scenes (caption_tone dark) switch to white text.",
+   "best_for": [
+    "the default for explainer reels",
+    "clean backgrounds and UI scenes",
+    "boxed: over photos or screenshots"
+   ],
+   "duration": {
+    "min": 0.3,
+    "max": 3,
+    "default": 1.2
+   },
+   "theme": "default",
+   "props": {
+    "style": {
+     "type": "text",
+     "options": [
+      "plain",
+      "boxed"
+     ]
+    },
+    "top": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "caption-karaoke-bar/preview.png"
+  },
+  {
+   "id": "caption-pill-underline",
+   "name": "White pill + accent underline",
+   "category": "caption",
+   "description": "A white rounded pill low on the frame (y 1352-1484). Words go from soft grey to ink as they are spoken; the key word turns accent and gets a thick accent underline. Reads on any background, including photos and b-roll.",
+   "best_for": [
+    "warm / paper styles and photo-heavy reels",
+    "b-roll and people footage"
+   ],
+   "duration": {
+    "min": 0.3,
+    "max": 3,
+    "default": 1
+   },
+   "theme": "warm-paper",
+   "props": {
+    "top": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "caption-pill-underline/preview.png"
+  },
+  {
+   "id": "checklist-ticks",
+   "name": "Checklist / comparison table with ticks",
+   "category": "table",
+   "description": "Light green-tinted room. A dark GitHub-style table card slides in from the left on a slight 3D turn; a green tick (or red cross for rows marked bad) pops beside each row, 0.1 s apart.",
+   "best_for": [
+    "commands or features that all work",
+    "comparison: what X has vs lacks (bad rows get a cross)",
+    "a process with 2-5 steps checked off"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 5,
+    "default": 2
+   },
+   "theme": "default",
+   "props": {
+    "header": {
+     "type": "text",
+     "max_chars": 34
+    },
+    "rows": {
+     "type": "list",
+     "max_items": 5,
+     "item": {
+      "label": {
+       "type": "text",
+       "max_chars": 22
+      },
+      "value": {
+       "type": "text",
+       "max_chars": 10
+      },
+      "bad": {
+       "type": "boolean"
+      },
+      "at": {
+       "type": "number"
+      }
+     }
+    },
+    "row_h": {
+     "type": "number"
+    },
+    "ticks_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "checklist-ticks/preview.png"
+  },
+  {
+   "id": "cta-comment-phone",
+   "name": "Comment-keyword CTA on a phone",
+   "category": "cta",
+   "description": "End card for a comment-to-DM funnel: 'Comment' + a huge accent KEYWORD; an accent panel and a real hand holding a phone rise in; on the phone the keyword types into a comment bubble, then the auto-reply and a link card pop in.",
+   "best_for": [
+    "a ManyChat-style 'comment WORD and I'll DM you' CTA",
+    "a lead magnet ending",
+    "any end card that sends people to a link"
+   ],
+   "duration": {
+    "min": 2.5,
+    "max": 6,
+    "default": 4.6
+   },
+   "theme": "warm-paper",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 14
+    },
+    "keyword": {
+     "type": "text",
+     "max_chars": 8
+    },
+    "keyword_px": {
+     "type": "number"
+    },
+    "account": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "reply": {
+     "type": "text",
+     "max_chars": 40
+    },
+    "link": {
+     "type": "text",
+     "max_chars": 20
+    },
+    "link_image": {
+     "type": "image"
+    },
+    "hand": {
+     "type": "image"
+    },
+    "hand_photo": {
+     "type": "image"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "cta-comment-phone/preview.png"
+  },
+  {
+   "id": "cta-send-card",
+   "name": "CTA: send to a friend (loop)",
+   "category": "cta",
+   "description": "End card. 'Send this to / a friend' headline, the reel's own first frame as a tilted phone card with two ghost copies, a send button pops, a 'Follow for more' pill rises and pulses; in the last 0.5 s everything fades and the card zooms flat to fill the frame, so the reel loops into its first frame.",
+   "best_for": [
+    "last scene (share trigger + follow)",
+    "seamless loop back to the hook"
+   ],
+   "duration": {
+    "min": 3,
+    "max": 6,
+    "default": 4.5
+   },
+   "theme": "default",
+   "props": {
+    "headline": {
+     "type": "text",
+     "max_chars": 13
+    },
+    "headline_key": {
+     "type": "text",
+     "max_chars": 9
+    },
+    "follow": {
+     "type": "text",
+     "max_chars": 24
+    },
+    "frame": {
+     "type": "image"
+    },
+    "follow_at": {
+     "type": "number"
+    },
+    "loop": {
+     "type": "boolean"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "cta-send-card/preview.png"
+  },
+  {
+   "id": "headline-screenshot-mark",
+   "name": "Headline + screenshot with marker",
+   "category": "screenshot",
+   "description": "Light tinted room. A sans headline lands, a real screenshot card slides up from below, then the big serif key line lands and marker highlights wipe across the exact lines on the screenshot that prove it.",
+   "best_for": [
+    "a claim backed by a real page or README",
+    "problem statement with evidence",
+    "'X = Y' one-liners"
+   ],
+   "duration": {
+    "min": 2.2,
+    "max": 5,
+    "default": 3
+   },
+   "theme": "default",
+   "props": {
+    "headline": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "headline_key": {
+     "type": "text",
+     "max_chars": 9
+    },
+    "image": {
+     "type": "image"
+    },
+    "image_position": {
+     "type": "text"
+    },
+    "image_size": {
+     "type": "text"
+    },
+    "marks": {
+     "type": "list",
+     "max_items": 4,
+     "item": {
+      "x": "number",
+      "y": "number",
+      "w": "number",
+      "h": "number"
+     }
+    },
+    "key_at": {
+     "type": "number"
+    },
+    "tint_var": {
+     "type": "text",
+     "options": [
+      "--c-bad",
+      "--c-accent",
+      "--c-good",
+      "--c-mark"
+     ]
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "headline-screenshot-mark/preview.png"
+  },
+  {
+   "id": "hf-ai-answer-rank",
+   "name": "AI Answer Rank (HyperFrames)",
+   "category": "mock-ui",
+   "description": "Is your brand in the AI answer? A question types into a chat card, the assistant answers with a ranked list of three picks, then re-ranks: the promoted brand slides into its slot, the picks below step down, and the brand row lands with the one accent highlight and a check. For answer-engine and AI-visibility marketing Made for 1080x1080; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "AI search answer with a ranked list",
+    "brand visibility in AI"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 9,
+    "default": 5
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 19
+    },
+    "aar_sizer": {
+     "type": "text",
+     "max_chars": 49
+    },
+    "aar_lead_text": {
+     "type": "text",
+     "max_chars": 30
+    },
+    "aar_mono": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_name": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_mono_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_name_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_mono_3": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_name_3": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_mono_4": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "aar_name_4": {
+     "type": "text",
+     "max_chars": 13
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-ai-answer-rank/preview.png"
+  },
+  {
+   "id": "hf-ai-chat-reveal",
+   "name": "AI Chat Reveal (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A question is typed on a rising keyboard, sent, and answered by an AI that streams its reply word by word on a measured token rhythm - thinking dot, uneven bursts, bulleted list - before the app cuts to a branded closing card Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "showing a prompt and an AI answer",
+    "AI tool explainers"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 19.3333,
+    "default": 12
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 19
+    },
+    "acr_clock": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "acr_htitle": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "acr_bubble": {
+     "type": "text",
+     "max_chars": 50
+    },
+    "acr_ph": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "acr_sug": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "acr_sug_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "acr_sug_3": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "acr_ecsub": {
+     "type": "text",
+     "max_chars": 88
+    },
+    "acr_ecfoot": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-ai-chat-reveal/preview.png"
+  },
+  {
+   "id": "hf-caption-clip-wipe",
+   "name": "Clip Wipe captions (HyperFrames)",
+   "category": "caption",
+   "description": "Left-to-right clip-path wipe reveal per word Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "wipe",
+    "clip-path",
+    "reveal"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-clip-wipe/preview.png"
+  },
+  {
+   "id": "hf-caption-glitch-rgb",
+   "name": "Glitch RGB captions (HyperFrames)",
+   "category": "caption",
+   "description": "RGB chromatic aberration with CRT scanline overlay Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "glitch",
+    "cyber",
+    "tech"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-glitch-rgb/preview.png"
+  },
+  {
+   "id": "hf-caption-highlight",
+   "name": "Highlight captions (HyperFrames)",
+   "category": "caption",
+   "description": "Red background sweep behind each active word, TikTok-style Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "highlight",
+    "social",
+    "tiktok"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-highlight/preview.png"
+  },
+  {
+   "id": "hf-caption-kinetic-slam",
+   "name": "Kinetic Slam captions (HyperFrames)",
+   "category": "caption",
+   "description": "Full-screen single-word display with alternating entrance directions Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "kinetic",
+    "typography",
+    "slam"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-kinetic-slam/preview.png"
+  },
+  {
+   "id": "hf-caption-matrix-decode",
+   "name": "Matrix Decode captions (HyperFrames)",
+   "category": "caption",
+   "description": "Character scramble animation before text reveal Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "matrix",
+    "scramble",
+    "decode"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-matrix-decode/preview.png"
+  },
+  {
+   "id": "hf-caption-neon-accent",
+   "name": "Neon Accent captions (HyperFrames)",
+   "category": "caption",
+   "description": "Multi-color neon glow accents with wiggle drift animation Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "neon",
+    "glow",
+    "accent"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-neon-accent/preview.png"
+  },
+  {
+   "id": "hf-caption-neon-glow",
+   "name": "Neon Glow captions (HyperFrames)",
+   "category": "caption",
+   "description": "Cyan and magenta neon glow with keyword accent colors Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "neon",
+    "glow",
+    "gaming"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-neon-glow/preview.png"
+  },
+  {
+   "id": "hf-caption-particle-burst",
+   "name": "Particle Burst captions (HyperFrames)",
+   "category": "caption",
+   "description": "Keyword words trigger colored particle explosions Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "particles",
+    "burst",
+    "effects"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-particle-burst/preview.png"
+  },
+  {
+   "id": "hf-caption-pill-karaoke",
+   "name": "Pill Karaoke captions (HyperFrames)",
+   "category": "caption",
+   "description": "Pill-shaped container with per-word karaoke color highlight Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "karaoke",
+    "pill"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-pill-karaoke/preview.png"
+  },
+  {
+   "id": "hf-caption-weight-shift",
+   "name": "Weight Shift captions (HyperFrames)",
+   "category": "caption",
+   "description": "Elegant font-weight transition between caption lines Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+   "best_for": [
+    "minimal",
+    "typography"
+   ],
+   "duration": {
+    "min": 1,
+    "max": 600,
+    "default": 30
+   },
+   "theme": "default",
+   "props": {
+    "bottom": {
+     "type": "number"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-caption-weight-shift/preview.png"
+  },
+  {
+   "id": "hf-chatgpt-exchange",
+   "name": "ChatGPT Exchange (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A portrait ChatGPT-style exchange types and sends a prompt, streams an answer, assembles a comparison table, and scrolls back through the result Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a ChatGPT conversation re-enacted",
+    "prompt tips"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 14.9,
+    "default": 9
+   },
+   "theme": "default",
+   "props": {
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-chatgpt-exchange/preview.png"
+  },
+  {
+   "id": "hf-claude-exchange",
+   "name": "Claude Exchange (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A portrait Claude-style exchange types a prompt, works through search and reasoning steps, then streams a detailed answer with citations and actions Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a Claude conversation re-enacted",
+    "prompt tips"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 21.4,
+    "default": 13
+   },
+   "theme": "default",
+   "props": {
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-claude-exchange/preview.png"
+  },
+  {
+   "id": "hf-flowchart-vertical",
+   "name": "Flowchart Vertical (HyperFrames)",
+   "category": "diagram",
+   "description": "Portrait animated decision tree with SVG connectors, sticky-note nodes, cursor interaction, and typing correction Made for 1440x2560; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a vertical flowchart of steps",
+    "a decision path"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 12,
+    "default": 7
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 24
+    },
+    "label_yes": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "label_not_sure": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "node_root": {
+     "type": "text",
+     "max_chars": 30
+    },
+    "python_text": {
+     "type": "text",
+     "max_chars": 23
+    },
+    "node_nocode": {
+     "type": "text",
+     "max_chars": 23
+    },
+    "node_website": {
+     "type": "text",
+     "max_chars": 32
+    },
+    "node_course": {
+     "type": "text",
+     "max_chars": 32
+    },
+    "cursor_tag": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "emoji_thumb": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-flowchart-vertical/preview.png"
+  },
+  {
+   "id": "hf-instagram-follow",
+   "name": "Instagram Follow (HyperFrames)",
+   "category": "social-overlay",
+   "description": "Animated Instagram follow overlay with profile card and follow button Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "follow prompt on the hook or the end",
+    "creator handle card"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 4.5,
+    "default": 3
+   },
+   "theme": "default",
+   "props": {
+    "display_name": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "handle": {
+     "type": "text",
+     "max_chars": 21
+    },
+    "follower_count": {
+     "type": "text",
+     "max_chars": 20
+    },
+    "btn_follow": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "text": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "image": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-instagram-follow/preview.png"
+  },
+  {
+   "id": "hf-message-thread-reveal",
+   "name": "Message Thread Reveal (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A full text conversation plays out on a phone - bubbles popping in, typing indicators, a shared link card, emoji, delivered receipts - with the whole thread scrolling up beat by beat until a closing card lands. The complete chat ad-template, measured message by message Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a text message story",
+    "DM screenshots re-enacted"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 25.7667,
+    "default": 15
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 28
+    },
+    "mtr_sb_time": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "mtr_hdr_badge": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "mtr_message_question": {
+     "type": "text",
+     "max_chars": 49
+    },
+    "mtr_message_teaser": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "delivered": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "cardtitle": {
+     "type": "text",
+     "max_chars": 68
+    },
+    "carddomain": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "mtr_message_reaction": {
+     "type": "text",
+     "max_chars": 17
+    },
+    "mtr_message_emoji": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "mtr_message_benefit": {
+     "type": "text",
+     "max_chars": 32
+    },
+    "mtr_message_discovery": {
+     "type": "text",
+     "max_chars": 28
+    },
+    "mtr_message_source": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "mtr_message_workflow": {
+     "type": "text",
+     "max_chars": 37
+    },
+    "image": {
+     "type": "image"
+    },
+    "image2": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-message-thread-reveal/preview.png"
+  },
+  {
+   "id": "hf-notes-reveal",
+   "name": "Notes Reveal (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A personal note is typed character by character in a notes app - caret riding every letter, the page scrolling up on measured settle curves as each line lands - then cuts to a hand-lettered paper card with a marker headline and a ticked checklist Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a notes-app list typed out",
+    "a checklist or plan"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 24.85,
+    "default": 15
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "hl1": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "hl2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "cl_label": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "cl_value": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "cl_label_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "cl_value_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "brand_domain": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "sb_time": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "title_l1": {
+     "type": "text",
+     "max_chars": 28
+    },
+    "title_l2": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "sug": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "sug_2": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "key": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "image": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-notes-reveal/preview.png"
+  },
+  {
+   "id": "hf-notification-cascade",
+   "name": "Notification Cascade (HyperFrames)",
+   "category": "mock-ui",
+   "description": "Phone notifications land one after another and stack up the screen, each banner pushing the pile down as it arrives, before the whole stack lifts away into a closing card Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "many notifications piling up",
+    "overwhelm / social proof"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 14,
+    "default": 8
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 26
+    },
+    "text": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "nc_title": {
+     "type": "text",
+     "max_chars": 13
+    },
+    "nc_subtitle": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "nc_now": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "nc_credit": {
+     "type": "text",
+     "max_chars": 15
+    },
+    "nc_subtitle_2": {
+     "type": "text",
+     "max_chars": 24
+    },
+    "nc_subtitle_3": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "nc_subtitle_4": {
+     "type": "text",
+     "max_chars": 33
+    },
+    "nc_ec_top": {
+     "type": "text",
+     "max_chars": 13
+    },
+    "nc_ec_accent": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "nc_ec_footer": {
+     "type": "text",
+     "max_chars": 29
+    },
+    "image": {
+     "type": "image"
+    },
+    "image2": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-notification-cascade/preview.png"
+  },
+  {
+   "id": "hf-share-sheet-carousel",
+   "name": "Share-Sheet Carousel (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A share sheet springs up from the bottom of the phone and cycles previews inside its card on a fast cut rhythm while the blurred ground swaps behind it, ending on an accept tap Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "\"send this to a friend\" share prompt",
+    "carousel of slides"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 7.2333,
+    "default": 4
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 26
+    },
+    "ssc_title": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "text": {
+     "type": "text",
+     "max_chars": 15
+    },
+    "ssc_strip_text": {
+     "type": "text",
+     "max_chars": 54
+    },
+    "ssc_decline": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "ssc_accept": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "image": {
+     "type": "image"
+    },
+    "image2": {
+     "type": "image"
+    },
+    "image3": {
+     "type": "image"
+    },
+    "image4": {
+     "type": "image"
+    },
+    "image5": {
+     "type": "image"
+    },
+    "image6": {
+     "type": "image"
+    },
+    "image7": {
+     "type": "image"
+    },
+    "image8": {
+     "type": "image"
+    },
+    "image9": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-share-sheet-carousel/preview.png"
+  },
+  {
+   "id": "hf-slack-notification-ad",
+   "name": "Slack Notification Ad (HyperFrames)",
+   "category": "mock-ui",
+   "description": "A portrait lock screen fills with escalating Slack video requests before HeyGen delivers the payoff Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a work message arriving",
+    "team / workplace stories"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 12,
+    "default": 7
+   },
+   "theme": "default",
+   "props": {
+    "hf_sscr": {
+     "type": "text",
+     "max_chars": 25
+    },
+    "hf_4x4o": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "hf_eb8w": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "hf_hfp6": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "hf_tj9u": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-slack-notification-ad/preview.png"
+  },
+  {
+   "id": "hf-spotify-card",
+   "name": "Spotify Now Playing (HyperFrames)",
+   "category": "social-overlay",
+   "description": "Animated Spotify now-playing card with album art and progress bar Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "naming the song or podcast",
+    "music credit"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 5,
+    "default": 3
+   },
+   "theme": "default",
+   "props": {
+    "track_name": {
+     "type": "text",
+     "max_chars": 15
+    },
+    "artist_name": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "spotify_brand_text": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-spotify-card/preview.png"
+  },
+  {
+   "id": "hf-tiktok-follow",
+   "name": "TikTok Follow (HyperFrames)",
+   "category": "social-overlay",
+   "description": "Animated TikTok follow overlay with profile card and follow button Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "follow prompt",
+    "creator handle card"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 4.5,
+    "default": 3
+   },
+   "theme": "default",
+   "props": {
+    "display_name": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "handle": {
+     "type": "text",
+     "max_chars": 15
+    },
+    "follower_count": {
+     "type": "text",
+     "max_chars": 20
+    },
+    "btn_follow": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "text": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "image": {
+     "type": "image"
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-tiktok-follow/preview.png"
+  },
+  {
+   "id": "hf-week-in-merges",
+   "name": "Week in Merges (HyperFrames)",
+   "category": "chart",
+   "description": "Each author's avatar bounces across their row at a speed set by how many pull requests they merged Made for 1080x1350; scaled into the safe area of the 9:16 frame. Text props swap the block's on-screen words; typed or scripted text changes through \"replace\".",
+   "best_for": [
+    "a ranked leaderboard / bar chart",
+    "weekly numbers"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 16,
+    "default": 10
+   },
+   "theme": "default",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 19
+    },
+    "replace": {
+     "type": "object"
+    },
+    "bg": {
+     "type": "color"
+    },
+    "bg_image": {
+     "type": "image"
+    }
+   },
+   "source": "hyperframes-registry",
+   "preview": "hf-week-in-merges/preview.png"
+  },
+  {
+   "id": "hook-punch-question",
+   "name": "Hook punch (blackout question)",
+   "category": "hook",
+   "description": "Black room over a frozen, greyed screen. A heavy centred line rises, then 1-3 key words in huge serif italic punch in on the cue word. Works as the opening hook or a pattern-breaking question mid-video.",
+   "best_for": [
+    "opening hook in 1.5 s",
+    "the turn: 'But has anyone...?'",
+    "a dramatic question or claim"
+   ],
+   "duration": {
+    "min": 1.4,
+    "max": 4,
+    "default": 2.1
+   },
+   "theme": "default",
+   "props": {
+    "line": {
+     "type": "text",
+     "max_chars": 26
+    },
+    "key": {
+     "type": "text",
+     "max_chars": 9
+    },
+    "key_px": {
+     "type": "number"
+    },
+    "line_at": {
+     "type": "number"
+    },
+    "key_at": {
+     "type": "number"
+    },
+    "bg_image": {
+     "type": "image"
+    },
+    "bg_position": {
+     "type": "text"
+    },
+    "bg_size": {
+     "type": "text"
+    },
+    "glow_var": {
+     "type": "text",
+     "options": [
+      "--c-bad",
+      "--c-accent",
+      "--c-good",
+      "--c-mark"
+     ]
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "hook-punch-question/preview.png"
+  },
+  {
+   "id": "logo-card-fan",
+   "name": "Logo card fan",
+   "category": "list",
+   "description": "Dark stage. A bold headline, a hero logo tile pops, then 2-5 logo cards fan out from behind it. The last card can be a blurred, glowing mystery; the others dim when the serif key line lands.",
+   "best_for": [
+    "'N tools / skills / apps' hook",
+    "introducing the set the video walks through",
+    "teasing a favourite (#5)"
+   ],
+   "duration": {
+    "min": 2.5,
+    "max": 6,
+    "default": 4.2
+   },
+   "theme": "default",
+   "props": {
+    "headline": {
+     "type": "text",
+     "max_chars": 10
+    },
+    "headline_key": {
+     "type": "text",
+     "max_chars": 20
+    },
+    "cards": {
+     "type": "list",
+     "max_items": 5,
+     "item": {
+      "image": {
+       "type": "image"
+      },
+      "bg": {
+       "type": "color"
+      }
+     }
+    },
+    "mystery_last": {
+     "type": "boolean"
+    },
+    "dim_at": {
+     "type": "number"
+    },
+    "hero_logo": {
+     "type": "image"
+    },
+    "hero_bg": {
+     "type": "color"
+    },
+    "hero_bg_glow": {
+     "type": "color"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "logo-card-fan/preview.png"
+  },
+  {
+   "id": "macro-word-squiggle",
+   "name": "Macro word with a red squiggle",
+   "category": "kinetic-text",
+   "description": "Paper texture fills the frame. A small grey lead-in line, then one huge word in a document font scales in; on the cue word the wrong (or key) letters turn accent and a wavy spell-check underline draws under it.",
+   "best_for": [
+    "calling out a typo or a mistake",
+    "one word that matters, shown up close",
+    "'look at this word' moments"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 4,
+    "default": 2.2
+   },
+   "theme": "warm-paper",
+   "props": {
+    "paper": {
+     "type": "image"
+    },
+    "font": {
+     "type": "text"
+    },
+    "lead": {
+     "type": "text",
+     "max_chars": 14
+    },
+    "word_before": {
+     "type": "text",
+     "max_chars": 6
+    },
+    "word_hit": {
+     "type": "text",
+     "max_chars": 4
+    },
+    "word_after": {
+     "type": "text",
+     "max_chars": 6
+    },
+    "word_px": {
+     "type": "number"
+    },
+    "hit_at": {
+     "type": "number"
+    },
+    "tag": {
+     "type": "text",
+     "max_chars": 22
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "macro-word-squiggle/preview.png"
+  },
+  {
+   "id": "page-stamp",
+   "name": "Page on a desk + stamp",
+   "category": "verdict",
+   "description": "A real page (resume, form, letter, screenshot) lies on a wooden desk; the camera swoops from a close-up out to the whole page, a small label tags it, then a big bordered stamp (Rejected, Approved, Fake...) slams on with a shake; optionally the page and stamp fly off to the right at the end.",
+   "best_for": [
+    "a verdict on a document (rejected, approved, flagged)",
+    "'and this is what happens' payoffs",
+    "turning a page into a punchline"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 5,
+    "default": 3.4
+   },
+   "theme": "warm-paper",
+   "props": {
+    "desk": {
+     "type": "image"
+    },
+    "page": {
+     "type": "image"
+    },
+    "page_w": {
+     "type": "number"
+    },
+    "page_top": {
+     "type": "number"
+    },
+    "stamp": {
+     "type": "text",
+     "max_chars": 10
+    },
+    "good": {
+     "type": "boolean"
+    },
+    "stamp_top": {
+     "type": "number"
+    },
+    "stamp_at": {
+     "type": "number"
+    },
+    "label": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "fly_out": {
+     "type": "boolean"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "page-stamp/preview.png"
+  },
+  {
+   "id": "payoff-card-flip",
+   "name": "Payoff card flip",
+   "category": "payoff",
+   "description": "Light green room. A muted red 'before' card sits tilted behind; the green payoff card flips over in 3D with a tick badge, a sans line and a big serif key line.",
+   "best_for": [
+    "the payoff / result line",
+    "'you found it first', 'it works'",
+    "after a problem scene"
+   ],
+   "duration": {
+    "min": 1.6,
+    "max": 4,
+    "default": 2.5
+   },
+   "theme": "default",
+   "props": {
+    "headline": {
+     "type": "text",
+     "max_chars": 10
+    },
+    "headline_key": {
+     "type": "text",
+     "max_chars": 8
+    },
+    "flip_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "payoff-card-flip/preview.png"
+  },
+  {
+   "id": "person-panel-hook",
+   "name": "Two people hook (winner vs you)",
+   "category": "hook",
+   "description": "Cream paper. A 2-3 line headline ending in an accent phrase sits over two photo cut-outs: the winner big in an accent panel with a ringing 'Interview call' card, the other person greyed out in a small stone panel. A 'No calls' stamp slams on the cue word.",
+   "best_for": [
+    "an opening that contrasts two people (friend vs you, them vs us)",
+    "'why X got Y and you didn't' hooks",
+    "a person-led story opener"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 5,
+    "default": 3
+   },
+   "theme": "warm-paper",
+   "props": {
+    "lines": {
+     "type": "list",
+     "max_items": 2,
+     "item": {
+      "type": "text",
+      "max_chars": 18
+     }
+    },
+    "accent": {
+     "type": "text",
+     "max_chars": 18
+    },
+    "title_px": {
+     "type": "number"
+    },
+    "winner_image": {
+     "type": "image"
+    },
+    "winner_w": {
+     "type": "number"
+    },
+    "winner_x": {
+     "type": "number"
+    },
+    "other_image": {
+     "type": "image"
+    },
+    "other_w": {
+     "type": "number"
+    },
+    "other_x": {
+     "type": "number"
+    },
+    "other_y": {
+     "type": "number"
+    },
+    "call_title": {
+     "type": "text",
+     "max_chars": 15
+    },
+    "call_sub": {
+     "type": "text",
+     "max_chars": 14
+    },
+    "other_label": {
+     "type": "text",
+     "max_chars": 8
+    },
+    "stamp": {
+     "type": "text",
+     "max_chars": 9
+    },
+    "stamp_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "person-panel-hook/preview.png"
+  },
+  {
+   "id": "phone-frame",
+   "name": "iPhone frame with a real screen",
+   "category": "device",
+   "description": "White grid paper. A realistic iPhone (buttons, dynamic island, status bar, optional URL pill) rises into frame; its screen shows a real phone capture, which can scroll on a cue, and an optional tap ring pulses where the finger taps.",
+   "best_for": [
+    "showing an app or site on mobile",
+    "a screen recording in a device",
+    "'open your phone and...' steps"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 6,
+    "default": 2.6
+   },
+   "theme": "anti-jobs",
+   "props": {
+    "screen": {
+     "type": "image"
+    },
+    "url": {
+     "type": "text",
+     "max_chars": 28
+    },
+    "clock": {
+     "type": "text",
+     "max_chars": 5
+    },
+    "phone_top": {
+     "type": "number"
+    },
+    "scroll": {
+     "type": "object"
+    },
+    "tap": {
+     "type": "object"
+    },
+    "cam_end": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "phone-frame/preview.png"
+  },
+  {
+   "id": "photo-big-stat",
+   "name": "Photo + huge stat",
+   "category": "stat",
+   "description": "A full-bleed real photo with a dark fade on the left; a huge white number punches in on its cue, then its unit word and a small source line; an optional white tag points at something in the photo. The number pulses once to land the point.",
+   "best_for": [
+    "a striking research number (7 seconds, 3x, 90%)",
+    "a stat with a cited source",
+    "putting a number on a real-world moment"
+   ],
+   "duration": {
+    "min": 2.4,
+    "max": 6,
+    "default": 4
+   },
+   "theme": "warm-paper",
+   "props": {
+    "image": {
+     "type": "image"
+    },
+    "image_w": {
+     "type": "number"
+    },
+    "image_x": {
+     "type": "number"
+    },
+    "image_y": {
+     "type": "number"
+    },
+    "number": {
+     "type": "text",
+     "max_chars": 3
+    },
+    "number_px": {
+     "type": "number"
+    },
+    "unit": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "source_html": {
+     "type": "text",
+     "max_chars": 50
+    },
+    "number_at": {
+     "type": "number"
+    },
+    "tag": {
+     "type": "text",
+     "max_chars": 20
+    },
+    "tag_x": {
+     "type": "number"
+    },
+    "tag_y": {
+     "type": "number"
+    },
+    "tag_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "photo-big-stat/preview.png"
+  },
+  {
+   "id": "pill-grid",
+   "name": "Pill grid list",
+   "category": "list",
+   "description": "Dark stage. 2-6 big coloured pills, each one word, pop in (scale 0.6 to 1, back-out) on their spoken words in a 2-column grid; the camera settles from 1.12 to 1.",
+   "best_for": [
+    "a list of steps or stages said fast",
+    "workflow words (spec, plan, build...)",
+    "a set of features in one breath"
+   ],
+   "duration": {
+    "min": 1.2,
+    "max": 5,
+    "default": 2.4
+   },
+   "theme": "default",
+   "props": {
+    "items": {
+     "type": "list",
+     "max_items": 6,
+     "item": {
+      "text": {
+       "type": "text",
+       "max_chars": 7
+      },
+      "color": {
+       "type": "color"
+      },
+      "dark_text": {
+       "type": "boolean"
+      },
+      "at": {
+       "type": "number",
+       "description": "optional seconds (cue word)"
+      }
+     }
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "pill-grid/preview.png"
+  },
+  {
+   "id": "quote-card-photo",
+   "name": "Quote card over a photo or clip",
+   "category": "quote",
+   "description": "A full-frame real photo or muted b-roll clip; a white quote card rises into the lower half, a marker sweeps across the key phrase, and a small tag names the source (whose words, which document).",
+   "best_for": [
+    "quoting a line from a document, review, post or person",
+    "showing what someone wrote or said over b-roll",
+    "a testimonial"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 6,
+    "default": 3
+   },
+   "theme": "warm-paper",
+   "props": {
+    "video": {
+     "type": "video"
+    },
+    "image": {
+     "type": "image"
+    },
+    "before": {
+     "type": "text",
+     "max_chars": 40
+    },
+    "mark": {
+     "type": "text",
+     "max_chars": 30
+    },
+    "after": {
+     "type": "text",
+     "max_chars": 80
+    },
+    "label": {
+     "type": "text",
+     "max_chars": 24
+    },
+    "card_top": {
+     "type": "number"
+    },
+    "card_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "quote-card-photo/preview.png"
+  },
+  {
+   "id": "repo-wall",
+   "name": "Repo / website wall (hook)",
+   "category": "hook",
+   "description": "Dark stage. Everything is on screen at frame 1: a curved 3D wall of five real pages (repos, sites) behind a big headline + serif key line and a large hero logo tile. The camera pushes in (1 to 1.09); the key line and logo pulse on the cue word. The fifth page can be a blurred, ringed teaser. Pair with transition_out zoom-through.",
+   "best_for": [
+    "opening hook over real proof (repos, tools, sites)",
+    "recap at the end with the same wall",
+    "'X = Y' claim with a brand logo"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 4.5,
+    "default": 3.1
+   },
+   "theme": "default",
+   "props": {
+    "headline": {
+     "type": "text",
+     "max_chars": 9
+    },
+    "headline_key": {
+     "type": "text",
+     "max_chars": 13
+    },
+    "pages": {
+     "type": "list",
+     "max_items": 5,
+     "item": {
+      "type": "image"
+     }
+    },
+    "teaser_last": {
+     "type": "boolean"
+    },
+    "hero_logo": {
+     "type": "image"
+    },
+    "hero_bg": {
+     "type": "color"
+    },
+    "hero_bg_glow": {
+     "type": "color"
+    },
+    "pulse_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "repo-wall/preview.png"
+  },
+  {
+   "id": "split-photo-compare",
+   "name": "Two photo panels compare (then flip)",
+   "category": "before-after",
+   "description": "Two tall rounded photo panels side by side with name tags: the left person in an accent panel, the right one greyed in a stone panel. On the cue the right panel fills with the accent and its person comes into colour - 'you can be them'.",
+   "best_for": [
+    "them vs you, before vs after with people",
+    "two products or two choices side by side",
+    "the turn from problem to promise"
+   ],
+   "duration": {
+    "min": 1.8,
+    "max": 5,
+    "default": 2.8
+   },
+   "theme": "warm-paper",
+   "props": {
+    "left_image": {
+     "type": "image"
+    },
+    "left_w": {
+     "type": "number"
+    },
+    "left_x": {
+     "type": "number"
+    },
+    "left_y": {
+     "type": "number"
+    },
+    "right_image": {
+     "type": "image"
+    },
+    "right_w": {
+     "type": "number"
+    },
+    "right_x": {
+     "type": "number"
+    },
+    "right_y": {
+     "type": "number"
+    },
+    "left_label": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "right_label": {
+     "type": "text",
+     "max_chars": 12
+    },
+    "turn": {
+     "type": "boolean"
+    },
+    "turn_at": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "split-photo-compare/preview.png"
+  },
+  {
+   "id": "stat-count-carousel",
+   "name": "Stat count + card carousel",
+   "category": "stat",
+   "description": "Light accent-tinted room. A huge accent number counts up from 0 (expo-out, 0.45 s), a name chip with an icon pops under it, then 6 real screenshot cards fly in from both sides onto a 3D arc.",
+   "best_for": [
+    "one big number with proof ('12,000+ components')",
+    "size of a library, users, stars",
+    "'over N...' lines"
+   ],
+   "duration": {
+    "min": 1.8,
+    "max": 4,
+    "default": 2.5
+   },
+   "theme": "default",
+   "props": {
+    "value": {
+     "type": "number"
+    },
+    "value_text": {
+     "type": "text",
+     "max_chars": 7
+    },
+    "prefix": {
+     "type": "text",
+     "max_chars": 2
+    },
+    "suffix": {
+     "type": "text",
+     "max_chars": 3
+    },
+    "count_seconds": {
+     "type": "number"
+    },
+    "label": {
+     "type": "text",
+     "max_chars": 16
+    },
+    "label_icon": {
+     "type": "image"
+    },
+    "cards": {
+     "type": "list",
+     "max_items": 6,
+     "item": {
+      "type": "image"
+     }
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "stat-count-carousel/preview.png"
+  },
+  {
+   "id": "step-progress-card",
+   "name": "Step progress card (agent at work)",
+   "category": "steps",
+   "description": "White grid paper. An app card ('X is on it' + red live timer) slides up with grey skeleton rows; each numbered step pops in over its skeleton with a coloured icon tile, title, sub line and a spinning loader, and can turn done with a green tick.",
+   "best_for": [
+    "an AI agent or tool doing steps for you",
+    "a process in 2-4 steps",
+    "'it does three things'"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 6,
+    "default": 2.6
+   },
+   "theme": "anti-jobs",
+   "props": {
+    "title": {
+     "type": "text",
+     "max_chars": 22
+    },
+    "subtitle": {
+     "type": "text",
+     "max_chars": 30
+    },
+    "timer": {
+     "type": "text",
+     "max_chars": 5
+    },
+    "card_top": {
+     "type": "number"
+    },
+    "steps": {
+     "type": "list",
+     "max_items": 4,
+     "item": {
+      "title": {
+       "type": "text",
+       "max_chars": 24
+      },
+      "sub": {
+       "type": "text",
+       "max_chars": 30
+      },
+      "color": {
+       "type": "color"
+      },
+      "spin": {
+       "type": "color"
+      },
+      "icon": {
+       "type": "text",
+       "description": "SVG inner markup on a 24x24 stroke grid, e.g. <rect x='3' y='5' width='18' height='14' rx='2.6'/>"
+      },
+      "at": {
+       "type": "number"
+      },
+      "done_at": {
+       "type": "number"
+      }
+     }
+    },
+    "steps_at": {
+     "type": "number"
+    },
+    "step_gap": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "step-progress-card/preview.png"
+  },
+  {
+   "id": "transition-blur-swap",
+   "name": "Blur swap",
+   "category": "transition",
+   "description": "A soft cross-blur: the outgoing scene fades out through a blur and the next one fades in from a blur, with a slight scale. The calm cut of the LinkedIn reel.",
+   "best_for": [
+    "calm explainer cuts",
+    "between two UI screens",
+    "talking points that follow on"
+   ],
+   "duration": {
+    "min": 0.15,
+    "max": 0.5,
+    "default": 0.3
+   },
+   "theme": "default",
+   "props": {},
+   "source": "a reel made with the Studio",
+   "preview": "transition-blur-swap/preview.png"
+  },
+  {
+   "id": "transition-flash",
+   "name": "Flash (white dip)",
+   "category": "transition",
+   "description": "A camera-flash cut: the outgoing scene burns to white and the next one comes back from white. Use once or twice per reel, on a reveal.",
+   "best_for": [
+    "a reveal or a result",
+    "a big number landing",
+    "a turn in the story"
+   ],
+   "duration": {
+    "min": 0.15,
+    "max": 0.5,
+    "default": 0.3
+   },
+   "theme": "default",
+   "props": {},
+   "source": "library",
+   "preview": "transition-flash/preview.png"
+  },
+  {
+   "id": "transition-push-up",
+   "name": "Push up",
+   "category": "transition",
+   "description": "The outgoing scene is pushed up and out of frame while the next one rises from below (the resume reel's panel exits, as a scene-wide move).",
+   "best_for": [
+    "next step in a sequence",
+    "scrolling to more of the same thing",
+    "panels and cards"
+   ],
+   "duration": {
+    "min": 0.15,
+    "max": 0.5,
+    "default": 0.3
+   },
+   "theme": "default",
+   "props": {},
+   "source": "a reel made with the Studio",
+   "preview": "transition-push-up/preview.png"
+  },
+  {
+   "id": "transition-whip",
+   "name": "Whip pan",
+   "category": "transition",
+   "description": "A fast horizontal whip: the outgoing scene slides out left with a motion blur and the next one slides in from the right.",
+   "best_for": [
+    "moving to the next item or person",
+    "'meanwhile' or 'on the other side' cuts",
+    "lists said quickly"
+   ],
+   "duration": {
+    "min": 0.15,
+    "max": 0.5,
+    "default": 0.3
+   },
+   "theme": "default",
+   "props": {},
+   "source": "library",
+   "preview": "transition-whip/preview.png"
+  },
+  {
+   "id": "transition-zoom-through",
+   "name": "Zoom through",
+   "category": "transition",
+   "description": "The outgoing scene rushes toward the camera with a blur; the next scene lands from 1.35x with a blur that clears (expo out). The house cut of the Claude skills reel.",
+   "best_for": [
+    "energy cuts inside a list",
+    "going deeper into one thing",
+    "hook to body"
+   ],
+   "duration": {
+    "min": 0.15,
+    "max": 0.5,
+    "default": 0.3
+   },
+   "theme": "default",
+   "props": {},
+   "source": "a reel made with the Studio",
+   "preview": "transition-zoom-through/preview.png"
+  },
+  {
+   "id": "url-type-card",
+   "name": "URL card typing",
+   "category": "browser",
+   "description": "White grid paper. A Safari-style URL card; letters are typed one by one in front of the caret while the rest of the URL shifts right, then the typed part is selected (black highlight) and the caret blinks. Optional black hook pill at the top and a screenshot card below.",
+   "best_for": [
+    "a URL trick ('add X before the link')",
+    "typing a site or command",
+    "hook that starts with an action on screen"
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 4,
+    "default": 2.2
+   },
+   "theme": "anti-jobs",
+   "props": {
+    "chars": {
+     "type": "list",
+     "max_items": 18,
+     "item": {
+      "type": "text",
+      "max_chars": 1
+     }
+    },
+    "rest": {
+     "type": "text",
+     "max_chars": 40
+    },
+    "hook_pill": {
+     "type": "text",
+     "max_chars": 40
+    },
+    "page": {
+     "type": "image"
+    },
+    "page_h": {
+     "type": "number"
+    },
+    "type_at": {
+     "type": "number"
+    },
+    "type_every": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "url-type-card/preview.png"
+  },
+  {
+   "id": "word-stack-reveal",
+   "name": "Numbered word stack with proof",
+   "category": "list",
+   "description": "Dark stage over a blurred real page. 2-3 big serif words stack down the frame ('Find. / Prove. / Fix.'); each rises on its cue word and a proof strip (a real screenshot crop or a text line) pops under it with a red, amber or green ring.",
+   "best_for": [
+    "a 3-step method said as three words",
+    "numbered list reveal with evidence per step",
+    "rule of three"
+   ],
+   "duration": {
+    "min": 2,
+    "max": 6,
+    "default": 4
+   },
+   "theme": "default",
+   "props": {
+    "items": {
+     "type": "list",
+     "max_items": 3,
+     "item": {
+      "word": {
+       "type": "text",
+       "max_chars": 8
+      },
+      "image": {
+       "type": "image"
+      },
+      "position": {
+       "type": "text"
+      },
+      "size": {
+       "type": "text"
+      },
+      "proof_text": {
+       "type": "text",
+       "max_chars": 34
+      },
+      "ring": {
+       "type": "color"
+      },
+      "at": {
+       "type": "number"
+      }
+     }
+    },
+    "bg_image": {
+     "type": "image"
+    },
+    "top": {
+     "type": "number"
+    },
+    "gap": {
+     "type": "number"
+    }
+   },
+   "source": "a reel made with the Studio",
+   "preview": "word-stack-reveal/preview.png"
+  }
+ ]
+}

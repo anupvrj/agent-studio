@@ -1,0 +1,14 @@
+.card { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 4px 16px; align-items: start; padding: 16px; margin: 12px 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; }
+.ask { border-color: #f0d48a; background: #fffdf6; }
+.words { min-width: 0; }
+.words h3 { font-size: 14px; line-height: 20px; overflow-wrap: anywhere; }
+.where { color: var(--text-2); font-size: 13px; line-height: 19px; overflow-wrap: anywhere; }
+.where a { color: inherit; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--line-strong); }
+.state { margin-top: 8px; }
+.state p { margin-top: 2px; font-size: 13px; line-height: 19px; color: var(--text); overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.more { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; padding: 3px 0; border: 0; border-radius: 4px; background: none; color: var(--blue); font-size: 13px; line-height: 18px; font-weight: 600; cursor: pointer; }
+.more svg { transition: transform .15s; } .more[aria-expanded='true'] svg { transform: rotate(180deg); }
+.args { display: grid; grid-template-columns: minmax(64px, max-content) minmax(0, 1fr); gap: 6px 16px; margin-top: 8px; padding: 12px 14px; max-height: 280px; overflow: auto; border: 1px solid var(--line); border-radius: var(--r); background: #fff; font-size: 13px; line-height: 19px; }
+.args dt { color: var(--text-3); overflow-wrap: anywhere; max-width: 140px; } .args dd { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); }
+.acts { display: flex; gap: 8px; }
+@media (max-width: 700px) { .acts { grid-column: 1 / -1; margin-top: 10px; } .acts button { flex: 1; } }

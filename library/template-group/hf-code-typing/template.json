@@ -1,0 +1,28 @@
+{
+ "id": "hf-code-typing",
+ "name": "Code Typing",
+ "source": "hyperframes",
+ "category": "code",
+ "description": "Token-streamed typing reveal with a caret that tracks the frontier — deterministic, no CSS animation.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "code",
+  "code-animation",
+  "typing",
+  "developer"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: code-typing",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

@@ -1,0 +1,31 @@
+{
+ "id": "hf-canopy-part-title",
+ "name": "Canopy Part Title",
+ "source": "hyperframes",
+ "category": "kinetic-text",
+ "description": "Leaves sweep through the frame and part to reveal the headline.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 12,
+ "tags": [
+  "3d-motion",
+  "title-card",
+  "leaves",
+  "organic",
+  "depth-of-field",
+  "two-headlines",
+  "sweep"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: canopy-part-title",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

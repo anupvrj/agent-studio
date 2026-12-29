@@ -1,0 +1,29 @@
+{
+ "id": "hf-yt-feather-highlight",
+ "name": "Feathered Spotlight",
+ "source": "hyperframes",
+ "category": "annotation",
+ "description": "Dims the frame except a feathered ellipse; the hole's position and size are CSS variables, so helpers glide the spotlight between targets",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "highlight",
+  "spotlight",
+  "effect",
+  "overlay"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "yt-feather-highlight.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: yt-feather-highlight",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

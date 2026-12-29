@@ -1,0 +1,117 @@
+{
+ "id": "photo-big-stat",
+ "name": "Photo + huge stat",
+ "source": "our-library",
+ "category": "stat",
+ "description": "A full-bleed real photo with a dark fade on the left; a huge white number punches in on its cue, then its unit word and a small source line; an optional white tag points at something in the photo. The number pulses once to land the point.",
+ "best_for": [
+  "a striking research number (7 seconds, 3x, 90%)",
+  "a stat with a cited source",
+  "putting a number on a real-world moment"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 4,
+ "duration_range": {
+  "min": 2.4,
+  "max": 6,
+  "default": 4
+ },
+ "theme": "warm-paper",
+ "tags": [
+  "stat"
+ ],
+ "params": [
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/recruiter.jpg",
+   "description": "a portrait photo; keep the subject right of centre"
+  },
+  {
+   "name": "image_w",
+   "type": "number",
+   "default": 1254
+  },
+  {
+   "name": "image_x",
+   "type": "number",
+   "default": -88
+  },
+  {
+   "name": "image_y",
+   "type": "number",
+   "default": -10
+  },
+  {
+   "name": "number",
+   "type": "text",
+   "max_chars": 3,
+   "default": "7"
+  },
+  {
+   "name": "number_px",
+   "type": "number",
+   "default": 560,
+   "description": "560 for 1 character, ~380 for 2-3"
+  },
+  {
+   "name": "unit",
+   "type": "text",
+   "max_chars": 12,
+   "default": "seconds"
+  },
+  {
+   "name": "source_html",
+   "type": "text",
+   "max_chars": 50,
+   "default": "Ladders eye-tracking<br>study, 2018",
+   "description": "source line; <br> allowed"
+  },
+  {
+   "name": "number_at",
+   "type": "number",
+   "default": 1.4
+  },
+  {
+   "name": "tag",
+   "type": "text",
+   "max_chars": 20,
+   "default": "Your resume (sample)",
+   "description": "empty for none"
+  },
+  {
+   "name": "tag_x",
+   "type": "number",
+   "default": 548
+  },
+  {
+   "name": "tag_y",
+   "type": "number",
+   "default": 1040
+  },
+  {
+   "name": "tag_at",
+   "type": "number",
+   "default": 2.8
+  }
+ ],
+ "layers": [
+  "photo",
+  "big-number",
+  "unit",
+  "source",
+  "tag"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "photo-big-stat",
+ "origin": "library/templates/photo-big-stat",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s04",
+  "note": "photo: Pexels 3205566 (cottonbro studio)"
+ },
+ "poster": 6
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hf-caption-pill-karaoke",
+ "name": "Pill Karaoke captions (HyperFrames)",
+ "category": "caption",
+ "description": "Pill-shaped container with per-word karaoke color highlight Re-sized from 1920x1080 to the 9:16 frame and lifted above the bottom safe zone; it groups the words itself.",
+ "best_for": [
+  "karaoke",
+  "pill"
+ ],
+ "tone": "dark",
+ "preview_words": "This is how the captions look on screen today",
+ "key_moment": 1.2,
+ "duration": {
+  "min": 1,
+  "max": 600,
+  "default": 30
+ },
+ "theme": "default",
+ "caption_engine": {
+  "src": "engine.html",
+  "composition_id": "caption-pill-karaoke",
+  "words_var": "TRANSCRIPT",
+  "bottom": 470
+ },
+ "props": {
+  "bottom": {
+   "type": "number",
+   "default": 470,
+   "description": "px from the bottom of the frame to the caption line (>= 420)"
+  }
+ },
+ "layers": [
+  "caption-pill-karaoke (sub-composition)"
+ ],
+ "source": {
+  "run": "hyperframes-registry",
+  "registry": "hyperframes-registry",
+  "component": "caption-pill-karaoke",
+  "version": "0.10.56",
+  "license": "HyperFrames registry (Apache-2.0)"
+ }
+}

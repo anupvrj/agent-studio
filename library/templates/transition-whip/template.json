@@ -1,0 +1,11 @@
+{
+ "id": "transition-whip", "name": "Whip pan", "category": "transition",
+ "description": "A fast horizontal whip: the outgoing scene slides out left with a motion blur and the next one slides in from the right.",
+ "best_for": ["moving to the next item or person", "'meanwhile' or 'on the other side' cuts", "lists said quickly"],
+ "duration": {"min": 0.15, "max": 0.5, "default": 0.3},
+ "key_moment": 1.6, "theme": "default",
+ "usage": "set a scene's transition_in and/or the previous scene's transition_out to \"whip\" (both sides for the full effect)",
+ "props": {},
+ "layers": [],
+ "source": {"run": "library", "note": "built for the library (smooth-wipes / velocity-lines style)"}
+}

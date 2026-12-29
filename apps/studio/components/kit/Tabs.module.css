@@ -1,0 +1,17 @@
+.tabs { display: flex; gap: 24px; border-bottom: 1px solid var(--line); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { position: relative; flex: none; display: inline-flex; gap: 4px; align-items: center; height: 46px; padding: 0; border: 0; background: none; color: var(--text); font-family: var(--font); font-size: 14px; line-height: 20px; font-weight: 500; white-space: nowrap; cursor: pointer; text-decoration: none; }
+.tab:hover { color: var(--ink); text-decoration: none; }
+.tab:focus-visible { outline-offset: -2px; border-radius: 4px; }
+.on { color: var(--ink); font-weight: 600; }
+.on::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--ink); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 24px; padding: 2px 8px; border: 0; border-radius: 5px; background: var(--chip); color: var(--text); font-family: var(--font); font-size: 13px; line-height: 18px; font-weight: 500; }
+.chipText { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pick { min-height: 30px; padding: 5px 12px; border: 1px solid var(--line-strong); border-radius: 15px; background: #fff; cursor: pointer; }
+.pick:hover { border-color: #b8c0cf; }
+.pick[aria-pressed='true'] { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); font-weight: 600; }
+.drop { border: 0; background: none; padding: 3px; margin-right: -4px; border-radius: 4px; display: inline-flex; color: var(--text-2); cursor: pointer; }
+.drop:hover { background: #d9deea; }
+@media (max-width: 560px) { .tabs { margin-right: -16px; padding-right: 16px; } }

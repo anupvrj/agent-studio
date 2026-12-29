@@ -1,0 +1,72 @@
+{
+ "id": "hf-grade-split-reveal",
+ "name": "Grade Split Reveal",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "The same picture twice, one flat and one finished, with a hard edge sweeping between them. It stops in the middle long enough to compare, then commits and the graded look takes the frame. Both looks are real HyperFrames color grading run through the WebGL shader, so the preview and the render match.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 6,
+ "tags": [
+  "color-grading",
+  "media",
+  "compare",
+  "reveal",
+  "motion-primitive",
+  "grade"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "look",
+   "type": "enum",
+   "default": "warm-cinematic",
+   "options": [
+    "warm-cinematic",
+    "cool-teal",
+    "bleach-bypass"
+   ],
+   "description": "Grade carried by the upper copy, and the label printed over it. All three are real grading blocks handed to the shader, not CSS filters."
+  },
+  {
+   "name": "split",
+   "type": "number",
+   "default": 62,
+   "min": 25,
+   "max": 85,
+   "description": "How far across the plate the edge stops to hold the comparison, before it commits and takes the rest."
+  },
+  {
+   "name": "edge",
+   "type": "enum",
+   "default": "hairline",
+   "options": [
+    "hairline",
+    "bold",
+    "hidden"
+   ],
+   "description": "The divider line riding the wipe. Hidden drops it entirely so the grade arrives with no seam."
+  },
+  {
+   "name": "labels",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Show or hide the two captions naming each half of the plate."
+  }
+ ],
+ "entry": "design.html",
+ "component": "grade-split-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: grade-split-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

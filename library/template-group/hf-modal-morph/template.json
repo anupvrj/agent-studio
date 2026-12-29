@@ -1,0 +1,79 @@
+{
+ "id": "hf-modal-morph",
+ "name": "Modal Morph",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "A small card expands into a full panel, shared-element style: both layouts measured once at mount, the container morphs by transform only (never width/height tweens) while keyed children counter-scale and re-flow onto their own measured targets as pure functions of time.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "motion-primitive",
+  "structure",
+  "flip",
+  "shared-element",
+  "modal",
+  "deterministic",
+  "experiment"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "from_scale",
+   "type": "number",
+   "default": 1,
+   "description": "Multiplies the authored card footprint, clamped 0.5 to 1.5."
+  },
+  {
+   "name": "expand_at",
+   "type": "number",
+   "default": 1.2,
+   "description": "Seconds after mount when the card grows into the panel."
+  },
+  {
+   "name": "register",
+   "type": "enum",
+   "default": "calm",
+   "options": [
+    "calm",
+    "snappy"
+   ],
+   "description": "Morph feel. Snappy is faster with a settle capped at 1.02 of the target rect."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Accent color: green rides --brand, blue rides --accent, violet rides --accent-2."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. Default none: the settled panel holds until the frame cuts."
+  }
+ ],
+ "entry": "design.html",
+ "component": "modal-morph.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: modal-morph",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

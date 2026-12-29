@@ -1,0 +1,58 @@
+{
+ "id": "hf-pan-stations",
+ "name": "Pan Stations",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A lateral camera move across a continuous row of labeled feature stations, with a steady dwell at each stop before the next pan.",
+ "best_for": [
+  "exhibit",
+  "agitate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "camera",
+  "pan",
+  "stations",
+  "features",
+  "exhibit",
+  "agitate",
+  "cross-shelved"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "stationCount",
+   "type": "number",
+   "default": 4,
+   "min": 3,
+   "max": 6,
+   "description": "Number of feature stations in the row."
+  },
+  {
+   "name": "labels",
+   "type": "string",
+   "default": "Capture,Edit,Render,Share",
+   "description": "Comma-separated labels shown on the station cards."
+  },
+  {
+   "name": "dwell",
+   "type": "number",
+   "default": 0.6,
+   "min": 0.2,
+   "max": 2,
+   "description": "Seconds the camera holds at each station before panning."
+  }
+ ],
+ "entry": "design.html",
+ "component": "pan-stations.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: pan-stations",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

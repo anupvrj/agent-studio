@@ -1,0 +1,26 @@
+{
+ "id": "hf-animated-bar-chart",
+ "name": "Animated Bar Chart",
+ "source": "hyperframes",
+ "category": "chart",
+ "description": "A compact data card with deterministic bar growth and value callouts.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "data"
+ ],
+ "registry_type": "component",
+ "params": [],
+ "entry": "design.html",
+ "component": "animated-bar-chart.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: animated-bar-chart",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

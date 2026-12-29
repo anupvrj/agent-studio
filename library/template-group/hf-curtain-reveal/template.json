@@ -1,0 +1,62 @@
+{
+ "id": "hf-curtain-reveal",
+ "name": "Curtain Reveal",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Two pleated stage curtains gather outward from center, the way real velvet bunches at the tieback, revealing the stage underneath. A static pelmet frames the top; a soft spotlight can bloom in as they part.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.4,
+ "tags": [
+  "curtain",
+  "stage reveal",
+  "transition",
+  "motion-primitive"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "tone",
+   "type": "enum",
+   "default": "burgundy",
+   "options": [
+    "red",
+    "burgundy",
+    "navy",
+    "forest"
+   ],
+   "description": "Curtain color."
+  },
+  {
+   "name": "pelmet",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Static valance framing the top of the stage."
+  },
+  {
+   "name": "spotlight",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Soft glow blooming over the stage as the curtains part."
+  }
+ ],
+ "entry": "design.html",
+ "component": "curtain-reveal.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: curtain-reveal",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

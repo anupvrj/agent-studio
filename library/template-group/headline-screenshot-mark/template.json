@@ -1,0 +1,104 @@
+{
+ "id": "headline-screenshot-mark",
+ "name": "Headline + screenshot with marker",
+ "source": "our-library",
+ "category": "screenshot",
+ "description": "Light tinted room. A sans headline lands, a real screenshot card slides up from below, then the big serif key line lands and marker highlights wipe across the exact lines on the screenshot that prove it.",
+ "best_for": [
+  "a claim backed by a real page or README",
+  "problem statement with evidence",
+  "'X = Y' one-liners"
+ ],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "duration_range": {
+  "min": 2.2,
+  "max": 5,
+  "default": 3
+ },
+ "theme": "default",
+ "tags": [
+  "screenshot"
+ ],
+ "params": [
+  {
+   "name": "headline",
+   "type": "text",
+   "max_chars": 12,
+   "default": "Old docs ="
+  },
+  {
+   "name": "headline_key",
+   "type": "text",
+   "max_chars": 9,
+   "default": "old code"
+  },
+  {
+   "name": "image",
+   "type": "image",
+   "default": "assets/phone-docs-kit.png",
+   "description": "screenshot; crop it with image_position / image_size"
+  },
+  {
+   "name": "image_position",
+   "type": "text",
+   "default": "-128.8px -2168.8px"
+  },
+  {
+   "name": "image_size",
+   "type": "text",
+   "default": "1170.7px auto"
+  },
+  {
+   "name": "marks",
+   "type": "list",
+   "max_items": 4,
+   "default": [
+    {
+     "x": 553,
+     "y": 328,
+     "w": 287,
+     "h": 73
+    },
+    {
+     "x": 53,
+     "y": 398,
+     "w": 199,
+     "h": 73
+    }
+   ],
+   "description": "highlight boxes in card pixels (card is 960x486)"
+  },
+  {
+   "name": "key_at",
+   "type": "number",
+   "default": 1.3,
+   "description": "seconds: when the key line lands (cue word)"
+  },
+  {
+   "name": "tint_var",
+   "type": "text",
+   "default": "--c-bad",
+   "description": "room tint: problem, explain, fix, favourite"
+  }
+ ],
+ "layers": [
+  "background",
+  "headline",
+  "headline-key",
+  "screenshot",
+  "marker-1..4"
+ ],
+ "entry": "design.html",
+ "fill": "compile",
+ "compile_id": "headline-screenshot-mark",
+ "origin": "library/templates/headline-screenshot-mark",
+ "source_detail": {
+  "run": "a reel made with the Studio",
+  "scene": "s09",
+  "note": "readme-mark"
+ },
+ "poster": 5
+}

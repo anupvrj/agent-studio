@@ -1,0 +1,26 @@
+{
+ "id": "hf-transitions-3d",
+ "name": "3D Transitions",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "Showcase of 3D perspective flip and rotate transitions",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 11,
+ "tags": [
+  "transition",
+  "showcase"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: transitions-3d",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 2
+}

@@ -1,0 +1,31 @@
+{
+ "id": "hf-gooey-split",
+ "name": "Gooey Split",
+ "source": "hyperframes",
+ "category": "logo-outro",
+ "description": "A dot splits into a three-dot menu with a gooey metaball neck, spins into a swirl mark under directional shutter motion blur, then breaks back into three dots and merges into one. The goo is an SVG blur-and-threshold filter on the dots; the blur integrates each part along its real trajectory, so the smear follows the direction and speed of the spin.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.7,
+ "tags": [
+  "effect",
+  "gooey",
+  "metaball",
+  "motion-blur",
+  "morph",
+  "logo",
+  "icon"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: gooey-split",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 3
+}

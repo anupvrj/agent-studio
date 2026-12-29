@@ -1,0 +1,14 @@
+{
+ "id": "pill-grid", "name": "Pill grid list", "category": "list",
+ "description": "Dark stage. 2-6 big coloured pills, each one word, pop in (scale 0.6 to 1, back-out) on their spoken words in a 2-column grid; the camera settles from 1.12 to 1.",
+ "best_for": ["a list of steps or stages said fast", "workflow words (spec, plan, build...)", "a set of features in one breath"],
+ "duration": {"min": 1.2, "max": 5, "default": 2.4},
+ "key_moment": 2.2, "theme": "default", "clip_class": "stage",
+ "props": {
+  "items": {"type": "list", "max_items": 6, "item": {"text": {"type": "text", "max_chars": 7}, "color": {"type": "color"}, "dark_text": {"type": "boolean"}, "at": {"type": "number", "description": "optional seconds (cue word)"}},
+   "default": [{"text": "Spec", "color": "#4285F4"}, {"text": "Plan", "color": "#EA4335"}, {"text": "Build", "color": "#FBBC04", "dark_text": true}, {"text": "Test", "color": "#34A853"}, {"text": "Review", "color": "#4285F4"}, {"text": "Ship", "color": "#0F9D58"}]}
+ },
+ "layers": ["background", "pill-1..pill-6"],
+ "transitions": {"in": ["hard-cut"], "out": ["hard-cut"]},
+ "source": {"run": "a reel made with the Studio", "scene": "s07", "note": "pill-run + pill-grid"}
+}

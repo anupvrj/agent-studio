@@ -1,0 +1,18 @@
+.card { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; }
+.card > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 36px; }
+.acts { display: flex; gap: 8px; }
+.card > header + * { margin-top: 0; }
+.card > header + textarea { margin-top: 10px; }
+.text { color: var(--text); white-space: pre-wrap; overflow-wrap: anywhere; max-width: 760px; }
+.cut { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
+.none { color: var(--text-3); }
+.more { margin-top: 4px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--blue); font-weight: 600; cursor: pointer; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chips li { max-width: 100%; padding: 3px 8px; border-radius: 5px; background: var(--chip); color: var(--text); font-size: 13px; line-height: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chips a { color: inherit; } .chips em { font-style: normal; }
+.list { margin-top: 14px; border-bottom: 1px solid var(--line-soft); }
+.list li { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 0; border-top: 1px solid var(--line-soft); }
+.list li > svg { flex: none; color: var(--text-2); } .list li > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.list i { width: 30px; }
+.attach { display: flex; align-items: center; gap: 12px; margin-top: 14px; color: var(--text-3); font-size: 13px; }
+@media (max-width: 560px) { .card { padding: 16px; } .list li { flex-wrap: wrap; } .list li > span { flex-basis: calc(100% - 80px); } .list li > button[role='combobox'] { order: 3; margin-left: 26px; } .list i { display: none; } }

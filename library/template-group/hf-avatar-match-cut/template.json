@@ -1,0 +1,30 @@
+{
+ "id": "hf-avatar-match-cut",
+ "name": "Avatar Match Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "One avatar stays fixed at the same point and size while six app scenes hard-cut around it, then it becomes the logo mark and a wordmark appears beside it.",
+ "best_for": [],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "tags": [
+  "transition",
+  "match-cut",
+  "hard-cut",
+  "showcase",
+  "launch-film",
+  "product"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: avatar-match-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "MIT"
+ },
+ "poster": 2
+}

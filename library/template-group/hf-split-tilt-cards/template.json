@@ -1,0 +1,81 @@
+{
+ "id": "hf-split-tilt-cards",
+ "name": "Split Tilt Cards",
+ "source": "hyperframes",
+ "category": "motion-element",
+ "description": "Two equal-weight cards arrive from opposite wings with mirrored rotateY book-open tilts under one shared perspective, pill badges spring-pop at each inner edge, and the pair holds with a barely-there phase-opposed idle float. Card bodies are content slots with token skeleton defaults.",
+ "best_for": [
+  "compare"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "motion-primitive",
+  "layout",
+  "compare",
+  "holdable",
+  "book-open",
+  "tilt",
+  "slots"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "label_a",
+   "type": "string",
+   "default": "Before",
+   "description": "Mono header on the left card. Blank hides it."
+  },
+  {
+   "name": "label_b",
+   "type": "string",
+   "default": "After",
+   "description": "Mono header on the right card. Blank hides it."
+  },
+  {
+   "name": "badge_a",
+   "type": "string",
+   "default": "v1",
+   "description": "Pill badge that spring-pops at the left card inner edge. Blank disables it."
+  },
+  {
+   "name": "badge_b",
+   "type": "string",
+   "default": "v2",
+   "description": "Pill badge that spring-pops at the right card inner edge. Blank disables it."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Right-card tint, right badge, and right ambient glow color."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Outgoing transition. None holds the final spread."
+  }
+ ],
+ "entry": "design.html",
+ "component": "split-tilt-cards.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: split-tilt-cards",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

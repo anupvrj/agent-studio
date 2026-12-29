@@ -1,0 +1,348 @@
+# Built with Agent Studio. Stages run Claude Code agents from .claude/agents.
+id: explainer-reel
+name: Explainer reel
+description: "Reference-first: break down the reference reel (frames, audio, hooks, style), then research, script, voice, design, assets and edit a validated 9:16 Reel in the user's voice, 180 s or less, with a publish draft."
+input:
+  label: Topic, text or YouTube link
+  placeholder: "e.g. ai-tool-explainer, 90 s: what Claude Skills are"
+rules:
+  - global/*
+concurrency: 2
+stages:
+  - id: breakdown
+    agent: reference-breakdown-agent
+    outputs:
+      - name: breakdown
+        file: breakdown.md
+        description: Copy of reference/breakdown.md
+      - name: shots
+        file: shots.json
+        description: Copy of reference/shots.json
+    instructions: Break down every reference link or video into reference/ (frames, separated audio, transcript, shots).
+  - id: hooks
+    agent: hook-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: hooks
+        file: hooks.md
+        description: Copy of reference/hooks.md
+    instructions: Find the hook, the attention hacks and where people reacted most.
+  - id: style
+    agent: style-analyst-agent
+    needs:
+      - breakdown
+    inputs:
+      - breakdown.breakdown
+      - breakdown.shots
+    outputs:
+      - name: guide
+        file: style-guide.md
+        description: Copy of reference/style-guide.md
+      - name: style
+        file: style.json
+        description: ""
+    instructions: Learn graphics, animation, fonts and transitions from the reference frames.
+  - id: research
+    agent: research-agent
+    outputs:
+      - name: research
+        file: research.md
+        description: Summary, facts, angles
+      - name: facts
+        file: facts.json
+        description: Claims with sources and status
+      - name: sources
+        file: sources.json
+        description: Sources read
+  - id: script
+    agent: script-writer-agent
+    needs:
+      - research
+      - hooks
+    inputs:
+      - research.research
+      - research.facts
+      - hooks.hooks
+    outputs:
+      - name: script
+        file: script.md
+        description: ""
+      - name: beats
+        file: beats.json
+        description: One entry per beat
+    instructions: the user checks the reference analysis and research first. Use reference/hooks.md for the hook and attention hacks.
+    gate: approval
+  - id: voice
+    agent: voice-over-agent
+    needs:
+      - script
+    inputs:
+      - script.beats
+    outputs:
+      - name: vo
+        file: vo.wav
+        description: ""
+      - name: mp3
+        file: vo.mp3
+        description: ""
+      - name: words
+        file: words.json
+        description: Word timings
+    instructions: the user approves the script before any credits are spent on the voice. Generate the voice-over within the ElevenLabs budget in the brief, delivered at about 1.15x the user's natural pace (see voice-over-elevenlabs, step 5b).
+    gate: approval
+  - id: look
+    agent: screen-writer-agent
+    needs:
+      - script
+      - style
+      - research
+    inputs:
+      - script.beats
+      - script.script
+      - style.guide
+      - style.style
+    outputs:
+      - name: sheet
+        file: look-sheet.png
+        description: The 4 sample frames side by side
+      - name: look
+        file: look.md
+        description: Palette with reasons, fonts, components, photos, motion
+      - name: spec
+        file: look.json
+        description: For the storyboard and edit stages
+    instructions: "Look job: follow the look-preview skill. Show the user 4 sample frames and explain the palette before anything is built."
+  - id: storyboard
+    agent: screen-writer-agent
+    maxMinutes: 10
+    needs:
+      - script
+      - style
+      - research
+      - look
+    inputs:
+      - script.beats
+      - research.facts
+      - style.guide
+      - style.style
+      - look.spec
+    outputs:
+      - name: storyboard
+        file: storyboard.json
+        description: ""
+      - name: board
+        file: storyboard.png
+        description: ""
+      - name: licenses
+        file: LICENSES.md
+        description: ""
+    instructions: "Storyboard job: plan scenes from the beat estimates using the approved look (look.json from the look stage) and the pro-reel-visuals skill. Write component specs to components/."
+    gate: approval
+  - id: assets
+    agent: asset-hunter-agent
+    needs:
+      - storyboard
+    inputs:
+      - storyboard.storyboard
+    outputs:
+      - name: manifest
+        file: manifest.json
+        description: Copy of assets/manifest.json
+      - name: licenses
+        file: LICENSES.md
+        description: ""
+    instructions: Fetch or build everything the storyboard needs that raw-footage/ does not have.
+  - id: retime
+    agent: screen-writer-agent
+    needs:
+      - voice
+      - storyboard
+    inputs:
+      - storyboard.storyboard
+      - voice.words
+      - storyboard.licenses
+    outputs:
+      - name: storyboard
+        file: storyboard.json
+        description: Snapped to word times
+    instructions: "Retime job: snap every scene and caption to the word timings. Copy assets from the storyboard stage folder."
+  - id: sound
+    agent: bgm-sfx-agent
+    needs:
+      - retime
+      - voice
+    inputs:
+      - retime.storyboard
+      - voice.words
+    outputs:
+      - name: cues
+        file: cues.json
+        description: ""
+      - name: music
+        file: music_plan.json
+        description: ""
+  - id: mix
+    agent: voice-mixer-agent
+    needs:
+      - sound
+      - voice
+    inputs:
+      - voice.vo
+      - sound.cues
+      - sound.music
+    outputs:
+      - name: mix
+        file: mix_preview.wav
+        description: ""
+      - name: loudness
+        file: loudness.json
+        description: ""
+    instructions: Write stems to stems/ in your folder.
+  - id: edit
+    agent: video-editor-agent
+    gate: approval
+    needs:
+      - mix
+      - retime
+      - assets
+      - style
+      - voice
+      - sound
+    inputs:
+      - retime.storyboard
+      - voice.words
+      - mix.mix
+      - sound.cues
+    outputs:
+      - name: index
+        file: index.html
+        description: HyperFrames project
+      - name: readme
+        file: README.md
+        description: ""
+    instructions: Use the stems/ folder of the mix stage, the assets/ folder of the storyboard stage and look.json from the look stage. Follow pro-reel-visuals.
+  - id: validate
+    agent: video-validator-agent
+    maxMinutes: 3
+    needs:
+      - edit
+      - retime
+      - voice
+      - sound
+      - mix
+    inputs:
+      - edit.index
+      - retime.storyboard
+      - voice.words
+      - sound.cues
+      - mix.loudness
+    outputs:
+      - name: report
+        file: report.md
+        description: ""
+      - name: validation
+        file: validation.json
+        description: ""
+  - id: thumbnails
+    agent: thumbnail-agent
+    needs:
+      - validate
+      - edit
+      - script
+    inputs:
+      - edit.index
+      - script.script
+    outputs:
+      - name: thumbnails
+        file: contact_sheet.png
+        description: All thumbnail concepts for Instagram, YouTube and LinkedIn at a glance
+      - name: thumb-copy
+        file: copy.md
+        description: The pick per platform with its title, caption, hashtags and alt text
+    instructions: Research 3-4 natural cover titles first and stop for the user to pick (see the agent rules), then make 3 Instagram cover designs for the picked title.
+  - id: render
+    tool: steps/render.mjs
+    agent: video-renderer-agent
+    needs:
+      - validate
+      - edit
+      - voice
+    inputs:
+      - validate.validation
+      - edit.index
+      - voice.mp3
+    outputs:
+      - name: cover
+        file: cover.jpg
+        description: ""
+    instructions: Export <slug>-final.mp4, <slug>-1x.mp4, cover.jpg, 3 thumbnails and vo.mp3.
+  - id: publish
+    agent: publisher-agent
+    needs:
+      - thumbnails
+      - render
+      - script
+      - research
+    inputs:
+      - render.cover
+      - script.script
+      - research.facts
+    outputs:
+      - name: caption
+        file: caption.md
+        description: ""
+      - name: zoho
+        file: zoho.json
+        description: Draft only
+    instructions: Drafts only. Never post.
+    gate: approval
+layout:
+  breakdown:
+    x: 80
+    y: 80
+  hooks:
+    x: 380
+    y: 80
+  style:
+    x: 680
+    y: 80
+  research:
+    x: 980
+    y: 80
+  script:
+    x: 80
+    y: 270
+  voice:
+    x: 380
+    y: 270
+  storyboard:
+    x: 680
+    y: 270
+  assets:
+    x: 980
+    y: 270
+  retime:
+    x: 80
+    y: 460
+  sound:
+    x: 380
+    y: 460
+  mix:
+    x: 680
+    y: 460
+  edit:
+    x: 980
+    y: 460
+  validate:
+    x: 80
+    y: 650
+  render:
+    x: 380
+    y: 650
+  publish:
+    x: 680
+    y: 650

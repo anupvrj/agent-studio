@@ -1,0 +1,32 @@
+<!-- hook-punch-question: blackout. A frozen, greyed screen behind, a heavy centred line rises, then the serif key words
+     punch in (scale 1.12 to 1, instant on). Source: Claude skills reel s23 "Has anyone tried to hack it?". -->
+<style>
+#{{sid}}{--canvas:var(--c-bg);--card:var(--c-card);--ink:var(--c-ink);--accent:var(--c-accent);--wrong:var(--c-bad);--right:var(--c-good);--fav:var(--c-mark);background:var(--canvas);color:var(--ink);font-family:var(--font-body)}
+#{{sid}}.stage{--accent:var(--c-accent-dark);color:#fff;background:var(--c-dark)}
+.cam{transform-origin:50% 13%}
+.wash{inset:0}
+.head{font-family:var(--font-head);font-weight:800;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.serif{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.stagebg{inset:0;background:radial-gradient(900px 760px at 50% 48%,var(--c-glow) 0%,color-mix(in srgb,var(--c-glow) 40%,var(--c-dark)) 42%,transparent 78%),var(--c-dark)}
+.tile{border-radius:23%;overflow:hidden;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(255,255,255,.16) inset,0 3px 0 rgba(255,255,255,.35) inset,0 40px 90px rgba(0,0,0,.45),0 0 140px var(--glow,transparent)}
+.rail{left:60px;right:60px;top:236px;height:56px;display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.rail i{flex:1;height:10px;border-radius:5px;background:rgba(128,130,145,.32)}.rail i.on{background:var(--accent)}
+.rail span{margin-right:14px}
+.frozen{inset:0;filter:grayscale(1) brightness(.32) blur(5px)}
+.win{left:70px;top:470px;width:940px;height:700px;border-radius:44px;overflow:hidden;background-color:#08080A;background-repeat:no-repeat;box-shadow:0 70px 150px rgba(20,24,80,.42),0 0 0 3px rgba(255,255,255,.7)}
+</style>
+<div class="layer full" data-name="camera"><div class="cam" id="{{sid}}-cam">
+<div class="layer" data-name="background" style="inset:0;background:#050506"></div>
+{{#bg_image}}<div class="layer frozen" data-name="frozen-screen"><div class="layer win" style="background-image:url({{bg_image}});background-position:{{bg_position}};background-size:{{bg_size}}"></div></div>{{/bg_image}}
+<div class="layer" data-name="glow" style="inset:0;background:radial-gradient(760px 620px at 50% 44%,rgba(5,5,6,.82),transparent 90%),radial-gradient(1200px 800px at 50% 105%,color-mix(in srgb,var({{glow_var}}) 34%,transparent),transparent 70%)"></div>
+<div class="layer" data-name="line" style="left:0;top:560px;width:1080px"><div class="in head" id="{{sid}}-line" style="text-align:center;font-size:140px;width:100%;white-space:normal;padding:0 70px">{{{line}}}</div></div>
+<div class="layer" data-name="key" style="left:0;top:836px;width:1080px"><div class="serif in" id="{{sid}}-key" style="text-align:center;font-size:{{key_px}}px;color:#fff;width:100%">{{key}}</div></div>
+</div></div>
+<script>
+const KEY = Math.min(D - 0.4, {{key_at}});
+tl.fromTo("#{{sid}}-line", {opacity:0}, {opacity:1,duration:0.4,ease:"none",immediateRender:true}, T({{line_at}}));
+tl.fromTo("#{{sid}}-line", {y:90}, {y:0,duration:0.4,ease:"expo.out",immediateRender:true}, T({{line_at}}));
+tl.fromTo("#{{sid}}-key", {scale:1.12}, {scale:1,duration:0.35,ease:"expo.out",immediateRender:true}, T(KEY));
+tl.fromTo("#{{sid}}-key", {opacity:0}, {opacity:1,duration:0.08,ease:"none",immediateRender:true}, T(KEY));
+tl.fromTo("#{{sid}}-cam", {scale:1}, {scale:1.05, duration:D, ease:"none"}, T(0));
+</script>

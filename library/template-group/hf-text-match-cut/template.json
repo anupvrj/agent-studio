@@ -1,0 +1,81 @@
+{
+ "id": "hf-text-match-cut",
+ "name": "Text Match Cut",
+ "source": "hyperframes",
+ "category": "transition",
+ "description": "This free text match cut template turns one line of type into another mid-move: the first line rides a zoom, a tracking change or a slide, and at its fastest point a second line takes over the same motion. It is the type version of the effect; the newspaper version, where one word stays fixed while pages change behind it, is not in the catalog.",
+ "best_for": [
+  "connect"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 3,
+ "tags": [
+  "motion-primitive",
+  "transition",
+  "typography",
+  "match-cut",
+  "hard-cut",
+  "continuity"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "text_a",
+   "type": "string",
+   "default": "Basic Interface Behavior",
+   "description": "The line on screen before the cut."
+  },
+  {
+   "name": "text_b",
+   "type": "string",
+   "default": "Thoughtful Experience Design",
+   "description": "The line that continues the move after the cut."
+  },
+  {
+   "name": "mode",
+   "type": "enum",
+   "default": "scale-down",
+   "options": [
+    "scale-down",
+    "scale-up",
+    "tracking-in",
+    "slide-left",
+    "slide-right",
+    "slide-up",
+    "slide-down"
+   ],
+   "description": "Which property carries the cut. Both texts ride the same curve."
+  },
+  {
+   "name": "sweep",
+   "type": "enum",
+   "default": "on",
+   "options": [
+    "on",
+    "off"
+   ],
+   "description": "Cyan-to-blue bar sweeping through the glyphs around the cut."
+  },
+  {
+   "name": "background",
+   "type": "enum",
+   "default": "navy",
+   "options": [
+    "navy",
+    "transparent"
+   ],
+   "description": "The tutorial navy glow, or transparent so the host shows through."
+  }
+ ],
+ "entry": "design.html",
+ "component": "text-match-cut.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: text-match-cut",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 6
+}

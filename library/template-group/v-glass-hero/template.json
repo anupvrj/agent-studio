@@ -1,0 +1,33 @@
+{
+ "id": "v-glass-hero",
+ "name": "Glass Hero (vertical)",
+ "source": "vertical",
+ "category": "kinetic-text",
+ "description": "A solid glass object rises in front of a giant headline and keeps turning, so the type bends and splits into colour through it.",
+ "best_for": [],
+ "aspect": "9:16",
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "tags": [
+  "3d-object",
+  "three-js",
+  "webgl",
+  "glass",
+  "refraction",
+  "hero",
+  "title-card"
+ ],
+ "registry_type": "block",
+ "params": [],
+ "entry": "design.html",
+ "fill": "variables",
+ "origin": "made from hf-glass-hero",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "adapted_from": "hf-glass-hero",
+ "notes": "The landscape scene is enlarged and centred. Reframe it with the scale and offsets in design.html; its content is in scene.html.",
+ "poster": 4
+}

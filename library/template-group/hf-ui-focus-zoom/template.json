@@ -1,0 +1,99 @@
+{
+ "id": "hf-ui-focus-zoom",
+ "name": "UI Focus Zoom",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A full app surface establishes with one settle, then the camera zooms and pans to an anchored region on its cue and holds the zoomed state, with an optional soft focus halo at the anchor. The surface is a slot with a token-styled skeleton default.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4.5,
+ "tags": [
+  "camera",
+  "product-demo",
+  "zoom",
+  "focus",
+  "pan",
+  "slot",
+  "servo"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "anchor_x",
+   "type": "number",
+   "default": 64,
+   "min": 0,
+   "max": 100,
+   "description": "Focus anchor, percent from the left edge of the surface."
+  },
+  {
+   "name": "anchor_y",
+   "type": "number",
+   "default": 36,
+   "min": 0,
+   "max": 100,
+   "description": "Focus anchor, percent from the top edge of the surface."
+  },
+  {
+   "name": "zoom",
+   "type": "number",
+   "default": 1.6,
+   "min": 1,
+   "max": 3,
+   "description": "Camera scale at the focused state."
+  },
+  {
+   "name": "zoom_at",
+   "type": "number",
+   "default": 1.4,
+   "min": 0,
+   "max": 30,
+   "description": "Seconds from mount start when the camera departs for the anchor. Clamped inside the hold."
+  },
+  {
+   "name": "halo",
+   "type": "enum",
+   "default": "show",
+   "options": [
+    "show",
+    "hide"
+   ],
+   "description": "Soft accent bloom at the anchor as the camera arrives."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Token the halo and skeleton accent elements ride."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "Optional departure. None holds the final frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "ui-focus-zoom.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: ui-focus-zoom",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}

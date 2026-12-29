@@ -1,0 +1,54 @@
+{
+ "id": "hf-pull-to-refresh",
+ "name": "Pull to Refresh",
+ "source": "hyperframes",
+ "category": "product-ui",
+ "description": "A mobile list pulls through nonlinear rubber-band resistance, arms at a threshold, commits to a bounded loading indicator, then snaps exactly back to rest.",
+ "best_for": [
+  "demonstrate"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 4,
+ "tags": [
+  "pointer",
+  "pointers",
+  "mobile",
+  "gesture",
+  "interaction",
+  "refresh",
+  "demonstrate"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "pullDistance",
+   "type": "number",
+   "default": 120,
+   "min": 60,
+   "max": 220,
+   "description": "Raw pull distance before nonlinear rubber-band resistance."
+  },
+  {
+   "name": "spinnerStyle",
+   "type": "enum",
+   "default": "ring",
+   "options": [
+    "arrow",
+    "dots",
+    "ring"
+   ],
+   "description": "Refresh indicator geometry and loading motion."
+  }
+ ],
+ "entry": "design.html",
+ "component": "pull-to-refresh.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: pull-to-refresh",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 4
+}

@@ -1,0 +1,19 @@
+.frame { display: flex; flex-direction: column; height: 100%; min-height: 0; background: #fff; container: frame / inline-size; }
+.title { flex: none; display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 0 16px 0 24px; border-bottom: 1px solid var(--line); } .title :global([aria-haspopup]) { flex: none; } .title h2 { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tools { margin-left: auto; display: flex; align-items: center; gap: 2px; flex: none; }
+.scroll { position: relative; flex: 1; min-height: 0; overflow: auto; padding: 20px 24px 36px; container: panel / inline-size; }
+
+.foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; min-height: 68px; padding: 12px 24px; border-top: 1px solid var(--line); background: #fff; }
+.foot:not(:has(button, a)) { display: none; }
+.foot p { color: var(--text-2); min-width: 0; }
+.foot > div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+
+.missing { display: grid; gap: 14px; justify-items: start; } .missing > p { color: var(--text-2); } .missing > div { width: 100%; }
+.making { display: grid; gap: 28px; padding: 4px 0; }
+.making > [role="status"] { max-width: 480px; } .making p { margin-top: 8px; font-size: 13px; color: var(--text-2); }
+.bigMeter { display: block; height: 5px; margin-top: 12px; border-radius: 3px; background: var(--track); overflow: hidden; } .bigMeter i { display: block; height: 100%; border-radius: 3px; background: var(--blue); transition: width 1s linear; }
+.results { max-width: 720px; }
+
+
+@media (max-width: 999px) { .expand { display: none; } .title { padding: 0 8px 0 16px; } .scroll { padding: 18px 16px 28px; } .foot { padding: 12px 16px; min-height: 0; } }
+@container frame (max-width: 520px) { .foot { flex-direction: column; align-items: stretch; gap: 10px; } .foot > div > * { flex: 1 1 auto; } .foot > div:empty { display: none; } }

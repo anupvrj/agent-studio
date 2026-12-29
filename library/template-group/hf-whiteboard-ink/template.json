@@ -1,0 +1,84 @@
+{
+ "id": "hf-whiteboard-ink",
+ "name": "Whiteboard Ink",
+ "source": "hyperframes",
+ "category": "reveal",
+ "description": "A whiteboard sketch draws one measured stroke at a time while a pen nib follows the active tip. Preset sketches (bulb, flow, rocket) or your own multi-stroke SVG paths via the strokes slot; a path marked data-ink=accent rides the accent token.",
+ "best_for": [
+  "reveal"
+ ],
+ "aspect": "16:9",
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "tags": [
+  "motion-primitive",
+  "intro",
+  "reveal",
+  "svg",
+  "whiteboard",
+  "line-draw",
+  "slot"
+ ],
+ "registry_type": "component",
+ "params": [
+  {
+   "name": "sketch",
+   "type": "enum",
+   "default": "bulb",
+   "options": [
+    "bulb",
+    "flow",
+    "rocket"
+   ],
+   "description": "Authored preset sketch to draw. Ignored when the strokes slot holds custom paths."
+  },
+  {
+   "name": "caption",
+   "type": "string",
+   "default": "Draw the idea",
+   "description": "Short line shown after the sketch completes."
+  },
+  {
+   "name": "pen",
+   "type": "enum",
+   "default": "show",
+   "options": [
+    "show",
+    "hide"
+   ],
+   "description": "Show or hide the pen nib actor."
+  },
+  {
+   "name": "accent",
+   "type": "enum",
+   "default": "green",
+   "options": [
+    "green",
+    "blue",
+    "violet"
+   ],
+   "description": "Color used by strokes marked data-ink=accent (one highlight stroke in each preset)."
+  },
+  {
+   "name": "exit",
+   "type": "enum",
+   "default": "none",
+   "options": [
+    "none",
+    "fade",
+    "up"
+   ],
+   "description": "How the completed lockup leaves. none holds the final frame."
+  }
+ ],
+ "entry": "design.html",
+ "component": "whiteboard-ink.html",
+ "fill": "variables",
+ "origin": "HyperFrames registry: whiteboard-ink",
+ "source_detail": {
+  "registry": "heygen-com/hyperframes",
+  "licence": "Apache-2.0"
+ },
+ "poster": 5
+}
