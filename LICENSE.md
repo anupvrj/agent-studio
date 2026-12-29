@@ -1,6 +1,6 @@
 # Licence
 
-Copyright (c) 2026 anupvrj
+Copyright (c) 2026 Common Idea Technologies
 
 Agent Studio is available under the Sustainable Use License, version 1.0, below. Parts made by others keep their own licences; they are listed in THIRD-PARTY-NOTICES.md.
 
