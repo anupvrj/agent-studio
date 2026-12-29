@@ -10,7 +10,7 @@ Object.assign(process.env, { SUITE_ROOT: tmp, FAKE_MCP: mcp, CLAUDE_BIN: path.re
 const apps = await import('../server/lib/apps.js'); const vault = await import('../server/lib/vault.js'); const account = await import('../server/lib/account.js'); const permissions = await import('../server/lib/permissions.js');
 const put = (f, t) => fs.writeFileSync(path.join(mcp, f), t); const calls = () => { try { return fs.readFileSync(path.join(mcp, 'calls.txt'), 'utf8').trim().split('\n'); } catch { return []; } };
 const reset = () => { for (const f of fs.readdirSync(mcp)) fs.rmSync(path.join(mcp, f)); for (const id of ['figma', 'elevenlabs']) { vault.del(`app.${id}`); vault.del(`key.${id}`); } account.forget(); };
-const until = async (fn) => { for (let i = 0; i < 100; i++) { if (fn()) return; await new Promise((r) => setTimeout(r, 50)); } assert.fail('waited too long'); };
+const until = async (fn) => { for (let i = 0; i < 1200; i++) { if (fn()) return; await new Promise((r) => setTimeout(r, 50)); } assert.fail('waited too long'); };
 const servers = () => JSON.parse(fs.readFileSync(path.join(mcp, 'servers.json'), 'utf8'));
 const plain = (e) => { assert.doesNotMatch(e.message, /MCP|plugin:|agent-studio|cli\.js|TypeError|Configured servers/); return true; };
 

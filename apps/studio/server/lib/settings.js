@@ -28,7 +28,8 @@ export const ZERNIO = { off: [], captionFromScript: true, hashtags: true, firstC
 /** The user's own folders that agents may read and never change. music: beds for the sound step. brand: logos, fonts, product pictures. */
 export const FOLDERS = ['music', 'brand'];
 const LEVELS = ['allow', 'ask', 'never'];
-export const memoryGb = () => Math.round(os.totalmem() / 1024 ** 3);
+/** STUDIO_MEMORY_GB: another amount than this computer has. The tests set it, so they do the same on every computer. */
+export const memoryGb = () => Number(process.env.STUDIO_MEMORY_GB) || Math.round(os.totalmem() / 1024 ** 3);
 /** One agent per 8 GB of memory, so the computer stays fast. */
 export const suggestedAgents = (gb = memoryGb()) => Math.max(1, Math.min(6, Math.floor(gb / 8)));
 

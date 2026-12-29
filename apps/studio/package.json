@@ -12,7 +12,7 @@
     "restart": "node scripts/studio.mjs restart",
     "stop": "node scripts/studio.mjs stop",
     "undo": "node scripts/studio.mjs undo",
-    "test": "PATH=\"$PWD/test/safe-bin:$PATH\" node --test test/apps.test.mjs test/zernio.test.mjs test/zernio-post.test.mjs test/lessons.test.mjs test/workspaces.test.mjs test/calendar-days.test.mjs test/runs.test.mjs test/stream.test.mjs test/away.test.mjs test/understand.test.mjs test/engine.test.mjs test/openrouter.test.mjs test/google.test.mjs test/codex.test.mjs test/connections.test.mjs test/permissions.test.mjs test/automations.test.mjs test/studio.test.mjs test/projects.test.mjs test/slack.test.mjs test/guard.test.mjs test/install.test.mjs test/login.test.mjs test/sandbox.test.mjs test/workflows.test.mjs test/deliver.test.mjs test/plain.test.mjs test/web-pictures.test.mjs test/chat-view.test.mjs test/chat.test.mjs",
+    "test": "STUDIO_MEMORY_GB=32 PATH=\"$PWD/test/safe-bin:$PATH\" node --test test/apps.test.mjs test/zernio.test.mjs test/zernio-post.test.mjs test/lessons.test.mjs test/workspaces.test.mjs test/calendar-days.test.mjs test/runs.test.mjs test/stream.test.mjs test/away.test.mjs test/understand.test.mjs test/engine.test.mjs test/openrouter.test.mjs test/google.test.mjs test/codex.test.mjs test/connections.test.mjs test/permissions.test.mjs test/automations.test.mjs test/studio.test.mjs test/projects.test.mjs test/slack.test.mjs test/guard.test.mjs test/install.test.mjs test/login.test.mjs test/sandbox.test.mjs test/workflows.test.mjs test/deliver.test.mjs test/plain.test.mjs test/web-pictures.test.mjs test/chat-view.test.mjs test/chat.test.mjs",
     "studio": "node scripts/studio.mjs restart",
     "setup": "node scripts/setup.mjs"
   },
